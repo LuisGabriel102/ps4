@@ -12,15 +12,18 @@
   .topo a{color:var(--sub);font-size:15px;text-decoration:none}
   .wrap{max-width:900px;margin:0 auto;padding:12px 16px 60px}
   .aviso{background:#20283a;border:1px solid var(--linha);border-radius:12px;padding:12px 14px;margin:12px 0;color:var(--sub);font-size:15px}
-  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:16px;margin-bottom:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-  .capa{width:90px;height:120px;border-radius:10px;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:40px;flex:0 0 auto;overflow:hidden}
+  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:16px;margin-bottom:16px}
+  .cab{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .capa{width:64px;height:84px;border-radius:8px;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:32px;flex:0 0 auto;overflow:hidden}
   .capa img{width:100%;height:100%;object-fit:cover}
-  .meio{flex:1 1 220px;min-width:0}
-  .meio h3{margin:0 0 4px;font-size:21px}
-  .meio p{margin:0;color:var(--sub);font-size:15px}
-  .bolinha{font-size:14px}
-  .url{margin-top:8px;background:#0b0e14;border:1px solid var(--linha);border-radius:8px;padding:8px 10px;font-family:monospace;font-size:16px;color:#86efac;word-break:break-all;user-select:all}
-  .rotulo{font-size:13px;color:var(--sub);margin-top:8px}
+  .cab h3{margin:0;font-size:22px;flex:1 1 180px}
+  .ordem{margin:10px 0 0;font-size:14px;color:#fde68a}
+  .passo{margin-top:10px;padding:10px 12px;background:#0b0e14;border:1px solid var(--linha);border-radius:10px}
+  .passo .lin1{font-size:16px}
+  .num{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;font-size:13px;margin-right:6px}
+  .bolinha{font-size:13px;color:var(--sub);margin-left:6px}
+  .url{margin-top:6px;font-family:monospace;font-size:15px;color:#86efac;word-break:break-all;user-select:all}
+  .rotulo{font-size:12px;color:var(--sub);margin-top:4px}
   .vazio{color:var(--sub);text-align:center;padding:30px}
 </style>
 </head>
@@ -31,7 +34,8 @@
   </div>
   <div class="wrap">
     <div class="aviso">
-      No PS4 (já desbloqueado), abra o <b>instalador de pacotes</b> do GoldHEN e digite o endereço que aparece em cada jogo. O PS4 baixa direto do seu Drive, pela ponte do Cloudflare.
+      No PS4 (já desbloqueado), use o <b>PKGi</b> ou o <b>instalador do GoldHEN</b> e informe o endereço de cada parte.
+      ⬇️ Quando um jogo tem mais de uma parte, <b>baixe na ordem dos números</b> (1 = jogo base, 2 = correção).
     </div>
     <div id="lista"><div class="vazio">carregando…</div></div>
   </div>
@@ -42,18 +46,26 @@ fetch('jogos.json?v=' + Date.now()).then(r => r.json()).then(d => {
   var el = document.getElementById('lista');
   var js = (d.jogos || []);
   if (!js.length) { el.innerHTML = '<div class="vazio">Nenhum jogo na lista ainda.</div>'; return; }
-  el.innerHTML = js.map(function(j){
-    var cor = j.estado === 'pronto' ? '🟢 pronto' : (j.estado === 'teste' ? '🟡 em teste' : '⚪ ' + (j.estado||''));
-    var capa = j.capa ? '<img src="'+j.capa+'" alt="">' : '🎮';
-    var pronto = j.id && j.id.indexOf('COLOQUE') < 0 && ponte.indexOf('SEU-SUBDOMINIO') < 0;
-    var link = ponte + '/' + j.apelido;
-    var caixa = pronto
-      ? '<div class="rotulo">Endereço para o instalador do PS4:</div><div class="url">'+link+'</div>'
-      : '<div class="rotulo">⏳ falta ligar a ponte / o id do Drive deste jogo</div>';
-    return '<div class="jogo"><div class="capa">'+capa+'</div><div class="meio">'+
-      '<h3>'+j.nome+'</h3>'+
-      '<p class="bolinha">'+cor+' · '+(j.tamanho||'')+'</p>'+ caixa +
-      '</div></div>';
+  var pronto = ponte.indexOf('SEU-SUBDOMINIO') < 0;
+  // agrupar por "grupo"
+  var grupos = {};
+  js.forEach(function(j){ var g = j.grupo || j.nome; (grupos[g] = grupos[g] || []).push(j); });
+  var nomes = Object.keys(grupos);
+  el.innerHTML = nomes.map(function(g){
+    var partes = grupos[g].slice().sort(function(a,b){ return (a.passo||1)-(b.passo||1); });
+    var capa = partes[0].capa ? '<img src="'+partes[0].capa+'" alt="">' : '🎮';
+    var ordem = partes.length > 1 ? '<div class="ordem">⬇️ Baixe nesta ordem: ' + partes.map(function(p,i){ return (i+1)+') '+(p.nome||''); }).join('  →  ') + '</div>' : '';
+    var blocos = partes.map(function(p){
+      var cor = p.estado === 'pronto' ? '🟢 pronto' : (p.estado === 'correcao' ? '🩹 correção' : (p.estado === 'teste' ? '🟡 em teste' : '⚪ '+(p.estado||'')));
+      var link = ponte + '/' + p.apelido;
+      var id_ok = p.id && p.id.indexOf('COLOQUE') < 0 && pronto;
+      var caixa = id_ok
+        ? '<div class="rotulo">Endereço para o instalador:</div><div class="url">'+link+'</div>'
+        : '<div class="rotulo">⏳ falta ligar a ponte / o id deste arquivo</div>';
+      var n = partes.length > 1 ? '<span class="num">'+(p.passo||1)+'</span>' : '';
+      return '<div class="passo"><div class="lin1">'+n+(p.nome||'')+' <span class="bolinha">'+cor+' · '+(p.tamanho||'')+'</span></div>'+caixa+'</div>';
+    }).join('');
+    return '<div class="jogo"><div class="cab"><div class="capa">'+capa+'</div><h3>'+g+'</h3></div>'+ordem+blocos+'</div>';
   }).join('');
 }).catch(function(e){
   document.getElementById('lista').innerHTML = '<div class="vazio">Erro ao ler a lista: '+e.message+'</div>';

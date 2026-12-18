@@ -4,6 +4,8 @@
     {
       "apelido": "deadpool",
       "nome": "Deadpool",
+      "grupo": "Deadpool",
+      "passo": 1,
       "arquivo": "Deadpool-PTBR-v4.pkg",
       "id": "1oNjSE--tFmQeMRxBD-b1PoKFR5Xfs2Yj",
       "tamanho": "6,2 GB",
@@ -13,6 +15,8 @@
     {
       "apelido": "lanoire",
       "nome": "L.A. Noire",
+      "grupo": "L.A. Noire",
+      "passo": 1,
       "arquivo": "LA-Noire-PTBR-v4.pkg",
       "id": "13gn3SVetnxFOGiovF2U4KIWLzALVD-0c",
       "tamanho": "17,8 GB",
@@ -21,11 +25,24 @@
     },
     {
       "apelido": "masseffect",
-      "nome": "Mass Effect Legendary Edition",
+      "nome": "Jogo base",
+      "grupo": "Mass Effect Legendary Edition",
+      "passo": 1,
       "arquivo": "MassEffectLE-PTBR-completo.pkg",
       "id": "1NKhtu6M_pRwST64c2R3F5RAOTFL603li",
       "tamanho": "68,9 GB",
       "estado": "pronto",
+      "capa": ""
+    },
+    {
+      "apelido": "masseffect-patch",
+      "nome": "Correção 01.05 (+ mods)",
+      "grupo": "Mass Effect Legendary Edition",
+      "passo": 2,
+      "arquivo": "MassEffectLE-PTBR-patch-0105.pkg",
+      "id": "1l7TSEbAX6y5XlSoHyTbLPuqaL7yon5Pr",
+      "tamanho": "1,8 GB",
+      "estado": "correcao",
       "capa": ""
     }
   ]
