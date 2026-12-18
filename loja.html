@@ -6,53 +6,85 @@
 <title>Minha Loja de Jogos — PS4</title>
 <style>
   :root{
-    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
-    --txt:#e8edf7; --sub:#9aa7c2; --azul:#3b82f6; --azul2:#2563eb;
-    --verde:#22c55e; --amar:#fde68a;
+    --bg:#0a0d14; --card:#141a26; --card2:#1d2537; --linha:#2b3447;
+    --txt:#eef3fb; --sub:#9aa7c2; --azul:#3b82f6; --azul2:#2563eb;
+    --verde:#22c55e;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
-  .topo{padding:22px 16px 10px;text-align:center}
-  .topo h1{margin:0;font-size:30px}
-  .topo a{color:var(--sub);font-size:16px;text-decoration:none}
-  .wrap{max-width:900px;margin:0 auto;padding:10px 16px 70px}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5;
+    background:
+      radial-gradient(1200px 600px at 15% -10%, #16233f 0%, rgba(22,35,63,0) 60%),
+      radial-gradient(1000px 500px at 110% 10%, #241a3a 0%, rgba(36,26,58,0) 55%),
+      var(--bg);
+    background-attachment:fixed;
+  }
 
-  /* barra de status fixa no topo */
-  #status{position:sticky;top:0;z-index:5;margin:8px 0 14px;padding:14px 16px;border-radius:14px;
-    background:#13233b;border:1px solid #294066;font-size:17px;text-align:center;display:none}
+  /* cabeçalho */
+  .topo{padding:26px 16px 6px;text-align:center}
+  .topo h1{margin:0;font-size:32px;letter-spacing:.5px;
+    background:linear-gradient(90deg,#7dd3fc,#a78bfa,#f0abfc);-webkit-background-clip:text;background-clip:text;color:transparent;
+    background-size:200% auto;animation:brilho 6s linear infinite}
+  @keyframes brilho{to{background-position:200% center}}
+  .topo a{color:var(--sub);font-size:16px;text-decoration:none}
+
+  .wrap{max-width:920px;margin:0 auto;padding:10px 16px 80px}
+
+  /* barra de música */
+  .musicbar{display:flex;justify-content:center;margin:10px 0 2px}
+  .btnmus{appearance:none;cursor:pointer;border:1px solid var(--linha);background:var(--card2);color:var(--txt);
+    border-radius:999px;padding:9px 16px;font-size:15px;font-family:inherit;display:inline-flex;gap:8px;align-items:center}
+  .btnmus:focus{outline:3px solid #93c5fd;outline-offset:2px}
+  .btnmus.on{border-color:#6d28d9;background:#241a3a;color:#e9d5ff}
+
+  /* status */
+  #status{position:sticky;top:0;z-index:9;margin:12px 0 16px;padding:14px 16px;border-radius:14px;
+    border:1px solid #294066;background:#13233b;color:#cfe0ff;font-size:17px;text-align:center;display:none;
+    box-shadow:0 8px 24px rgba(0,0,0,.35)}
   #status.ok{display:block;background:#10351f;border-color:#1f7a44;color:#c9f7d8}
   #status.erro{display:block;background:#3a1620;border-color:#7a2b3b;color:#ffd3dc}
-  #status.info{display:block;background:#13233b;border-color:#294066;color:#cfe0ff}
+  #status.info{display:block;display:block;background:#13233b;border-color:#294066;color:#cfe0ff}
 
-  .ajuda{background:#20283a;border:1px solid var(--linha);border-radius:12px;padding:14px 16px;margin:10px 0 16px;color:var(--sub);font-size:15px}
+  .ajuda{background:#1a2133;border:1px solid var(--linha);border-radius:14px;padding:14px 16px;margin:6px 0 18px;color:var(--sub);font-size:15px}
   .ajuda b{color:var(--txt)}
 
-  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:16px;margin-bottom:18px}
-  .cab{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-  .capa{width:72px;height:94px;border-radius:10px;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:38px;flex:0 0 auto;overflow:hidden}
-  .capa img{width:100%;height:100%;object-fit:cover}
-  .tit{flex:1 1 180px;min-width:160px}
-  .tit h3{margin:0;font-size:23px}
-  .tit .meta{color:var(--sub);font-size:14px;margin-top:2px}
+  /* cartão de jogo */
+  .jogo{background:linear-gradient(180deg,var(--card),#10151f);border:1px solid var(--linha);border-radius:20px;
+    padding:0 0 16px;margin-bottom:20px;overflow:hidden;opacity:0;transform:translateY(14px);
+    animation:surge .5s ease forwards}
+  @keyframes surge{to{opacity:1;transform:none}}
 
-  .btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;
-    border-radius:14px;padding:14px 18px;font-size:18px;color:#fff;background:var(--azul);transition:transform .05s}
-  .btn:hover{background:var(--azul2)}
+  /* capa/banner temático */
+  .banner{position:relative;height:150px;display:flex;align-items:flex-end;padding:14px 16px;overflow:hidden}
+  .banner .ic{position:absolute;right:14px;top:10px;font-size:64px;opacity:.9;filter:drop-shadow(0 3px 8px rgba(0,0,0,.5));
+    animation:flutua 5s ease-in-out infinite}
+  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
+  .banner h3{position:relative;z-index:2;margin:0;font-size:25px;text-shadow:0 2px 10px rgba(0,0,0,.6);max-width:72%}
+
+  .corpo{padding:0 16px}
+  .meta{color:var(--sub);font-size:14px;margin:12px 0 2px}
+
+  .btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;color:#fff;
+    border-radius:14px;padding:15px 18px;font-size:19px;background:linear-gradient(90deg,#2563eb,#3b82f6);
+    transition:transform .06s, box-shadow .2s;box-shadow:0 6px 18px rgba(37,99,235,.35)}
+  .btn:hover{box-shadow:0 8px 26px rgba(37,99,235,.55)}
   .btn:active{transform:scale(.98)}
-  .btn:focus{outline:4px solid #93c5fd;outline-offset:2px}
-  .btn.grande{display:block;width:100%;margin-top:14px;font-size:20px;padding:16px}
-  .btn.peq{background:#2b3650;font-size:15px;padding:9px 12px;border-radius:10px}
+  .btn:focus{outline:4px solid #93c5fd;outline-offset:3px}
+  .btn.grande{display:block;width:100%;margin-top:14px}
+  .btn.peq{background:#2b3650;font-size:15px;padding:10px 12px;border-radius:11px;box-shadow:none;font-weight:600}
   .btn.peq:hover{background:#39456a}
 
-  .ordem{margin:12px 0 2px;font-size:14px;color:var(--amar)}
-  .partes{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+  .ordem{margin:14px 0 4px;font-size:14px;color:#fde68a}
+  .partes{display:flex;flex-direction:column;gap:9px;margin-top:8px}
   .parte{display:flex;gap:10px;align-items:center;justify-content:space-between;
-    padding:10px 12px;background:#0b0e14;border:1px solid var(--linha);border-radius:12px;flex-wrap:wrap}
+    padding:11px 12px;background:#0c1017;border:1px solid var(--linha);border-radius:12px;flex-wrap:wrap}
   .parte .nome{font-size:16px}
-  .num{display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;font-size:13px;margin-right:8px}
+  .num{display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;
+    background:var(--azul);color:#fff;font-weight:700;font-size:13px;margin-right:8px}
   .bolinha{font-size:13px;color:var(--sub);margin-left:4px}
-  .vazio{color:var(--sub);text-align:center;padding:40px}
-  .secao-apps h3{margin:0}
+  .vazio{color:var(--sub);text-align:center;padding:44px}
 </style>
 </head>
 <body>
@@ -62,50 +94,52 @@
   </div>
 
   <div class="wrap">
+    <div class="musicbar">
+      <button id="btnMus" class="btnmus" onclick="toggleMusica()">🔊 Ligar música</button>
+    </div>
+
     <div id="status"></div>
 
     <div class="ajuda">
-      👉 É só <b>clicar no botão «⬇️ Instalar»</b> de cada jogo. O PS4 baixa sozinho e você
-      acompanha a barrinha na <b>tela inicial</b>. <b>Você não precisa digitar nada.</b><br>
-      ⚠️ Antes, confira que o <b>desbloqueio está ligado</b> (pela nossa Central). Se um botão não
-      funcionar, abra uma vez o app <b>Instalador</b> no PS4 e volte aqui.
+      👉 É só <b>clicar em «⬇️ Instalar»</b>. O jogo começa a baixar na <b>tela inicial do PS4</b>, com barra e capa,
+      igual jogo oficial. <b>Você não digita nada.</b><br>
+      ⚠️ Antes, confira que o <b>desbloqueio está ligado</b> (pela Central). Se um botão não funcionar, abra uma vez o
+      app <b>Instalador</b> no PS4 e volte aqui.
     </div>
 
     <div id="lista"><div class="vazio">carregando a sua loja…</div></div>
   </div>
 
 <script>
-/* ===== Motor de instalação (Remote Package Installer do desbloqueio) ===== */
-/* Quando esta página é aberta no NAVEGADOR DO PRÓPRIO PS4, o endereço do PS4 é 127.0.0.1. */
+/* ============ MOTOR DE INSTALAÇÃO (porta 12800 do desbloqueio) ============ */
 var INSTALADOR = 'http://127.0.0.1:12800/api/install';
 
 function mostrarStatus(txt, tipo){
   var s = document.getElementById('status');
   s.className = tipo || 'info';
   s.innerHTML = txt;
-  s.scrollIntoView({block:'nearest'});
+  try{ s.scrollIntoView({block:'nearest'}); }catch(e){}
 }
-
-/* Envia 1 ou mais endereços (.pkg) para o instalador do PS4.
-   Usa no-cors + text/plain de propósito: evita o "preflight" do navegador,
-   que o instalador do PS4 não responde. Não dá pra LER a resposta (fica opaca),
-   então o sucesso aqui quer dizer "pedido enviado" — a barra aparece na tela inicial. */
 function enviarInstalacao(urls, nome){
   mostrarStatus('📲 Enviando <b>'+nome+'</b> para o PS4…', 'info');
   var corpo = JSON.stringify({ type:'direct', packages: urls });
-  fetch(INSTALADOR, {
-    method:'POST',
-    mode:'no-cors',
-    headers:{ 'Content-Type':'text/plain;charset=UTF-8' },
-    body: corpo
-  }).then(function(){
-    mostrarStatus('✅ <b>'+nome+'</b> enviado! Olha a barra de download na <b>tela inicial</b> do PS4.', 'ok');
-  }).catch(function(){
-    mostrarStatus('⚠️ Não consegui falar com o instalador.<br>Abra uma vez o app <b>Instalador</b> no PS4 (ou confira o desbloqueio) e clique de novo.', 'erro');
-  });
+  fetch(INSTALADOR, { method:'POST', mode:'no-cors', headers:{ 'Content-Type':'text/plain;charset=UTF-8' }, body: corpo })
+    .then(function(){ mostrarStatus('✅ <b>'+nome+'</b> enviado! Olha a barra de download na <b>tela inicial</b> do PS4. 🎉', 'ok'); })
+    .catch(function(){ mostrarStatus('⚠️ Não falei com o instalador. Abra uma vez o app <b>Instalador</b> no PS4 (e confira o desbloqueio) e clique de novo.', 'erro'); });
 }
 
-/* ===== Montagem da loja a partir do jogos.json ===== */
+/* ============ CAPA TEMÁTICA POR JOGO ============ */
+function temaDoJogo(grupo, ehApp){
+  var g = (grupo||'').toLowerCase();
+  if (g.indexOf('deadpool')>=0)   return {grad:'linear-gradient(135deg,#7a1020,#e23636 70%,#2a0a0e)', ic:'🗡️'};
+  if (g.indexOf('noire')>=0)      return {grad:'linear-gradient(135deg,#2b2a24,#9c8759 75%,#17150f)', ic:'🕵️'};
+  if (g.indexOf('mass effect')>=0)return {grad:'linear-gradient(135deg,#0a1430,#2a4d8f 70%,#0a0f22)', ic:'🚀'};
+  if (g.indexOf('elden')>=0)      return {grad:'linear-gradient(135deg,#3a2c0c,#c8a24a 72%,#17120a)', ic:'⚔️'};
+  if (ehApp)                      return {grad:'linear-gradient(135deg,#1a2740,#3b82f6 75%,#0c1322)', ic:'📲'};
+  return {grad:'linear-gradient(135deg,#1b2440,#4b5fb0 75%,#0d1120)', ic:'🎮'};
+}
+
+/* ============ MONTAGEM DA LOJA ============ */
 fetch('jogos.json?v=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
   var ponte = (d.ponte || '').replace(/\/+$/, '');
   var el = document.getElementById('lista');
@@ -113,71 +147,99 @@ fetch('jogos.json?v=' + Date.now()).then(function(r){ return r.json(); }).then(f
   if (!js.length){ el.innerHTML = '<div class="vazio">Nenhum jogo na lista ainda.</div>'; return; }
 
   function rotuloEstado(e){
-    return e==='pronto' ? '🟢 pronto'
-      : e==='correcao' ? '🩹 correção'
-      : e==='dlc' ? '🧩 DLC'
-      : e==='extra' ? '🎁 extra'
-      : e==='app' ? '📲 app'
-      : e==='teste' ? '🟡 em teste'
-      : '⚪ '+(e||'');
+    return e==='pronto'?'🟢 pronto':e==='correcao'?'🩹 correção':e==='dlc'?'🧩 DLC':
+           e==='extra'?'🎁 extra':e==='app'?'📲 app':e==='teste'?'🟡 em teste':'⚪ '+(e||'');
   }
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
 
-  /* agrupar por "grupo" */
   var grupos = {};
-  js.forEach(function(j){ var g = j.grupo || j.nome; (grupos[g] = grupos[g] || []).push(j); });
-
-  /* apps por último */
+  js.forEach(function(j){ var g=j.grupo||j.nome; (grupos[g]=grupos[g]||[]).push(j); });
   var nomes = Object.keys(grupos).sort(function(a,b){
-    var aa = (grupos[a][0].estado==='app')?1:0, bb=(grupos[b][0].estado==='app')?1:0;
-    return aa-bb;
+    var aa=(grupos[a][0].estado==='app')?1:0, bb=(grupos[b][0].estado==='app')?1:0; return aa-bb;
   });
 
-  el.innerHTML = nomes.map(function(g){
+  el.innerHTML = nomes.map(function(g, idx){
     var partes = grupos[g].slice().sort(function(a,b){ return (a.passo||1)-(b.passo||1); });
-    var ehApp = partes[0].estado === 'app';
-    var capa = partes[0].capa ? '<img src="'+partes[0].capa+'" alt="">' : (ehApp ? '📲' : '🎮');
-
-    /* todas as urls do grupo, na ordem (pra "instalar completo") */
+    var ehApp = partes[0].estado==='app';
+    var tema = temaDoJogo(g, ehApp);
     var urlsTodas = partes.map(function(p){ return ponte + '/' + p.apelido; });
 
-    /* botão principal */
-    var rotuloBtn = partes.length > 1 ? '⬇️ Instalar tudo (na ordem certa)' : '⬇️ Instalar';
-    var btnPrincipal = '<button class="btn grande" '
-      + 'onclick="enviarInstalacao('
-      + JSON.stringify(urlsTodas).replace(/"/g,'&quot;') + ','
-      + '&quot;' + g.replace(/"/g,'') + '&quot;)">'
-      + rotuloBtn + '</button>';
+    var rotuloBtn = partes.length>1 ? '⬇️ Instalar tudo (na ordem certa)' : '⬇️ Instalar';
+    var btnPrincipal = '<button class="btn grande" onclick="enviarInstalacao('
+      + esc(JSON.stringify(urlsTodas)) + ',&quot;' + esc(g) + '&quot;)">' + rotuloBtn + '</button>';
 
-    /* ordem + partes individuais (só quando tem mais de uma) */
     var detalhe = '';
-    if (partes.length > 1){
-      var ordem = '<div class="ordem">⬇️ Ordem: ' + partes.map(function(p,i){ return (i+1)+') '+(p.nome||''); }).join('  →  ') + '</div>';
+    if (partes.length>1){
+      var ordem = '<div class="ordem">⬇️ Ordem: ' + partes.map(function(p,i){ return (i+1)+') '+esc(p.nome); }).join('  →  ') + '</div>';
       var linhas = partes.map(function(p){
         var url = ponte + '/' + p.apelido;
-        var btn = '<button class="btn peq" onclick="enviarInstalacao([&quot;'+url+'&quot;],&quot;'+(p.nome||'').replace(/"/g,'')+'&quot;)">⬇️ só esta</button>';
-        return '<div class="parte"><div class="nome"><span class="num">'+(p.passo||1)+'</span>'
-          + (p.nome||'') + ' <span class="bolinha">'+rotuloEstado(p.estado)+' · '+(p.tamanho||'')+'</span></div>'
-          + btn + '</div>';
+        var btn = '<button class="btn peq" onclick="enviarInstalacao([&quot;'+url+'&quot;],&quot;'+esc(p.nome)+'&quot;)">⬇️ só esta</button>';
+        return '<div class="parte"><div class="nome"><span class="num">'+(p.passo||1)+'</span>'+esc(p.nome)
+          + ' <span class="bolinha">'+rotuloEstado(p.estado)+' · '+esc(p.tamanho)+'</span></div>'+btn+'</div>';
       }).join('');
-      detalhe = ordem + '<div class="partes">' + linhas + '</div>';
+      detalhe = ordem + '<div class="partes">'+linhas+'</div>';
     } else {
-      var p0 = partes[0];
-      detalhe = '<div class="tit"><div class="meta">'+rotuloEstado(p0.estado)+' · '+(p0.tamanho||'')+'</div></div>';
+      detalhe = '<div class="meta">'+rotuloEstado(partes[0].estado)+' · '+esc(partes[0].tamanho)+'</div>';
     }
 
-    return '<div class="jogo"><div class="cab">'
-      + '<div class="capa">'+capa+'</div>'
-      + '<div class="tit"><h3>'+g+'</h3>'
-      + (partes.length===1 ? '<div class="meta">'+rotuloEstado(partes[0].estado)+' · '+(partes[0].tamanho||'')+'</div>' : '')
-      + '</div></div>'
-      + (partes.length>1 ? detalhe : '')
-      + btnPrincipal
+    return '<div class="jogo" style="animation-delay:'+(idx*0.07)+'s">'
+      + '<div class="banner" style="background:'+tema.grad+'"><span class="ic">'+tema.ic+'</span><h3>'+esc(g)+'</h3></div>'
+      + '<div class="corpo">'+detalhe+btnPrincipal+'</div>'
       + '</div>';
   }).join('');
 
 }).catch(function(e){
   document.getElementById('lista').innerHTML = '<div class="vazio">Erro ao ler a lista: '+e.message+'</div>';
 });
+
+/* ============ MÚSICA AMBIENTE (gerada por código, com botão liga/desliga) ============ */
+/* Feita com Web Audio (sem arquivo, sem copyright). Começa DESLIGADA. Se o navegador do PS4
+   não aguentar, não quebra nada — só não toca. */
+var ac=null, master=null, osc=[], lfo=null, troca=null, tocando=false;
+var ACORDES = [ [130.81,164.81,196.00], [110.00,146.83,174.61], [146.83,185.00,220.00], [98.00,146.83,196.00] ];
+var passo=0;
+
+function ligarMusica(){
+  try{
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) throw new Error('sem webaudio');
+    ac = ac || new AC();
+    if (ac.state === 'suspended' && ac.resume) ac.resume();
+    master = ac.createGain(); master.gain.value = 0; master.connect(ac.destination);
+    var tipos = ['sine','triangle','sine'];
+    osc = ACORDES[0].map(function(f,i){
+      var o = ac.createOscillator(); o.type = tipos[i]; o.frequency.value = f;
+      var g = ac.createGain(); g.gain.value = (i===0?0.5:0.32);
+      o.connect(g); g.connect(master); o.start(); o._g=g; return o;
+    });
+    /* leve ondulação de volume */
+    lfo = ac.createOscillator(); lfo.type='sine'; lfo.frequency.value=0.08;
+    var lg = ac.createGain(); lg.gain.value=0.015; lfo.connect(lg); lg.connect(master.gain); lfo.start();
+    /* troca de acorde a cada 7s, bem suave */
+    troca = setInterval(function(){
+      passo=(passo+1)%ACORDES.length;
+      osc.forEach(function(o,i){ try{ o.frequency.setTargetAtTime(ACORDES[passo][i], ac.currentTime, 1.2); }catch(e){} });
+    }, 7000);
+    master.gain.setTargetAtTime(0.06, ac.currentTime, 1.5); /* fade in */
+    tocando=true;
+  }catch(e){ tocando=false; }
+}
+function desligarMusica(){
+  if(!ac) return;
+  try{ master.gain.setTargetAtTime(0, ac.currentTime, 0.6); }catch(e){}
+  if(troca){ clearInterval(troca); troca=null; }
+  setTimeout(function(){
+    try{ osc.forEach(function(o){ o.stop(); }); }catch(e){}
+    try{ lfo.stop(); }catch(e){}
+    osc=[];
+  }, 900);
+  tocando=false;
+}
+function toggleMusica(){
+  var b=document.getElementById('btnMus');
+  if(!tocando){ ligarMusica(); if(tocando){ b.className='btnmus on'; b.innerHTML='🔇 Desligar música'; } }
+  else{ desligarMusica(); b.className='btnmus'; b.innerHTML='🔊 Ligar música'; }
+}
 </script>
 </body>
 </html>
