@@ -88,6 +88,50 @@
       "tamanho": "pequeno",
       "estado": "dlc",
       "capa": ""
+    },
+    {
+      "apelido": "elden-gesture",
+      "nome": "DLC Bonus Gesture",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 5,
+      "arquivo": "EldenRing-BonusGesture-DLC.pkg",
+      "id": "1tU9VS-XdRDtDUzLOFm2Lgi4QxSdYmvh9",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-artbook",
+      "nome": "Extra: Artbook e Trilha Sonora",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 6,
+      "arquivo": "EldenRing-Artbook-Soundtrack.pkg",
+      "id": "130RK_wjInMTKn6NlBGrBN3gUbQl2fObv",
+      "tamanho": "932 MB",
+      "estado": "extra",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-artbook-up",
+      "nome": "Extra: Artbook atualização 1.01",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 7,
+      "arquivo": "EldenRing-Artbook-update101.pkg",
+      "id": "1xR88qVCeUe3u3ual1ATxMUeJQlNaggQt",
+      "tamanho": "950 MB",
+      "estado": "correcao",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-guia",
+      "nome": "Extra: Guia de Aventura",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 8,
+      "arquivo": "EldenRing-AdventureGuide.pkg",
+      "id": "1N3KVzpmjboIA7A82RtIU7CdNZNX1Z2sz",
+      "tamanho": "776 MB",
+      "estado": "extra",
+      "capa": ""
     }
   ]
 }

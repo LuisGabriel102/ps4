@@ -56,7 +56,7 @@ fetch('jogos.json?v=' + Date.now()).then(r => r.json()).then(d => {
     var capa = partes[0].capa ? '<img src="'+partes[0].capa+'" alt="">' : '🎮';
     var ordem = partes.length > 1 ? '<div class="ordem">⬇️ Baixe nesta ordem: ' + partes.map(function(p,i){ return (i+1)+') '+(p.nome||''); }).join('  →  ') + '</div>' : '';
     var blocos = partes.map(function(p){
-      var cor = p.estado === 'pronto' ? '🟢 pronto' : (p.estado === 'correcao' ? '🩹 correção' : (p.estado === 'dlc' ? '🧩 DLC' : (p.estado === 'teste' ? '🟡 em teste' : '⚪ '+(p.estado||''))));
+      var cor = p.estado === 'pronto' ? '🟢 pronto' : (p.estado === 'correcao' ? '🩹 correção' : (p.estado === 'dlc' ? '🧩 DLC' : (p.estado === 'extra' ? '🎁 extra' : (p.estado === 'teste' ? '🟡 em teste' : '⚪ '+(p.estado||'')))));
       var link = ponte + '/' + p.apelido;
       var id_ok = p.id && p.id.indexOf('COLOQUE') < 0 && pronto;
       var caixa = id_ok
