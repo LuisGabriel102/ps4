@@ -1,2 +1,3 @@
 games https://luisgabriel102.github.io/ps4/pkgi/games.tsv
 updates https://luisgabriel102.github.io/ps4/pkgi/updates.tsv
+dlcs https://luisgabriel102.github.io/ps4/pkgi/dlcs.tsv
