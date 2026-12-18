@@ -21,11 +21,11 @@
     },
     {
       "apelido": "masseffect",
-      "nome": "Mass Effect LE — correção PT-BR (precisa do jogo base)",
-      "arquivo": "MassEffectLE-PTBR-patch.pkg",
-      "id": "1l7TSEbAX6y5XlSoHyTbLPuqaL7yon5Pr",
-      "tamanho": "1,8 GB",
-      "estado": "patch",
+      "nome": "Mass Effect Legendary Edition",
+      "arquivo": "MassEffectLE-PTBR-completo.pkg",
+      "id": "1NKhtu6M_pRwST64c2R3F5RAOTFL603li",
+      "tamanho": "68,9 GB",
+      "estado": "pronto",
       "capa": ""
     }
   ]
