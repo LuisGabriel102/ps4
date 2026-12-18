@@ -1,0 +1,22 @@
+{
+ "DATA": {
+  "https://ponte-ps4.volley-sync.workers.dev/app-apollo": {
+   "region": null,
+   "name": "Apollo Save Tool",
+   "version": "2.4.0",
+   "release": null,
+   "size": 22806528,
+   "min_fw": null,
+   "cover_url": null
+  },
+  "https://ponte-ps4.volley-sync.workers.dev/app-onefamily": {
+   "region": null,
+   "name": "OneFamily (controle PS5)",
+   "version": "1.2.3",
+   "release": null,
+   "size": 8781824,
+   "min_fw": null,
+   "cover_url": null
+  }
+ }
+}
