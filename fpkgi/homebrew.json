@@ -17,6 +17,15 @@
    "size": 8781824,
    "min_fw": null,
    "cover_url": null
+  },
+  "https://ponte-ps4.volley-sync.workers.dev/app-instalador": {
+   "region": null,
+   "name": "Instalador (motor da nossa loja)",
+   "version": "0.0.10",
+   "release": null,
+   "size": 6619136,
+   "min_fw": null,
+   "cover_url": null
   }
  }
 }

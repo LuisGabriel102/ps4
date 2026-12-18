@@ -154,6 +154,17 @@
       "tamanho": "8,8 MB",
       "estado": "app",
       "capa": ""
+    },
+    {
+      "apelido": "app-instalador",
+      "nome": "Instalador (motor da loja)",
+      "grupo": "Apps do PS4",
+      "passo": 3,
+      "arquivo": "RemotePkgInstallerNextGen.pkg",
+      "id": "1Ua50j9T0Ka66HdzaXm55gub6x6Mr0sDD",
+      "tamanho": "6,3 MB",
+      "estado": "app",
+      "capa": ""
     }
   ]
 }
