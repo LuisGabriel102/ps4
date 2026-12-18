@@ -44,6 +44,50 @@
       "tamanho": "1,8 GB",
       "estado": "correcao",
       "capa": ""
+    },
+    {
+      "apelido": "elden",
+      "nome": "Jogo base (1.00)",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 1,
+      "arquivo": "EldenRing-1.00-base.pkg",
+      "id": "15rOAxkezaInfuon6I9951PhIyubSAzGc",
+      "tamanho": "39,8 GB",
+      "estado": "pronto",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-update",
+      "nome": "Atualização 1.24",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 2,
+      "arquivo": "EldenRing-1.24-update.pkg",
+      "id": "1x12bp6xurOcD1RS6F_G4jaSqdNJiHV_d",
+      "tamanho": "10 MB",
+      "estado": "correcao",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-sote",
+      "nome": "DLC Shadow of the Erdtree",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 3,
+      "arquivo": "EldenRing-ShadowOfTheErdtree-DLC.pkg",
+      "id": "1k18ysYbtApxkiDBctXmFU3E4faybubfr",
+      "tamanho": "8,5 GB",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "elden-tarnished",
+      "nome": "DLC Tarnished Pack",
+      "grupo": "Elden Ring (para o nosso mod)",
+      "passo": 4,
+      "arquivo": "EldenRing-TarnishedPack-DLC.pkg",
+      "id": "1v3NdEglWsh1nJFNojt77UeCbG1n2OfP6",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
     }
   ]
 }
