@@ -9,6 +9,24 @@
       "tamanho": "6,2 GB",
       "estado": "pronto",
       "capa": ""
+    },
+    {
+      "apelido": "lanoire",
+      "nome": "L.A. Noire",
+      "arquivo": "LA-Noire-PTBR-v4.pkg",
+      "id": "13gn3SVetnxFOGiovF2U4KIWLzALVD-0c",
+      "tamanho": "17,8 GB",
+      "estado": "pronto",
+      "capa": ""
+    },
+    {
+      "apelido": "masseffect",
+      "nome": "Mass Effect LE — correção PT-BR (precisa do jogo base)",
+      "arquivo": "MassEffectLE-PTBR-patch.pkg",
+      "id": "1l7TSEbAX6y5XlSoHyTbLPuqaL7yon5Pr",
+      "tamanho": "1,8 GB",
+      "estado": "patch",
+      "capa": ""
     }
   ]
 }
