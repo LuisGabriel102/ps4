@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meus jogos traduzidos — PS4</title>
+<style>
+  :root{ --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447; --txt:#e8edf7; --sub:#9aa7c2; --azul:#3b82f6; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:24px 16px 8px;text-align:center}
+  .topo h1{margin:0;font-size:28px}
+  .topo a{color:var(--sub);font-size:15px;text-decoration:none}
+  .wrap{max-width:900px;margin:0 auto;padding:12px 16px 60px}
+  .aviso{background:#20283a;border:1px solid var(--linha);border-radius:12px;padding:12px 14px;margin:12px 0;color:var(--sub);font-size:15px}
+  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:16px;margin-bottom:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .capa{width:90px;height:120px;border-radius:10px;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:40px;flex:0 0 auto;overflow:hidden}
+  .capa img{width:100%;height:100%;object-fit:cover}
+  .meio{flex:1 1 220px;min-width:0}
+  .meio h3{margin:0 0 4px;font-size:21px}
+  .meio p{margin:0;color:var(--sub);font-size:15px}
+  .bolinha{font-size:14px}
+  .url{margin-top:8px;background:#0b0e14;border:1px solid var(--linha);border-radius:8px;padding:8px 10px;font-family:monospace;font-size:16px;color:#86efac;word-break:break-all;user-select:all}
+  .rotulo{font-size:13px;color:var(--sub);margin-top:8px}
+  .vazio{color:var(--sub);text-align:center;padding:30px}
+</style>
+</head>
+<body>
+  <div class="topo">
+    <h1>📥 Meus jogos traduzidos</h1>
+    <a href="./">⟵ voltar para a Central</a>
+  </div>
+  <div class="wrap">
+    <div class="aviso">
+      No PS4 (já desbloqueado), abra o <b>instalador de pacotes</b> do GoldHEN e digite o endereço que aparece em cada jogo. O PS4 baixa direto do seu Drive, pela ponte do Cloudflare.
+    </div>
+    <div id="lista"><div class="vazio">carregando…</div></div>
+  </div>
+
+<script>
+fetch('jogos.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  var ponte = (d.ponte || '').replace(/\/+$/, '');
+  var el = document.getElementById('lista');
+  var js = (d.jogos || []);
+  if (!js.length) { el.innerHTML = '<div class="vazio">Nenhum jogo na lista ainda.</div>'; return; }
+  el.innerHTML = js.map(function(j){
+    var cor = j.estado === 'pronto' ? '🟢 pronto' : (j.estado === 'teste' ? '🟡 em teste' : '⚪ ' + (j.estado||''));
+    var capa = j.capa ? '<img src="'+j.capa+'" alt="">' : '🎮';
+    var pronto = j.id && j.id.indexOf('COLOQUE') < 0 && ponte.indexOf('SEU-SUBDOMINIO') < 0;
+    var link = ponte + '/' + j.apelido;
+    var caixa = pronto
+      ? '<div class="rotulo">Endereço para o instalador do PS4:</div><div class="url">'+link+'</div>'
+      : '<div class="rotulo">⏳ falta ligar a ponte / o id do Drive deste jogo</div>';
+    return '<div class="jogo"><div class="capa">'+capa+'</div><div class="meio">'+
+      '<h3>'+j.nome+'</h3>'+
+      '<p class="bolinha">'+cor+' · '+(j.tamanho||'')+'</p>'+ caixa +
+      '</div></div>';
+  }).join('');
+}).catch(function(e){
+  document.getElementById('lista').innerHTML = '<div class="vazio">Erro ao ler a lista: '+e.message+'</div>';
+});
+</script>
+</body>
+</html>

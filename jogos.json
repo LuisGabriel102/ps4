@@ -1,0 +1,14 @@
+{
+  "ponte": "https://ponte-ps4.SEU-SUBDOMINIO.workers.dev",
+  "jogos": [
+    {
+      "apelido": "deadpool",
+      "nome": "Deadpool",
+      "arquivo": "Deadpool-PTBR-v4.pkg",
+      "id": "COLOQUE_O_ID_DO_DRIVE",
+      "tamanho": "6,2 GB",
+      "estado": "pronto",
+      "capa": ""
+    }
+  ]
+}
