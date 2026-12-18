@@ -1,0 +1,31 @@
+{
+ "DATA": {
+  "https://ponte-ps4.volley-sync.workers.dev/masseffect-patch": {
+   "region": null,
+   "name": "Mass Effect LE - correcao 01.05 (+mods)",
+   "version": "01.05",
+   "release": null,
+   "size": 1801912320,
+   "min_fw": null,
+   "cover_url": null
+  },
+  "https://ponte-ps4.volley-sync.workers.dev/elden-update": {
+   "region": null,
+   "name": "Elden Ring - atualizacao 1.24",
+   "version": "1.24",
+   "release": null,
+   "size": 10092544,
+   "min_fw": null,
+   "cover_url": null
+  },
+  "https://ponte-ps4.volley-sync.workers.dev/elden-artbook-up": {
+   "region": null,
+   "name": "Elden Ring Artbook - atualizacao 1.01",
+   "version": "1.01",
+   "release": null,
+   "size": 949944320,
+   "min_fw": null,
+   "cover_url": null
+  }
+ }
+}
