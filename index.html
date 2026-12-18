@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS4 do Gabriel — Central</title>
+<style>
+  :root{ --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447; --txt:#e8edf7; --sub:#9aa7c2;
+         --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444; --roxo:#8b5cf6; }
+  *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:26px 18px 10px;text-align:center}
+  .topo h1{margin:0;font-size:30px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:16px}
+  .fw{display:inline-block;margin-top:12px;background:var(--card2);border:1px solid var(--linha);
+      border-radius:999px;padding:8px 16px;font-size:16px}
+  .fw b{color:var(--verde)}
+  .wrap{max-width:1000px;margin:0 auto;padding:12px 16px 60px}
+  .aviso{background:#2a2033;border:1px solid var(--roxo);border-radius:14px;padding:14px 16px;margin:14px 0;font-size:16px}
+  .aviso b{color:#d8b4fe}
+  h2{margin:26px 0 10px;font-size:21px;border-left:5px solid var(--azul);padding-left:10px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:16px;
+        text-decoration:none;color:var(--txt);display:flex;flex-direction:column;gap:8px;transition:.15s}
+  a.card:hover,a.card:focus{background:var(--card2);border-color:var(--azul);transform:translateY(-2px);outline:none}
+  .emoji{font-size:40px;line-height:1}
+  .card h3{margin:2px 0;font-size:19px}
+  .card p{margin:0;color:var(--sub);font-size:15px}
+  .tag{align-self:flex-start;margin-top:4px;font-size:13px;padding:3px 9px;border-radius:999px;background:var(--card2);border:1px solid var(--linha)}
+  .t-ok{color:#86efac;border-color:#2f6b45} .t-cuid{color:#fde68a;border-color:#6b5a2f} .t-of{color:#93c5fd;border-color:#2f4e6b}
+  .passos{counter-reset:p;list-style:none;padding:0;margin:0}
+  .passos li{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px 14px 12px 52px;position:relative;margin-bottom:10px;font-size:16px}
+  .passos li::before{counter-increment:p;content:counter(p);position:absolute;left:12px;top:50%;transform:translateY(-50%);
+     width:28px;height:28px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .rodape{text-align:center;color:var(--sub);font-size:13px;margin-top:34px}
+</style>
+</head>
+<body>
+  <div class="topo">
+    <h1>🎮 PS4 do Gabriel</h1>
+    <p>Minha central — desbloqueio, jogos traduzidos e mods</p>
+    <div class="fw">Sistema: <b>13.52</b> · dá para desbloquear · <b>não atualizar</b></div>
+  </div>
+
+  <div class="wrap">
+
+    <div class="aviso">
+      ⚠️ <b>Antes de tudo:</b> no PS4, vá em <b>Ajustes → Atualização do software do sistema</b> e
+      <b>desligue a atualização automática</b>. A versão 13.52 é a última que dá para desbloquear; a 14.00 já não dá, e não existe voltar atrás.
+    </div>
+
+    <h2>🔓 Desbloquear (toda vez que ligar)</h2>
+    <p style="color:var(--sub);margin-top:0">O desbloqueio não é permanente: quando o PS4 desliga, ele sai. É só abrir esta página de novo e tocar no botão. Leva uns 2 minutos.</p>
+    <div class="grade">
+      <a class="card" id="btn-exploit" href="#" target="_blank" rel="noopener">
+        <span class="emoji">🚀</span>
+        <h3>Ligar o desbloqueio</h3>
+        <p>Abre o exploit do 13.52 e carrega o GoldHEN.</p>
+        <span class="tag t-of">configurar o link</span>
+      </a>
+      <a class="card" id="btn-goldhen" href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener">
+        <span class="emoji">🟡</span>
+        <h3>GoldHEN (oficial)</h3>
+        <p>O menu de mods e de instalar PKG. Só baixar do GitHub oficial.</p>
+        <span class="tag t-of">github oficial</span>
+      </a>
+    </div>
+
+    <h2>📥 Meus jogos traduzidos (PKG)</h2>
+    <div class="grade">
+      <div class="card">
+        <span class="emoji">🩸</span>
+        <h3>Deadpool PT-BR</h3>
+        <p>Versão 4, com os vídeos em português.</p>
+        <span class="tag t-ok">pronto</span>
+      </div>
+    </div>
+
+    <h2>🛠️ Mods</h2>
+    <div class="grade">
+      <a class="card" href="https://luisgabriel102.github.io/mods-switch/" target="_blank" rel="noopener">
+        <span class="emoji">🧩</span>
+        <h3>Página de Mods</h3>
+        <p>Aba PS4 desbloqueado: 41 jogos com ideias de mod.</p>
+        <span class="tag t-of">minha página</span>
+      </a>
+      <a class="card" href="https://luisgabriel102.github.io/estante-ps4/" target="_blank" rel="noopener">
+        <span class="emoji">📚</span>
+        <h3>Estante do PS4</h3>
+        <p>Meus jogos, favoritos ★ e quero baixar ♥.</p>
+        <span class="tag t-of">minha página</span>
+      </a>
+    </div>
+
+    <h2>📖 Passo a passo (primeira vez)</h2>
+    <ol class="passos">
+      <li>Desligar a atualização automática (aviso roxo lá em cima).</li>
+      <li>No navegador do PS4, abrir esta página.</li>
+      <li>Tocar em <b>🚀 Ligar o desbloqueio</b> e esperar (~2 min, a tela pisca).</li>
+      <li>Quando aparecer a mensagem do GoldHEN, está ligado.</li>
+      <li>Instalar os PKG pelo <b>Debug Settings</b> ou pelo menu do GoldHEN.</li>
+      <li>Desligou o PS4? É só repetir do passo 2.</li>
+    </ol>
+
+    <div class="aviso" style="border-color:var(--verde);background:#16251b">
+      💡 <b>Esta página é nossa.</b> Dá para mudar tudo: botões, fotos, cores, adicionar cada jogo traduzido com a capa, lista de payloads favoritos, o que a gente quiser. É só me pedir.
+    </div>
+
+    <div class="rodape">Feito para o Gabriel · uso caseiro, sem internet nos jogos · atualizo quando ele pedir</div>
+  </div>
+
+<script>
+  // O link do botão de desbloqueio fica aqui, para a gente trocar fácil quando sair uma versão nova.
+  // Deixe o endereço do exploit do 13.52 na linha abaixo (entre as aspas).
+  var LINK_EXPLOIT = "https://raw13g.github.io/";
+  (function(){
+    var b = document.getElementById('btn-exploit');
+    if (LINK_EXPLOIT) { b.href = LINK_EXPLOIT; }
+    else {
+      b.addEventListener('click', function(e){
+        e.preventDefault();
+        alert("Falta colocar o endereço do exploit do 13.52.\nAbra o index.html e preencha a linha LINK_EXPLOIT.");
+      });
+    }
+  })();
+</script>
+</body>
+</html>
