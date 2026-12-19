@@ -52,7 +52,7 @@
     <div class="aviso" style="border-color:var(--verde);background:#13251a">
       🎮 <b>COMEÇAR AQUI — pra jogar (4 passos):</b>
       <ol class="passos" style="margin-top:12px;margin-bottom:4px">
-        <li><b>Ligar o desbloqueio:</b> toque em <b>🚀 Ligar o desbloqueio</b> (logo abaixo) e espere a tela piscar (~2 min).</li>
+        <li><b>Ligar o desbloqueio:</b> toque em <b>🚀 Ligar o desbloqueio</b> (nossa página em português, logo abaixo). Toque em «Começar» e espere a tela verde «PRONTO 🎉».</li>
         <li><b>Abrir o motor:</b> na tela do PS4, abra uma vez o app <b>Instalador</b> (o do pendrive). Pode deixar aberto.</li>
         <li><b>Baixar o 1º jogo:</b> volte aqui, toque em <b>🎮 Abrir a Loja</b>, escolha o <b>Deadpool</b> (o mais leve, 6,2 GB) e toque em <b>⬇️ Instalar</b>. O download aparece na <b>tela inicial</b> do PS4. 🎉</li>
         <li><b>Se a Loja não funcionar:</b> veja o quadro amarelo <b>«Plano B»</b> logo abaixo da Loja.</li>
@@ -62,11 +62,11 @@
     <h2>🔓 Desbloquear (toda vez que ligar)</h2>
     <p style="color:var(--sub);margin-top:0">O desbloqueio não é permanente: quando o PS4 desliga, ele sai. É só abrir esta página de novo e tocar no botão. Leva uns 2 minutos.</p>
     <div class="grade">
-      <a class="card" id="btn-exploit" href="#" target="_blank" rel="noopener">
+      <a class="card" id="btn-exploit" href="desbloqueio/">
         <span class="emoji">🚀</span>
         <h3>Ligar o desbloqueio</h3>
-        <p>Abre o exploit do 13.52 e carrega o GoldHEN.</p>
-        <span class="tag t-of">configurar o link</span>
+        <p>Nossa página em português, com passo a passo e tela «PRONTO 🎉».</p>
+        <span class="tag t-ok">nossa página · PT-BR</span>
       </a>
       <a class="card" id="btn-goldhen" href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener">
         <span class="emoji">🟡</span>
@@ -208,20 +208,7 @@
     <div class="rodape">Feito para o Gabriel · uso caseiro, sem internet nos jogos · atualizo quando ele pedir</div>
   </div>
 
-<script>
-  // O link do botão de desbloqueio fica aqui, para a gente trocar fácil quando sair uma versão nova.
-  // Deixe o endereço do exploit do 13.52 na linha abaixo (entre as aspas).
-  var LINK_EXPLOIT = "https://raw13g.github.io/";
-  (function(){
-    var b = document.getElementById('btn-exploit');
-    if (LINK_EXPLOIT) { b.href = LINK_EXPLOIT; }
-    else {
-      b.addEventListener('click', function(e){
-        e.preventDefault();
-        alert("Falta colocar o endereço do exploit do 13.52.\nAbra o index.html e preencha a linha LINK_EXPLOIT.");
-      });
-    }
-  })();
-</script>
+<!-- O botão do desbloqueio agora aponta para a nossa própria página (/desbloqueio/).
+     Motor conferido por impressão digital (SHA-256). Em PT-BR, com botão de idioma. -->
 </body>
 </html>

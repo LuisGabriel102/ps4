@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Ligar o desbloqueio</title>
+<style>
+  :root{
+    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
+    --txt:#e8edf7; --sub:#9aa7c2;
+    --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--txt);
+    font-family:"Segoe UI",system-ui,Arial,sans-serif; line-height:1.55;
+    min-height:100vh; display:flex; flex-direction:column;
+  }
+  .topo{
+    padding:18px 16px; text-align:center;
+    background:#0b0e14; border-bottom:1px solid var(--linha);
+    position:relative;
+  }
+  .topo h1{margin:0; font-size:22px}
+  .topo p{margin:4px 0 0; color:var(--sub); font-size:14px}
+  .idiomas{
+    position:absolute; top:12px; right:12px;
+    display:flex; gap:6px;
+  }
+  .idiomas button{
+    background:var(--card2); color:var(--txt); border:1px solid var(--linha);
+    border-radius:999px; padding:6px 10px; font-size:14px; cursor:pointer;
+    min-width:52px;
+  }
+  .idiomas button.ativo{background:var(--azul); border-color:var(--azul); font-weight:700}
+  .idiomas button:focus{outline:2px solid var(--amarelo); outline-offset:2px}
+
+  main{flex:1; padding:18px 16px 32px; max-width:720px; margin:0 auto; width:100%}
+
+  .passo{
+    background:var(--card); border:1px solid var(--linha); border-radius:16px;
+    padding:18px 16px; margin-bottom:14px;
+  }
+  .passo h2{margin:0 0 6px; font-size:20px}
+  .passo p{margin:0; color:var(--sub); font-size:16px}
+  .numero{
+    display:inline-flex; width:30px; height:30px; border-radius:50%;
+    background:var(--azul); color:#fff; align-items:center; justify-content:center;
+    font-weight:700; margin-right:10px; vertical-align:middle;
+  }
+
+  .botaoGrande{
+    display:block; width:100%; padding:20px 16px; margin:14px 0 0;
+    background:var(--azul); color:#fff; border:none; border-radius:16px;
+    font-size:22px; font-weight:700; cursor:pointer; text-align:center;
+    text-decoration:none;
+  }
+  .botaoGrande:focus{outline:3px solid var(--amarelo); outline-offset:2px}
+  .botaoGrande.verde{background:var(--verde)}
+  .botaoGrande.cinza{background:var(--card2); color:var(--txt); border:1px solid var(--linha)}
+
+  .status{
+    text-align:center; padding:28px 16px; border-radius:16px;
+    border:1px solid var(--linha); background:var(--card); margin-bottom:14px;
+  }
+  .status .emoji{font-size:48px; display:block; margin-bottom:8px}
+  .status h2{margin:0 0 6px; font-size:24px}
+  .status p{margin:0; color:var(--sub); font-size:16px}
+  .status.ok h2{color:#86efac}
+  .status.erro h2{color:#fca5a5}
+  .status.andando h2{color:#93c5fd}
+
+  .rodinha{
+    width:46px; height:46px; margin:0 auto 10px;
+    border:5px solid var(--linha); border-top-color:var(--verde);
+    border-radius:50%; animation:gira .9s linear infinite;
+  }
+  @keyframes gira{to{transform:rotate(360deg)}}
+
+  .barra{
+    width:100%; height:10px; background:var(--card2); border-radius:999px;
+    overflow:hidden; margin-top:12px;
+  }
+  .barra > div{
+    height:100%; width:0%; background:var(--azul);
+    transition:width .35s ease;
+  }
+
+  .ajuda{
+    background:#251f10; border:1px solid var(--amarelo); border-radius:14px;
+    padding:12px 14px; font-size:15px; margin-top:14px;
+  }
+  .ajuda b{color:#fde68a}
+
+  .rodape{
+    text-align:center; color:var(--sub); font-size:12px;
+    padding:14px 16px; border-top:1px solid var(--linha);
+  }
+  .oculto{display:none !important}
+  .central{text-align:center}
+  a{color:#93c5fd}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1 id="t-titulo">🔓 Ligar o desbloqueio</h1>
+  <p id="t-sub">Sistema 13.52 · uso caseiro</p>
+  <div class="idiomas" role="group" aria-label="Idioma">
+    <button type="button" id="bt-pt" class="ativo" aria-pressed="true">🇧🇷 PT</button>
+    <button type="button" id="bt-en" aria-pressed="false">🇺🇸 EN</button>
+  </div>
+</div>
+
+<main>
+
+  <!-- TELA 1: antes de começar -->
+  <section id="tela-inicio">
+    <div class="passo">
+      <h2><span class="numero">1</span><span id="t-p1h">Deixe o PS4 ligado e conectado</span></h2>
+      <p id="t-p1p">Na mesma rede do seu Wi-Fi. Não precisa de cabo nem de pendrive.</p>
+    </div>
+    <div class="passo">
+      <h2><span class="numero">2</span><span id="t-p2h">Toque no botão abaixo</span></h2>
+      <p id="t-p2p">A tela vai piscar. Isso é normal. Leva uns 2 minutos.</p>
+    </div>
+    <div class="passo">
+      <h2><span class="numero">3</span><span id="t-p3h">Espere aparecer «PRONTO»</span></h2>
+      <p id="t-p3p">Quando terminar, aparece uma tela verde. Aí o desbloqueio está ligado.</p>
+    </div>
+    <button type="button" id="bt-comecar" class="botaoGrande">🚀 <span id="t-bt-comecar">Começar o desbloqueio</span></button>
+
+    <div class="ajuda">
+      <b id="t-ajuda-h">💡 Dica:</b> <span id="t-ajuda-p">deixe esta página como a página inicial do navegador do PS4. Assim ela abre sozinha quando você liga o console.</span>
+    </div>
+  </section>
+
+  <!-- TELA 2: andando -->
+  <section id="tela-andando" class="oculto">
+    <div class="status andando">
+      <div class="rodinha" aria-hidden="true"></div>
+      <h2 id="t-and-h">Ligando o desbloqueio…</h2>
+      <p id="t-and-p">Isso leva uns 2 minutos. Não feche a página. A tela pode piscar — é normal.</p>
+      <div class="barra" aria-hidden="true"><div id="barra"></div></div>
+      <p class="central" id="t-and-etapa" style="margin-top:10px;font-size:14px"></p>
+    </div>
+  </section>
+
+  <!-- TELA 3: deu certo -->
+  <section id="tela-pronto" class="oculto">
+    <div class="status ok">
+      <span class="emoji">🎉</span>
+      <h2 id="t-ok-h">PRONTO!</h2>
+      <p id="t-ok-p">O desbloqueio está ligado. Agora é só abrir a Loja e escolher um jogo.</p>
+    </div>
+    <a href="http://loja-ps4.volley-sync.workers.dev" class="botaoGrande verde" id="bt-loja">🎮 <span id="t-bt-loja">Abrir a Loja de jogos</span></a>
+    <a href="../index.html" class="botaoGrande cinza" id="bt-central">🏠 <span id="t-bt-central">Voltar à Central</span></a>
+  </section>
+
+  <!-- TELA 4: deu erro -->
+  <section id="tela-erro" class="oculto">
+    <div class="status erro">
+      <span class="emoji">⚠️</span>
+      <h2 id="t-err-h">Não deu dessa vez</h2>
+      <p id="t-err-p">Isso é normal: às vezes não pega na primeira. Vamos tentar de novo.</p>
+    </div>
+    <button type="button" id="bt-retentar" class="botaoGrande">🔁 <span id="t-bt-retentar">Tentar de novo</span></button>
+    <a href="../index.html" class="botaoGrande cinza" id="bt-voltar">🏠 <span id="t-bt-voltar">Voltar à Central</span></a>
+
+    <div class="ajuda">
+      <b id="t-dica-h">💡 Se falhar 3 vezes seguidas:</b>
+      <span id="t-dica-p">reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.</span>
+    </div>
+  </section>
+
+</main>
+
+<div class="rodape">
+  <span id="t-rod">Feito para o Gabriel · motor original conferido por impressão digital · uso caseiro</span>
+</div>
+
+<script>
+  // ============================================================
+  // TEXTOS (PT-BR e EN) — tudo que aparece na tela vive aqui.
+  // Pra mudar/adicionar idioma, basta copiar o bloco PT e traduzir.
+  // ============================================================
+  var TEXTOS = {
+    "pt-BR": {
+      titulo: "🔓 Ligar o desbloqueio",
+      sub:    "Sistema 13.52 · uso caseiro",
+      p1h: "Deixe o PS4 ligado e conectado",
+      p1p: "Na mesma rede do seu Wi-Fi. Não precisa de cabo nem de pendrive.",
+      p2h: "Toque no botão abaixo",
+      p2p: "A tela vai piscar. Isso é normal. Leva uns 2 minutos.",
+      p3h: "Espere aparecer «PRONTO»",
+      p3p: "Quando terminar, aparece uma tela verde. Aí o desbloqueio está ligado.",
+      btComecar: "Começar o desbloqueio",
+      ajudaH: "💡 Dica:",
+      ajudaP: "deixe esta página como a página inicial do navegador do PS4. Assim ela abre sozinha quando você liga o console.",
+      andH: "Ligando o desbloqueio…",
+      andP: "Isso leva uns 2 minutos. Não feche a página. A tela pode piscar — é normal.",
+      etapa1: "Etapa 1 de 3: preparando…",
+      etapa2: "Etapa 2 de 3: trabalhando…",
+      etapa3: "Etapa 3 de 3: finalizando…",
+      okH: "PRONTO!",
+      okP: "O desbloqueio está ligado. Agora é só abrir a Loja e escolher um jogo.",
+      btLoja: "Abrir a Loja de jogos",
+      btCentral: "Voltar à Central",
+      errH: "Não deu dessa vez",
+      errP: "Isso é normal: às vezes não pega na primeira. Vamos tentar de novo.",
+      btRetentar: "Tentar de novo",
+      btVoltar: "Voltar à Central",
+      dicaH: "💡 Se falhar 3 vezes seguidas:",
+      dicaP: "reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.",
+      rod: "Feito para o Gabriel · motor original conferido por impressão digital · uso caseiro"
+    },
+    "en": {
+      titulo: "🔓 Enable jailbreak",
+      sub:    "Firmware 13.52 · home use",
+      p1h: "Keep the PS4 on and connected",
+      p1p: "On the same Wi-Fi as this device. No cable or pendrive needed.",
+      p2h: "Tap the button below",
+      p2p: "The screen may blink. That's normal. It takes about 2 minutes.",
+      p3h: "Wait for the «DONE» screen",
+      p3p: "When it finishes, a green screen appears. That means it's enabled.",
+      btComecar: "Start the jailbreak",
+      ajudaH: "💡 Tip:",
+      ajudaP: "set this page as the home page in the PS4 browser. That way it opens by itself when you turn the console on.",
+      andH: "Enabling the jailbreak…",
+      andP: "This takes about 2 minutes. Don't close the page. The screen may blink — that's normal.",
+      etapa1: "Step 1 of 3: preparing…",
+      etapa2: "Step 2 of 3: working…",
+      etapa3: "Step 3 of 3: finishing…",
+      okH: "DONE!",
+      okP: "The jailbreak is enabled. Open the store and pick a game.",
+      btLoja: "Open the game store",
+      btCentral: "Back to the hub",
+      errH: "It didn't work this time",
+      errP: "That's normal: sometimes it doesn't catch on the first try. Let's try again.",
+      btRetentar: "Try again",
+      btVoltar: "Back to the hub",
+      dicaH: "💡 If it fails 3 times in a row:",
+      dicaP: "restart the console (hold the power button until it fully turns off, wait 10 seconds, then turn it on again). Then come back here.",
+      rod: "Made for Gabriel · original engine checked by fingerprint · home use"
+    }
+  };
+
+  // ============================================================
+  // TROCAR IDIOMA
+  // ============================================================
+  var idiomaAtual = "pt-BR";
+  function aplicarIdioma(id){
+    idiomaAtual = id;
+    var t = TEXTOS[id];
+    document.documentElement.lang = id;
+    document.getElementById("t-titulo").textContent = t.titulo;
+    document.getElementById("t-sub").textContent    = t.sub;
+    document.getElementById("t-p1h").textContent = t.p1h;
+    document.getElementById("t-p1p").textContent = t.p1p;
+    document.getElementById("t-p2h").textContent = t.p2h;
+    document.getElementById("t-p2p").textContent = t.p2p;
+    document.getElementById("t-p3h").textContent = t.p3h;
+    document.getElementById("t-p3p").textContent = t.p3p;
+    document.getElementById("t-bt-comecar").textContent = t.btComecar;
+    document.getElementById("t-ajuda-h").textContent = t.ajudaH;
+    document.getElementById("t-ajuda-p").textContent = " " + t.ajudaP;
+    document.getElementById("t-and-h").textContent = t.andH;
+    document.getElementById("t-and-p").textContent = t.andP;
+    document.getElementById("t-ok-h").textContent = t.okH;
+    document.getElementById("t-ok-p").textContent = t.okP;
+    document.getElementById("t-bt-loja").textContent = t.btLoja;
+    document.getElementById("t-bt-central").textContent = t.btCentral;
+    document.getElementById("t-err-h").textContent = t.errH;
+    document.getElementById("t-err-p").textContent = t.errP;
+    document.getElementById("t-bt-retentar").textContent = t.btRetentar;
+    document.getElementById("t-bt-voltar").textContent = t.btVoltar;
+    document.getElementById("t-dica-h").textContent = t.dicaH;
+    document.getElementById("t-dica-p").textContent = " " + t.dicaP;
+    document.getElementById("t-rod").textContent = t.rod;
+
+    document.getElementById("bt-pt").classList.toggle("ativo", id === "pt-BR");
+    document.getElementById("bt-en").classList.toggle("ativo", id === "en");
+    document.getElementById("bt-pt").setAttribute("aria-pressed", id === "pt-BR" ? "true" : "false");
+    document.getElementById("bt-en").setAttribute("aria-pressed", id === "en"    ? "true" : "false");
+    try { localStorage.setItem("desbloq-idioma", id); } catch(e){}
+  }
+  document.getElementById("bt-pt").addEventListener("click", function(){ aplicarIdioma("pt-BR"); });
+  document.getElementById("bt-en").addEventListener("click", function(){ aplicarIdioma("en");    });
+
+  // idioma que o usuário já tinha escolhido antes
+  try {
+    var salvo = localStorage.getItem("desbloq-idioma");
+    if (salvo === "en" || salvo === "pt-BR") aplicarIdioma(salvo);
+  } catch(e){}
+
+  // ============================================================
+  // FLUXO DE TELAS
+  // ============================================================
+  function mostrar(tela){
+    ["tela-inicio","tela-andando","tela-pronto","tela-erro"].forEach(function(id){
+      document.getElementById(id).classList.add("oculto");
+    });
+    document.getElementById(tela).classList.remove("oculto");
+    window.scrollTo(0,0);
+  }
+
+  // Barra de progresso simulada: dá sensação de que está andando.
+  // O resultado real vem da página do motor (que abre numa aba nova
+  // ao tocar em «Começar»). Aqui só guiamos o usuário.
+  var tempoBarra = null;
+  function animarBarra(){
+    var pct = 0;
+    var el = document.getElementById("barra");
+    var txt = document.getElementById("t-and-etapa");
+    if (tempoBarra) clearInterval(tempoBarra);
+    el.style.width = "0%";
+    tempoBarra = setInterval(function(){
+      pct += 1;
+      if (pct > 95) pct = 95; // nunca chega em 100% sozinho
+      el.style.width = pct + "%";
+      var t = TEXTOS[idiomaAtual];
+      if      (pct < 33) txt.textContent = t.etapa1;
+      else if (pct < 66) txt.textContent = t.etapa2;
+      else               txt.textContent = t.etapa3;
+    }, 1200);
+  }
+  function pararBarra(){
+    if (tempoBarra){ clearInterval(tempoBarra); tempoBarra = null; }
+  }
+
+  document.getElementById("bt-comecar").addEventListener("click", function(){
+    mostrar("tela-andando");
+    animarBarra();
+    // abre a tela do motor numa aba nova (como funciona no PS4 hoje)
+    try {
+      window.open("jb.html", "_blank", "noopener");
+    } catch(e){}
+  });
+
+  document.getElementById("bt-retentar").addEventListener("click", function(){
+    mostrar("tela-andando");
+    animarBarra();
+    try { window.open("jb.html", "_blank", "noopener"); } catch(e){}
+  });
+
+  // ============================================================
+  // PONTE COM O MOTOR
+  // Quando a página do motor termina, ela avisa a gente.
+  // Se der certo → tela PRONTO. Se não → tela TENTAR DE NOVO.
+  // Se o usuário fechar a aba do motor, a gente mostra «Tentar de novo»
+  // depois de ~3 minutos sem resposta.
+  // ============================================================
+  window.addEventListener("message", function(ev){
+    if (!ev || !ev.data) return;
+    var tipo = ev.data.tipo || ev.data.type;
+    if (tipo === "desbloqueio-ok") {
+      pararBarra();
+      document.getElementById("barra").style.width = "100%";
+      mostrar("tela-pronto");
+    } else if (tipo === "desbloqueio-erro") {
+      pararBarra();
+      mostrar("tela-erro");
+    }
+  });
+
+  // segurança: depois de 3 minutos sem resposta, mostra «tentar de novo»
+  (function(){
+    var timeoutGrande = null;
+    function resetar(){
+      if (timeoutGrande) clearTimeout(timeoutGrande);
+      timeoutGrande = setTimeout(function(){
+        if (!document.getElementById("tela-andando").classList.contains("oculto")) {
+          pararBarra();
+          mostrar("tela-erro");
+        }
+      }, 3 * 60 * 1000);
+    }
+    document.getElementById("bt-comecar").addEventListener("click", resetar);
+    document.getElementById("bt-retentar").addEventListener("click", resetar);
+  })();
+</script>
+
+</body>
+</html>
