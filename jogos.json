@@ -135,11 +135,11 @@
   },
   {
    "apelido": "app-loja",
-   "nome": "Codex (a Loja) v1.10",
+   "nome": "Codex (a Loja) v1.11",
    "grupo": "Apps do PS4",
    "passo": 1,
-   "arquivo": "Codex-v1.10.pkg",
-   "id": "1ASWi_bpa0GZUk_iDu5FOLmdkBNsO4Suz",
+   "arquivo": "Codex-v1.11.pkg",
+   "id": "1Ac2pso4-cynFjwT1cBNxzC-Ehj72Jv3P",
    "tamanho": "63 MB",
    "estado": "app",
    "capa": ""
@@ -267,7 +267,133 @@
    "id": "1MwIte6BwvTmPr8fNEScGRCTI-YWaNN32",
    "tamanho": "71 KB",
    "fonte": "GoldHEN/GoldHEN_Plugins_Repository GoldPlugins 1.210 (sha256 conferido)"
+  },
+  {
+   "apelido": "plugin-controle",
+   "nome": "Ajuste do controle (zona morta e botões)",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "gamepad_helper.prx",
+   "prx": "gamepad_helper.prx",
+   "id": "1CyBY8E5CczsCOqYvlsYSqFLxSHAdjJ15",
+   "tamanho": "89 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-saves",
+   "nome": "Backup automático dos saves",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "orbissaves.prx",
+   "prx": "orbissaves.prx",
+   "id": "1QP4xwdb32uMNZCsGLx77poMEtHfgGnIh",
+   "tamanho": "869 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-xbox",
+   "nome": "Controle de Xbox 360 pelo USB",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "xbox_controller.prx",
+   "prx": "xbox_controller.prx",
+   "id": "1zNh7UK4ecTRpgN_TildFRWTFmyXRBJxd",
+   "tamanho": "90 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-botoes",
+   "nome": "Troca X e O (em todos os jogos)",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "button_swap.prx",
+   "prx": "button_swap.prx",
+   "id": "169ANDEZwGlRv-FYbUEC7JN4ztogwla_B",
+   "tamanho": "55 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-trava",
+   "nome": "Sem trava de quadros (mais fluido)",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "fliprate_remover.prx",
+   "prx": "fliprate_remover.prx",
+   "id": "1Rcg7HOEEReMq_2xeChgqPilRH31i91cw",
+   "tamanho": "70 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-1080p",
+   "nome": "Imagem sempre em 1080p",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "force_1080p_display.prx",
+   "prx": "force_1080p_display.prx",
+   "id": "13pYy3OjrNpk9YkxB9po8-CJR5MNMi_H6",
+   "tamanho": "70 KB",
+   "estado": "plugin",
+   "capa": ""
+  },
+  {
+   "apelido": "plugin-30fps",
+   "nome": "Trava em 30 quadros (PS4 mais fresco)",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "arquivo": "force_30_fps.prx",
+   "prx": "force_30_fps.prx",
+   "id": "1XwGn-MJWU24pDbMqVLiiVnWF-XShfZqC",
+   "tamanho": "70 KB",
+   "estado": "plugin",
+   "capa": ""
   }
  ],
- "_como_plugins": "Lista à parte (como mods/internos) para não aparecer nas páginas que leem só 'jogos'. O Codex baixa o .prx pela ponte, grava em /data/GoldHEN/plugins/<prx>, liga em [default] no plugins.ini e põe PluginLoader_Enabled = 1 no config.ini."
+ "_como_plugins": "Lista à parte (como mods/internos) para não aparecer nas páginas que leem só 'jogos'. O Codex baixa o .prx pela ponte, grava em /data/GoldHEN/plugins/<prx>, liga em [default] no plugins.ini e põe PluginLoader_Enabled = 1 no config.ini.",
+ "plugins_jogo": [
+  {
+   "apelido": "plugin-infinity",
+   "nome": "Disney Infinity 3.0: base pelo celular",
+   "grupo": "Plugins de jogos",
+   "passo": 1,
+   "arquivo": "infinity_base_en.prx",
+   "prx": "infinity_base_en.prx",
+   "id": "1VcxbNTq9EhdezzQ8EM3k8jNoKkuQAOLj",
+   "tamanho": "199 KB",
+   "estado": "plugin",
+   "capa": "",
+   "cusa": "CUSA01705"
+  },
+  {
+   "apelido": "plugin-dmc5",
+   "nome": "Devil May Cry 5: modo turbo",
+   "grupo": "Plugins de jogos",
+   "passo": 1,
+   "arquivo": "DMC5_turbo.prx",
+   "prx": "DMC5_turbo.prx",
+   "id": "1ILREean7kF8BAcJCTtp8Ehz37FcU2MY3",
+   "tamanho": "55 KB",
+   "estado": "plugin",
+   "capa": "",
+   "cusa": "CUSA08216,CUSA08215,CUSA08217"
+  },
+  {
+   "apelido": "plugin-rdr2",
+   "nome": "Red Dead 2: tira a bolsa (versão 1.32)",
+   "grupo": "Plugins de jogos",
+   "passo": 1,
+   "arquivo": "satchel_remover-1.0.0.prx",
+   "prx": "satchel_remover-1.0.0.prx",
+   "id": "1lIY3iVZtY8Lf90q8CPwEHeMwYFs26IkB",
+   "tamanho": "54 KB",
+   "estado": "plugin",
+   "capa": "",
+   "cusa": "CUSA08519"
+  }
+ ],
+ "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini."
 }
