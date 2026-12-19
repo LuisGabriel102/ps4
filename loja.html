@@ -195,10 +195,21 @@ fetch('jogos.json?v=' + Date.now()).then(function(r){ return r.json(); }).then(f
 /* ============ MÚSICA AMBIENTE (gerada por código, com botão liga/desliga) ============ */
 /* Feita com Web Audio (sem arquivo, sem copyright). Começa DESLIGADA. Se o navegador do PS4
    não aguentar, não quebra nada — só não toca. */
-var ac=null, master=null, osc=[], lfo=null, troca=null, tocando=false;
-var ACORDES = [ [130.81,164.81,196.00], [110.00,146.83,174.61], [146.83,185.00,220.00], [98.00,146.83,196.00] ];
+var ac=null, master=null, osc=[], baixo=null, baixoGain=null, lfo=null, troca=null, pulso=null, tocando=false;
+/* Progressão épica I–V–vi–IV (Dó, Sol, Lám, Fá): acorde + fundamental grave.
+   Dá a sensação de superação/ascensão sem pesar (poucos osciladores). */
+var ACORDES = [
+  { notas:[261.63,329.63,392.00], base:65.41 },  /* C  */
+  { notas:[246.94,293.66,392.00], base:49.00 },  /* G  */
+  { notas:[261.63,329.63,440.00], base:55.00 },  /* Am */
+  { notas:[349.23,440.00,523.25], base:43.65 }   /* F  */
+];
 var passo=0;
-
+function aplicarAcorde(i){
+  var ch=ACORDES[i];
+  osc.forEach(function(o,k){ try{ o.frequency.setTargetAtTime(ch.notas[k], ac.currentTime, 1.0); }catch(e){} });
+  try{ baixo.frequency.setTargetAtTime(ch.base, ac.currentTime, 0.4); }catch(e){}
+}
 function ligarMusica(){
   try{
     var AC = window.AudioContext || window.webkitAudioContext;
@@ -206,21 +217,28 @@ function ligarMusica(){
     ac = ac || new AC();
     if (ac.state === 'suspended' && ac.resume) ac.resume();
     master = ac.createGain(); master.gain.value = 0; master.connect(ac.destination);
-    var tipos = ['sine','triangle','sine'];
-    osc = ACORDES[0].map(function(f,i){
+    /* pad do acorde (3 osciladores suaves) */
+    var tipos = ['triangle','sine','sine'];
+    osc = ACORDES[0].notas.map(function(f,i){
       var o = ac.createOscillator(); o.type = tipos[i]; o.frequency.value = f;
-      var g = ac.createGain(); g.gain.value = (i===0?0.5:0.32);
-      o.connect(g); g.connect(master); o.start(); o._g=g; return o;
+      var g = ac.createGain(); g.gain.value = (i===0?0.22:0.14);
+      o.connect(g); g.connect(master); o.start(); return o;
     });
-    /* leve ondulação de volume */
-    lfo = ac.createOscillator(); lfo.type='sine'; lfo.frequency.value=0.08;
-    var lg = ac.createGain(); lg.gain.value=0.015; lfo.connect(lg); lg.connect(master.gain); lfo.start();
-    /* troca de acorde a cada 7s, bem suave */
-    troca = setInterval(function(){
-      passo=(passo+1)%ACORDES.length;
-      osc.forEach(function(o,i){ try{ o.frequency.setTargetAtTime(ACORDES[passo][i], ac.currentTime, 1.2); }catch(e){} });
-    }, 7000);
-    master.gain.setTargetAtTime(0.06, ac.currentTime, 1.5); /* fade in */
+    /* baixo grave com pulso rítmico (a batida épica, tipo marcha) */
+    baixo = ac.createOscillator(); baixo.type='triangle'; baixo.frequency.value=ACORDES[0].base;
+    baixoGain = ac.createGain(); baixoGain.gain.value=0.0; baixo.connect(baixoGain); baixoGain.connect(master); baixo.start();
+    pulso = setInterval(function(){
+      try{ var t=ac.currentTime; baixoGain.gain.cancelScheduledValues(t);
+        baixoGain.gain.setValueAtTime(0.40, t);
+        baixoGain.gain.exponentialRampToValueAtTime(0.03, t+0.5);
+      }catch(e){}
+    }, 640);
+    /* brilho lento no volume geral */
+    lfo = ac.createOscillator(); lfo.type='sine'; lfo.frequency.value=0.1;
+    var lg = ac.createGain(); lg.gain.value=0.02; lfo.connect(lg); lg.connect(master.gain); lfo.start();
+    /* a progressão se move a cada 3,2s (sensação de avanço) */
+    troca = setInterval(function(){ passo=(passo+1)%ACORDES.length; aplicarAcorde(passo); }, 3200);
+    master.gain.setTargetAtTime(0.085, ac.currentTime, 1.2); /* fade in */
     tocando=true;
   }catch(e){ tocando=false; }
 }
@@ -228,8 +246,10 @@ function desligarMusica(){
   if(!ac) return;
   try{ master.gain.setTargetAtTime(0, ac.currentTime, 0.6); }catch(e){}
   if(troca){ clearInterval(troca); troca=null; }
+  if(pulso){ clearInterval(pulso); pulso=null; }
   setTimeout(function(){
     try{ osc.forEach(function(o){ o.stop(); }); }catch(e){}
+    try{ baixo.stop(); }catch(e){}
     try{ lfo.stop(); }catch(e){}
     osc=[];
   }, 900);
