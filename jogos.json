@@ -176,6 +176,61 @@
       "tamanho": "6,3 MB",
       "estado": "app",
       "capa": ""
+    },
+    {
+      "apelido": "app-idioma",
+      "nome": "Game Language (jogo abre em PT-BR, não PT-PT)",
+      "grupo": "Apps do PS4",
+      "passo": 4,
+      "arquivo": "GameLanguage-v01.00.pkg",
+      "id": "1-leubopVIbQ3qcsk-yO5QPH-gxcP2VX0",
+      "tamanho": "6,3 MB",
+      "estado": "app",
+      "capa": ""
+    },
+    {
+      "apelido": "app-trapacas",
+      "nome": "Gerenciador de Trapaças",
+      "grupo": "Apps do PS4",
+      "passo": 4,
+      "arquivo": "IV0000-CHTM00777_00-PS4CHEATSMANAGER.pkg",
+      "id": "1G_UURtfMHVpc8B9r2EIE2JU4DCjpx9sp",
+      "tamanho": "18 MB",
+      "estado": "app",
+      "capa": ""
+    },
+    {
+      "apelido": "app-plugins",
+      "nome": "Gerenciador de Plugins do GoldHEN",
+      "grupo": "Apps do PS4",
+      "passo": 4,
+      "arquivo": "goldhen-plugin-manager-v1.1.1.pkg",
+      "id": "13Nhlnsjwcd3WaUfhzi3lMPy9slwjvR9P",
+      "tamanho": "7,4 MB",
+      "estado": "app",
+      "capa": ""
+    },
+    {
+      "apelido": "app-youtube",
+      "nome": "Playtube (YouTube sem propaganda)",
+      "grupo": "Apps do PS4",
+      "passo": 4,
+      "arquivo": "IV0001-PLTB00000_00-PLTB000000100000.pkg",
+      "id": "1iVIYx9hmGZjZCn5mwL5fYe7HBEYK3aR4",
+      "tamanho": "52 MB",
+      "estado": "app",
+      "capa": ""
+    },
+    {
+      "apelido": "app-psp",
+      "nome": "M33 (emulador de PSP)",
+      "grupo": "Apps do PS4",
+      "passo": 4,
+      "arquivo": "M33-v1.19.pkg",
+      "id": "1G6Sxqa_Rx0G14-5Tmzm61-jDoi-wsNNU",
+      "tamanho": "107 MB",
+      "estado": "app",
+      "capa": ""
     }
   ]
 }
