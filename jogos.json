@@ -165,15 +165,15 @@
     },
     {
       "apelido": "app-loja",
-      "nome": "Codex (a Loja) v1.22",
+      "nome": "Codex (a Loja) v1.23",
       "grupo": "Apps do PS4",
       "passo": 1,
-      "arquivo": "Codex-v1.22.pkg",
-      "id": "1u_9QI7QsGhPpF-mQR_aO0l5y-XkIS1ba",
+      "arquivo": "Codex-v1.23.pkg",
+      "id": "17hCE5gleUJA-5ePAT1gHQnOfTFfD1a7g",
       "tamanho": "66 MB",
       "estado": "app",
       "capa": "",
-      "descricao": "A loja. A v1.22 se atualiza sozinha (Atualizador), baixa as capas novas num pacote só e conserta o download dos mods."
+      "descricao": "A loja. A v1.23 mostra as capas da lista de desejos sem demora (preparadas antes de aparecer)."
     },
     {
       "apelido": "app-atualizador",
