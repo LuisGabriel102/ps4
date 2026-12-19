@@ -304,14 +304,15 @@
   "mods": [
     {
       "apelido": "deadpool-mod",
-      "nome": "Mod de tradução (AFR)",
+      "nome": "Mod de tradução v4.2 (legenda grande)",
       "grupo": "Deadpool",
       "passo": 9,
       "cusa": "CUSA03528",
-      "arquivo": "Deadpool [CUSA03528][PT-BR v4][mod AFR].tar",
-      "id": "1_PycO0ZAMiPycFiXBhxUkZ0laDWRQdz3",
+      "arquivo": "Deadpool [CUSA03528][PT-BR v4.2 legenda grande][mod AFR].tar",
+      "id": "1Ci0YV6AJp8OgpmLrzo7ZoVcIw0BP39wK",
       "tamanho": "2,5 GB",
-      "capa": ""
+      "capa": "",
+      "_v4_anterior": "1_PycO0ZAMiPycFiXBhxUkZ0laDWRQdz3 (Deadpool [CUSA03528][PT-BR v4][mod AFR].tar) — voltar para ele se a v4.2 der problema"
     },
     {
       "apelido": "elden-legado",
