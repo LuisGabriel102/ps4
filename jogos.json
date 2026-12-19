@@ -242,6 +242,18 @@
       "tamanho": "71 KB"
     }
   ],
-  "mods": [],
+  "mods": [
+    {
+      "apelido": "deadpool-mod",
+      "nome": "Mod de tradução separado (AFR)",
+      "grupo": "Deadpool",
+      "passo": 9,
+      "cusa": "CUSA03528",
+      "arquivo": "Deadpool [CUSA03528][PT-BR v4][mod AFR].tar",
+      "id": "1_PycO0ZAMiPycFiXBhxUkZ0laDWRQdz3",
+      "tamanho": "2,5 GB",
+      "capa": ""
+    }
+  ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\"."
 }
