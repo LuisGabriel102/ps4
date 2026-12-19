@@ -25,18 +25,18 @@
     },
     {
       "apelido": "masseffect",
-      "nome": "Jogo base",
+      "nome": "Jogo original (instale primeiro)",
       "grupo": "Mass Effect Legendary Edition",
       "passo": 1,
-      "arquivo": "MassEffectLE-PTBR-completo.pkg",
-      "id": "1NKhtu6M_pRwST64c2R3F5RAOTFL603li",
-      "tamanho": "68,9 GB",
+      "arquivo": "Mass_Effect_Legendary_Edition_v1.03_CUSA19515_01_Repack.pkg",
+      "id": "1-LUR6t45SZjrq36E9BGpqJNbyLW_IUDa",
+      "tamanho": "66,4 GB",
       "estado": "pronto",
       "capa": ""
     },
     {
       "apelido": "masseffect-patch",
-      "nome": "Correção 01.05 (+ mods)",
+      "nome": "Correção 01.05: tradução + mods (depois do jogo)",
       "grupo": "Mass Effect Legendary Edition",
       "passo": 2,
       "arquivo": "MassEffectLE-PTBR-patch-0105.pkg",
