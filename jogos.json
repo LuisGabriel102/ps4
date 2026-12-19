@@ -10,7 +10,8 @@
    "id": "1oNjSE--tFmQeMRxBD-b1PoKFR5Xfs2Yj",
    "tamanho": "6,2 GB",
    "estado": "pronto",
-   "capa": ""
+   "capa": "",
+   "title_id": "CUSA03528"
   },
   {
    "apelido": "lanoire",
@@ -21,7 +22,8 @@
    "id": "13gn3SVetnxFOGiovF2U4KIWLzALVD-0c",
    "tamanho": "17,8 GB",
    "estado": "pronto",
-   "capa": ""
+   "capa": "",
+   "title_id": "CUSA09172"
   },
   {
    "apelido": "masseffect",
@@ -142,7 +144,8 @@
    "id": "1Ac2pso4-cynFjwT1cBNxzC-Ehj72Jv3P",
    "tamanho": "63 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "LOJG00001"
   },
   {
    "apelido": "app-apollo",
@@ -153,7 +156,8 @@
    "id": "1JB1rhM2Zabya9LCMmZ9prEn1fZQOt7kK",
    "tamanho": "22 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "APOL00004"
   },
   {
    "apelido": "app-onefamily",
@@ -164,7 +168,8 @@
    "id": "1XImH1XNFODJX35LHbjEK3W1fddQk4X-d",
    "tamanho": "8,8 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "XBOX00001"
   },
   {
    "apelido": "app-instalador",
@@ -175,7 +180,8 @@
    "id": "1Ua50j9T0Ka66HdzaXm55gub6x6Mr0sDD",
    "tamanho": "6,3 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "RPIN00001"
   },
   {
    "apelido": "app-idioma",
@@ -186,7 +192,8 @@
    "id": "1-leubopVIbQ3qcsk-yO5QPH-gxcP2VX0",
    "tamanho": "6,3 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "GLNG00001"
   },
   {
    "apelido": "app-trapacas",
@@ -197,7 +204,8 @@
    "id": "1G_UURtfMHVpc8B9r2EIE2JU4DCjpx9sp",
    "tamanho": "18 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "CHTM00777"
   },
   {
    "apelido": "app-plugins",
@@ -208,7 +216,8 @@
    "id": "13Nhlnsjwcd3WaUfhzi3lMPy9slwjvR9P",
    "tamanho": "7,4 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "PLGM00001"
   },
   {
    "apelido": "app-youtube",
@@ -219,7 +228,8 @@
    "id": "1iVIYx9hmGZjZCn5mwL5fYe7HBEYK3aR4",
    "tamanho": "52 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "PLTB00000"
   },
   {
    "apelido": "app-psp",
@@ -230,7 +240,8 @@
    "id": "1G6Sxqa_Rx0G14-5Tmzm61-jDoi-wsNNU",
    "tamanho": "107 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "title_id": "MRCH00033"
   }
  ],
  "internos": [
@@ -395,5 +406,6 @@
    "cusa": "CUSA08519"
   }
  ],
- "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini."
+ "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini.",
+ "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC)."
 }
