@@ -266,6 +266,13 @@
    "arquivo": "afr.prx",
    "id": "18AGjD6Pg832pMuFJuZq8uAg5vJG_AU7w",
    "tamanho": "71 KB"
+  },
+  {
+   "apelido": "codex-self",
+   "nome": "Programa do Codex (lançador)",
+   "arquivo": "codex-v1.15b.self",
+   "id": "1Nx-kfIbHOR4MCOOLY5su6v3ijLq72DaU",
+   "tamanho": "1,5 MB"
   }
  ],
  "mods": [
@@ -450,5 +457,12 @@
  ],
  "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini.",
  "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC).",
- "_como_descricao": "descricao: texto da ficha (pra que serve). cuidado: plugin que muda TODOS os jogos (aviso amarelo; Baixar tudo pula). content_id: jogo, para o Codex mostrar o download em andamento em vez de «instalado»."
+ "_como_descricao": "descricao: texto da ficha (pra que serve). cuidado: plugin que muda TODOS os jogos (aviso amarelo; Baixar tudo pula). content_id: jogo, para o Codex mostrar o download em andamento em vez de «instalado».",
+ "codex": {
+  "versao": "1.15",
+  "apelido": "codex-self",
+  "sha256": "343fd28ece13d2365f1b270645e788953bd3404eed6dfbb99f166c42b5c43685",
+  "tamanho": 1528576
+ },
+ "_como_codex": "Lançador (v1.14+): o Codex baixa só o programa (eboot) desta versão pela ponte, confere tamanho+sha256 e reabre nele. Versão nova = build, subir o eboot ao Drive, trocar id/sha256/tamanho/versao."
 }
