@@ -160,17 +160,35 @@
 <script>
 (function(){
   if (!window.opener) return;
-  function avisar(ok){
-    try { window.opener.postMessage({ tipo: ok ? 'desbloqueio-ok' : 'desbloqueio-erro' }, '*'); } catch(e){}
-  }
-  var ja = false;
+  function avisar(msg){ try { window.opener.postMessage(msg, '*'); } catch(e){} }
+
+  // escuta body.className: done/fail
+  var jaAcabou = false;
   var obs = new MutationObserver(function(){
-    if (ja) return;
+    if (jaAcabou) return;
     var c = document.body.className || '';
-    if (/\bdone\b/.test(c))  { ja = true; avisar(true);  }
-    else if (/\bfail\b/.test(c)) { ja = true; avisar(false); }
+    if (/\bdone\b/.test(c))      { jaAcabou = true; avisar({ tipo:'desbloqueio-ok' }); }
+    else if (/\bfail\b/.test(c)) { jaAcabou = true; avisar({ tipo:'desbloqueio-erro' }); }
   });
   try { obs.observe(document.body, { attributes:true, attributeFilter:['class'] }); } catch(e){}
+
+  // escuta o log tecnico (#out) pra extrair tags e mandar progresso real
+  var outEl = document.getElementById('out');
+  if (outEl) {
+    var ultimoLog = '';
+    var obs2 = new MutationObserver(function(){
+      var atual = outEl.textContent || '';
+      if (atual === ultimoLog) return;
+      var novasLinhas = atual.slice(ultimoLog.length).split('\n').filter(function(l){return l.trim();});
+      ultimoLog = atual;
+      novasLinhas.forEach(function(linha){
+        var tag = linha.split(/\s+/)[0];
+        var det = linha.substring(tag.length).trim();
+        if (tag) avisar({ tipo:'desbloqueio-marca', tag:tag, detail:det });
+      });
+    });
+    try { obs2.observe(outEl, { childList:true, subtree:true, characterData:true }); } catch(e){}
+  }
 })();
 </script>
 </body>

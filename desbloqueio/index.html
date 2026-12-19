@@ -9,6 +9,7 @@
     --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
     --txt:#e8edf7; --sub:#9aa7c2;
     --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444;
+    --ouro:#d4af37; --ouro2:#f4d03f;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -16,34 +17,44 @@
     margin:0; background:var(--bg); color:var(--txt);
     font-family:"Segoe UI",system-ui,Arial,sans-serif; line-height:1.55;
     min-height:100vh; display:flex; flex-direction:column;
+    transition:background-color .8s ease;
   }
+  body.claro{
+    --bg:#f1f5f9; --card:#ffffff; --card2:#e2e8f0; --linha:#cbd5e1;
+    --txt:#1e293b; --sub:#64748b;
+  }
+  body.progresso-25{background:#0e1424}
+  body.progresso-50{background:#0e1830}
+  body.progresso-75{background:#0d2033}
+  body.progresso-100{background:#102a1b}
+
   .topo{
     padding:18px 16px; text-align:center;
-    background:#0b0e14; border-bottom:1px solid var(--linha);
+    background:rgba(0,0,0,.2); border-bottom:1px solid var(--linha);
     position:relative;
   }
-  .topo h1{margin:0; font-size:22px}
+  .topo h1{margin:0; font-size:22px; cursor:pointer; user-select:none}
   .topo p{margin:4px 0 0; color:var(--sub); font-size:14px}
-  .idiomas{
+  .topo-controles{
     position:absolute; top:12px; right:12px;
-    display:flex; gap:6px;
+    display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;
   }
-  .idiomas button{
+  .topo-controles button, .topo-controles .idi{
     background:var(--card2); color:var(--txt); border:1px solid var(--linha);
-    border-radius:999px; padding:6px 10px; font-size:14px; cursor:pointer;
-    min-width:52px;
+    border-radius:999px; padding:6px 10px; font-size:13px; cursor:pointer;
+    min-width:40px; height:34px;
   }
-  .idiomas button.ativo{background:var(--azul); border-color:var(--azul); font-weight:700}
-  .idiomas button:focus{outline:2px solid var(--amarelo); outline-offset:2px}
+  .topo-controles .idi.ativo{background:var(--azul); border-color:var(--azul); font-weight:700}
+  .topo-controles button:focus,.topo-controles .idi:focus{outline:2px solid var(--amarelo); outline-offset:2px}
 
-  main{flex:1; padding:18px 16px 32px; max-width:720px; margin:0 auto; width:100%}
+  main{flex:1; padding:14px 16px 32px; max-width:720px; margin:0 auto; width:100%}
 
   .passo{
     background:var(--card); border:1px solid var(--linha); border-radius:16px;
-    padding:18px 16px; margin-bottom:14px;
+    padding:16px; margin-bottom:12px;
   }
-  .passo h2{margin:0 0 6px; font-size:20px}
-  .passo p{margin:0; color:var(--sub); font-size:16px}
+  .passo h2{margin:0 0 4px; font-size:19px}
+  .passo p{margin:0; color:var(--sub); font-size:15px}
   .numero{
     display:inline-flex; width:30px; height:30px; border-radius:50%;
     background:var(--azul); color:#fff; align-items:center; justify-content:center;
@@ -52,46 +63,73 @@
 
   .botaoGrande{
     display:block; width:100%; padding:20px 16px; margin:14px 0 0;
-    background:var(--azul); color:#fff; border:none; border-radius:16px;
+    background:linear-gradient(135deg,var(--azul) 0%, #1e40af 100%);
+    color:#fff; border:none; border-radius:16px;
     font-size:22px; font-weight:700; cursor:pointer; text-align:center;
     text-decoration:none;
+    box-shadow:0 4px 14px rgba(59,130,246,.25);
   }
   .botaoGrande:focus{outline:3px solid var(--amarelo); outline-offset:2px}
-  .botaoGrande.verde{background:var(--verde)}
-  .botaoGrande.cinza{background:var(--card2); color:var(--txt); border:1px solid var(--linha)}
+  .botaoGrande.verde{background:linear-gradient(135deg,var(--verde),#15803d)}
+  .botaoGrande.cinza{background:var(--card2); color:var(--txt); border:1px solid var(--linha); box-shadow:none}
+  .botaoGrande.ouro{background:linear-gradient(135deg,var(--ouro2),var(--ouro)); color:#1a1408;
+                    box-shadow:0 4px 14px rgba(212,175,55,.3)}
+  .botaoGrande.vermelho{background:linear-gradient(135deg,var(--vermelho),#991b1b)}
 
   .status{
-    text-align:center; padding:28px 16px; border-radius:16px;
-    border:1px solid var(--linha); background:var(--card); margin-bottom:14px;
+    text-align:center; padding:24px 16px; border-radius:16px;
+    border:1px solid var(--linha); background:var(--card); margin-bottom:12px;
+    position:relative; overflow:hidden;
   }
-  .status .emoji{font-size:48px; display:block; margin-bottom:8px}
-  .status h2{margin:0 0 6px; font-size:24px}
+  .status .emoji{font-size:54px; display:block; margin-bottom:8px; line-height:1}
+  .status h2{margin:0 0 6px; font-size:26px}
   .status p{margin:0; color:var(--sub); font-size:16px}
+  .status.ok{background:linear-gradient(135deg,#0f2e1f,#13251a); border-color:var(--verde)}
   .status.ok h2{color:#86efac}
+  .status.erro{background:linear-gradient(135deg,#2e0f0f,#251313); border-color:var(--vermelho)}
   .status.erro h2{color:#fca5a5}
   .status.andando h2{color:#93c5fd}
 
   .rodinha{
-    width:46px; height:46px; margin:0 auto 10px;
+    width:48px; height:48px; margin:0 auto 10px;
     border:5px solid var(--linha); border-top-color:var(--verde);
     border-radius:50%; animation:gira .9s linear infinite;
   }
   @keyframes gira{to{transform:rotate(360deg)}}
 
+  .barra-wrap{margin-top:14px}
   .barra{
-    width:100%; height:10px; background:var(--card2); border-radius:999px;
-    overflow:hidden; margin-top:12px;
+    width:100%; height:12px; background:var(--card2); border-radius:999px;
+    overflow:hidden;
   }
   .barra > div{
-    height:100%; width:0%; background:var(--azul);
-    transition:width .35s ease;
+    height:100%; width:0%; border-radius:999px;
+    background:linear-gradient(90deg,var(--azul),var(--verde));
+    transition:width .4s ease;
   }
+  .barra-info{display:flex; justify-content:space-between; margin-top:8px;
+              font-size:13px; color:var(--sub)}
+  .barra-info b{color:var(--txt)}
+
+  .dica{
+    background:#1a2a3a; border:1px solid var(--azul); border-radius:14px;
+    padding:12px 14px; font-size:14px; margin-top:14px;
+    animation:fade .6s ease;
+  }
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .dica b{color:#93c5fd}
 
   .ajuda{
     background:#251f10; border:1px solid var(--amarelo); border-radius:14px;
-    padding:12px 14px; font-size:15px; margin-top:14px;
+    padding:12px 14px; font-size:14px; margin-top:14px;
   }
   .ajuda b{color:#fde68a}
+
+  .plano-b{
+    text-align:center; margin-top:28px; padding:14px;
+    border-top:1px dashed var(--linha); color:var(--sub); font-size:13px;
+  }
+  .plano-b a{color:#93c5fd; text-decoration:underline}
 
   .rodape{
     text-align:center; color:var(--sub); font-size:12px;
@@ -99,17 +137,47 @@
   }
   .oculto{display:none !important}
   .central{text-align:center}
-  a{color:#93c5fd}
+
+  /* CONFETE */
+  .confete-canvas{
+    position:fixed; inset:0; pointer-events:none; z-index:50;
+  }
+
+  /* DIAGNÓSTICO */
+  .diag{background:#0a0d12; border:1px solid var(--linha); border-radius:10px;
+        padding:10px 12px; margin-top:12px; font-family:Consolas,monospace;
+        font-size:11px; color:#9fb3d0; max-height:220px; overflow-y:auto;
+        white-space:pre-wrap; line-height:1.4}
+  .diag .ok{color:#7fd0a0}
+  .diag .bad{color:#d08a7f}
+  .diag .warn{color:#d8c07f}
+
+  /* QR CODE */
+  .qr{display:flex; gap:12px; align-items:center; justify-content:center;
+      background:var(--card); border:1px solid var(--linha); border-radius:12px;
+      padding:10px; margin-top:12px}
+  .qr img{width:100px; height:100px; border-radius:8px; background:#fff; padding:4px}
+  .qr .info{text-align:left; font-size:13px; color:var(--sub)}
+  .qr .info b{color:var(--txt); display:block; margin-bottom:3px}
+
+  /* MODO CLARO */
+  body.claro .status.andando{background:linear-gradient(135deg,#dbeafe,#eff6ff)}
+  body.claro .status.ok{background:linear-gradient(135deg,#dcfce7,#f0fdf4)}
+  body.claro .status.erro{background:linear-gradient(135deg,#fee2e2,#fef2f2)}
+  body.claro .passo{background:#ffffff}
+  body.claro .status.andando h2,body.claro .status.ok h2,body.claro .status.erro h2{color:#0f172a}
 </style>
 </head>
 <body>
 
 <div class="topo">
-  <h1 id="t-titulo">🔓 Ligar o desbloqueio</h1>
+  <h1 id="t-titulo" tabindex="0">🔓 Ligar o desbloqueio</h1>
   <p id="t-sub">Sistema 13.52 · uso caseiro</p>
-  <div class="idiomas" role="group" aria-label="Idioma">
-    <button type="button" id="bt-pt" class="ativo" aria-pressed="true">🇧🇷 PT</button>
-    <button type="button" id="bt-en" aria-pressed="false">🇺🇸 EN</button>
+  <div class="topo-controles" role="group" aria-label="Opções">
+    <button type="button" id="bt-voz" title="Ler em voz alta" aria-pressed="false">🔊</button>
+    <button type="button" id="bt-claro" title="Modo claro/escuro" aria-pressed="false">🌙</button>
+    <span class="idi ativo" id="bt-pt" role="button" tabindex="0" aria-pressed="true">🇧🇷 PT</span>
+    <span class="idi" id="bt-en" role="button" tabindex="0" aria-pressed="false">🇺🇸 EN</span>
   </div>
 </div>
 
@@ -129,11 +197,26 @@
       <h2><span class="numero">3</span><span id="t-p3h">Espere aparecer «PRONTO»</span></h2>
       <p id="t-p3p">Quando terminar, aparece uma tela verde. Aí o desbloqueio está ligado.</p>
     </div>
+
+    <!-- Atalho se ja desbloqueou nessa sessao -->
+    <div id="ja-ligado" class="oculto" style="margin-top:14px">
+      <div class="dica" style="background:#13251a;border-color:var(--verde)">
+        <b style="color:#86efac" id="t-ja-h">✨ Parece que você já ligou hoje!</b><br>
+        <span id="t-ja-p">Se quiser, pule direto pra Loja — mas se o PS4 desligou, precisa ligar de novo.</span>
+      </div>
+      <a href="http://loja-ps4.volley-sync.workers.dev" class="botaoGrande verde">
+        🎮 <span id="t-bt-ja-loja">Abrir a Loja direto</span>
+      </a>
+    </div>
+
     <button type="button" id="bt-comecar" class="botaoGrande">🚀 <span id="t-bt-comecar">Começar o desbloqueio</span></button>
 
     <div class="ajuda">
       <b id="t-ajuda-h">💡 Dica:</b> <span id="t-ajuda-p">deixe esta página como a página inicial do navegador do PS4. Assim ela abre sozinha quando você liga o console.</span>
     </div>
+
+    <!-- Historico local -->
+    <p id="historico-txt" class="central" style="margin-top:14px;font-size:13px;color:var(--sub)"></p>
   </section>
 
   <!-- TELA 2: andando -->
@@ -141,9 +224,30 @@
     <div class="status andando">
       <div class="rodinha" aria-hidden="true"></div>
       <h2 id="t-and-h">Ligando o desbloqueio…</h2>
-      <p id="t-and-p">Isso leva uns 2 minutos. Não feche a página. A tela pode piscar — é normal.</p>
-      <div class="barra" aria-hidden="true"><div id="barra"></div></div>
-      <p class="central" id="t-and-etapa" style="margin-top:10px;font-size:14px"></p>
+      <p id="t-and-p">Isso leva uns 2 minutos. Não feche a página.</p>
+      <div class="barra-wrap">
+        <div class="barra" aria-hidden="true"><div id="barra"></div></div>
+        <div class="barra-info">
+          <span id="t-and-etapa">Etapa 1 de 4</span>
+          <span><b id="tempo">0s</b> · <span id="t-tent">tentativa</span> <b id="n-tent">1</b></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dicas rotativas -->
+    <div class="dica">
+      <b id="t-dica-h">💡 <span id="t-dica-titulo">Sabia que…</span></b>
+      <span id="dica-texto">Carregando dica…</span>
+    </div>
+
+    <button type="button" id="bt-parar" class="botaoGrande vermelho">
+      ⏸️ <span id="t-bt-parar">Parar</span>
+    </button>
+
+    <!-- Diagnostico (oculto por padrao) -->
+    <div id="diag-caixa" class="oculto">
+      <p style="color:var(--sub);font-size:12px;margin:14px 0 4px">🕵️ Modo diagnóstico ligado:</p>
+      <div class="diag" id="diag"></div>
     </div>
   </section>
 
@@ -153,10 +257,21 @@
       <span class="emoji">🎉</span>
       <h2 id="t-ok-h">PRONTO!</h2>
       <p id="t-ok-p">O desbloqueio está ligado. Agora é só abrir a Loja e escolher um jogo.</p>
+      <p style="font-size:13px;margin-top:8px"><span id="t-tempo-levou">Levou</span>: <b id="tempo-final">—</b></p>
     </div>
     <a href="http://loja-ps4.volley-sync.workers.dev" class="botaoGrande verde" id="bt-loja">🎮 <span id="t-bt-loja">Abrir a Loja de jogos</span></a>
     <a href="../mods/" class="botaoGrande" id="bt-mods">🧩 <span id="t-bt-mods">Ver nossos mods</span></a>
+    <a href="../loja-app/" class="botaoGrande ouro" id="bt-loja-app">🏆 <span id="t-bt-loja-app">Loja do Gabriel (app)</span></a>
     <a href="../index.html" class="botaoGrande cinza" id="bt-central">🏠 <span id="t-bt-central">Voltar à Central</span></a>
+
+    <!-- QR Code -->
+    <div class="qr" id="qr-box">
+      <img id="qr-img" src="" alt="QR Code">
+      <div class="info">
+        <b id="t-qr-h">📱 No celular:</b>
+        <span id="t-qr-p">aponte a câmera pra ter a Central no bolso.</span>
+      </div>
+    </div>
   </section>
 
   <!-- TELA 4: deu erro -->
@@ -167,13 +282,21 @@
       <p id="t-err-p">Isso é normal: às vezes não pega na primeira. Vamos tentar de novo.</p>
     </div>
     <button type="button" id="bt-retentar" class="botaoGrande">🔁 <span id="t-bt-retentar">Tentar de novo</span></button>
+    <a href="../ajuda/" class="botaoGrande ouro" id="bt-sos">🆘 <span id="t-bt-sos">Pedir ajuda</span></a>
     <a href="../index.html" class="botaoGrande cinza" id="bt-voltar">🏠 <span id="t-bt-voltar">Voltar à Central</span></a>
 
     <div class="ajuda">
-      <b id="t-dica-h">💡 Se falhar 3 vezes seguidas:</b>
-      <span id="t-dica-p">reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.</span>
+      <b id="t-dica3-h">💡 Se falhar 3 vezes seguidas:</b>
+      <span id="t-dica3-p">reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.</span>
     </div>
   </section>
+
+  <!-- PLANO B: original em inglês -->
+  <div class="plano-b">
+    <span id="t-pb-aviso">💡 Se nossa página der algum problema, o original em inglês continua funcionando:</span>
+    <br>
+    <a href="https://raw13g.github.io/" target="_blank" rel="noopener" id="t-pb-link">🔗 Abrir desbloqueio original (inglês)</a>
+  </div>
 
 </main>
 
@@ -181,208 +304,555 @@
   <span id="t-rod">Feito para o Gabriel · motor original conferido por impressão digital · uso caseiro</span>
 </div>
 
+<canvas class="confete-canvas" id="confete" width="0" height="0" aria-hidden="true"></canvas>
+
 <script>
   // ============================================================
-  // TEXTOS (PT-BR e EN) — tudo que aparece na tela vive aqui.
-  // Pra mudar/adicionar idioma, basta copiar o bloco PT e traduzir.
+  // TEXTOS (PT-BR e EN)
   // ============================================================
   var TEXTOS = {
     "pt-BR": {
       titulo: "🔓 Ligar o desbloqueio",
-      sub:    "Sistema 13.52 · uso caseiro",
+      sub: "Sistema 13.52 · uso caseiro",
       p1h: "Deixe o PS4 ligado e conectado",
       p1p: "Na mesma rede do seu Wi-Fi. Não precisa de cabo nem de pendrive.",
       p2h: "Toque no botão abaixo",
       p2p: "A tela vai piscar. Isso é normal. Leva uns 2 minutos.",
       p3h: "Espere aparecer «PRONTO»",
       p3p: "Quando terminar, aparece uma tela verde. Aí o desbloqueio está ligado.",
+      jaH: "✨ Parece que você já ligou hoje!",
+      jaP: "Se quiser, pule direto pra Loja — mas se o PS4 desligou, precisa ligar de novo.",
+      btJaLoja: "Abrir a Loja direto",
       btComecar: "Começar o desbloqueio",
       ajudaH: "💡 Dica:",
       ajudaP: "deixe esta página como a página inicial do navegador do PS4. Assim ela abre sozinha quando você liga o console.",
       andH: "Ligando o desbloqueio…",
-      andP: "Isso leva uns 2 minutos. Não feche a página. A tela pode piscar — é normal.",
-      etapa1: "Etapa 1 de 3: preparando…",
-      etapa2: "Etapa 2 de 3: trabalhando…",
-      etapa3: "Etapa 3 de 3: finalizando…",
+      andP: "Isso leva uns 2 minutos. Não feche a página.",
+      etapa: ["Etapa 1 de 4: preparando…","Etapa 2 de 4: carregando motor…","Etapa 3 de 4: trabalhando…","Etapa 4 de 4: finalizando…"],
+      tent: "tentativa",
+      btParar: "Parar",
+      dicaTitulo: "Sabia que…",
       okH: "PRONTO!",
       okP: "O desbloqueio está ligado. Agora é só abrir a Loja e escolher um jogo.",
+      tempoLevou: "Levou",
       btLoja: "Abrir a Loja de jogos",
       btMods: "Ver nossos mods",
+      btLojaApp: "Loja do Gabriel (app)",
       btCentral: "Voltar à Central",
+      qrH: "📱 No celular:",
+      qrP: "aponte a câmera pra ter a Central no bolso.",
       errH: "Não deu dessa vez",
       errP: "Isso é normal: às vezes não pega na primeira. Vamos tentar de novo.",
       btRetentar: "Tentar de novo",
+      btSos: "Pedir ajuda",
       btVoltar: "Voltar à Central",
-      dicaH: "💡 Se falhar 3 vezes seguidas:",
-      dicaP: "reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.",
-      rod: "Feito para o Gabriel · motor original conferido por impressão digital · uso caseiro"
+      dica3H: "💡 Se falhar 3 vezes seguidas:",
+      dica3P: "reinicie o console (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.",
+      pbAviso: "💡 Se nossa página der algum problema, o original em inglês continua funcionando:",
+      pbLink: "🔗 Abrir desbloqueio original (inglês)",
+      rod: "Feito para o Gabriel · motor original conferido por impressão digital · uso caseiro",
+      dicas: [
+        "A versão 13.52 é a última que dá pra desbloquear. Não atualize!",
+        "O desbloqueio sai quando o console desliga — tem que ligar de novo.",
+        "Os jogos ficam instalados mesmo depois que o desbloqueio sai.",
+        "Nossa Loja web é o jeito mais fácil: 1 clique e o PS4 baixa.",
+        "L3 + R3 dentro do jogo abre o menu do GoldHEN (trapaças, FPS…).",
+        "Já traduzimos Deadpool, L.A. Noire e Elden Ring + DLC pra PS4.",
+        "O motor desse desbloqueio é o mesmo que a comunidade usa — só mudamos a cara.",
+        "A tela pode piscar durante o desbloqueio. É normal, não se assuste.",
+        "Se der tela preta, segure o botão ligar até desligar e tenta de novo.",
+        "Toque 5 vezes no título lá em cima pra ligar o modo diagnóstico 🕵️",
+        "A Loja do Gabriel (app dourado) é um app de verdade, sem usar navegador.",
+        "Nunca entre na PSN com desbloqueio ligado — pode banir sua conta."
+      ]
     },
     "en": {
       titulo: "🔓 Enable jailbreak",
-      sub:    "Firmware 13.52 · home use",
+      sub: "Firmware 13.52 · home use",
       p1h: "Keep the PS4 on and connected",
       p1p: "On the same Wi-Fi as this device. No cable or pendrive needed.",
       p2h: "Tap the button below",
       p2p: "The screen may blink. That's normal. It takes about 2 minutes.",
       p3h: "Wait for the «DONE» screen",
       p3p: "When it finishes, a green screen appears. That means it's enabled.",
+      jaH: "✨ Looks like you already enabled it today!",
+      jaP: "If you want, skip straight to the Store — but if the PS4 turned off, you need to enable again.",
+      btJaLoja: "Open the Store directly",
       btComecar: "Start the jailbreak",
       ajudaH: "💡 Tip:",
       ajudaP: "set this page as the home page in the PS4 browser. That way it opens by itself when you turn the console on.",
       andH: "Enabling the jailbreak…",
-      andP: "This takes about 2 minutes. Don't close the page. The screen may blink — that's normal.",
-      etapa1: "Step 1 of 3: preparing…",
-      etapa2: "Step 2 of 3: working…",
-      etapa3: "Step 3 of 3: finishing…",
+      andP: "This takes about 2 minutes. Don't close the page.",
+      etapa: ["Step 1 of 4: preparing…","Step 2 of 4: loading engine…","Step 3 of 4: working…","Step 4 of 4: finishing…"],
+      tent: "attempt",
+      btParar: "Stop",
+      dicaTitulo: "Did you know…",
       okH: "DONE!",
       okP: "The jailbreak is enabled. Open the store and pick a game.",
+      tempoLevou: "Took",
       btLoja: "Open the game store",
       btMods: "See our mods",
+      btLojaApp: "Gabriel's Store (app)",
       btCentral: "Back to the hub",
+      qrH: "📱 On your phone:",
+      qrP: "point the camera to take the Hub to go.",
       errH: "It didn't work this time",
       errP: "That's normal: sometimes it doesn't catch on the first try. Let's try again.",
       btRetentar: "Try again",
+      btSos: "Ask for help",
       btVoltar: "Back to the hub",
-      dicaH: "💡 If it fails 3 times in a row:",
-      dicaP: "restart the console (hold the power button until it fully turns off, wait 10 seconds, then turn it on again). Then come back here.",
-      rod: "Made for Gabriel · original engine checked by fingerprint · home use"
+      dica3H: "💡 If it fails 3 times in a row:",
+      dica3P: "restart the console (hold the power button until it fully turns off, wait 10 seconds, then turn it on again). Then come back here.",
+      pbAviso: "💡 If our page has any issue, the original in English keeps working:",
+      pbLink: "🔗 Open original jailbreak (English)",
+      rod: "Made for Gabriel · original engine checked by fingerprint · home use",
+      dicas: [
+        "Firmware 13.52 is the last one you can jailbreak. Don't update!",
+        "The jailbreak clears when the console shuts down.",
+        "Your installed games stay even after the jailbreak clears.",
+        "Our web Store is the easiest way: 1 click and the PS4 downloads.",
+        "L3 + R3 in-game opens GoldHEN's menu (cheats, FPS…).",
+        "We translated Deadpool, L.A. Noire and Elden Ring + DLC for PS4.",
+        "The engine is the same the community uses — we just made it look nicer.",
+        "The screen may blink during the jailbreak. That's normal, don't worry.",
+        "If it goes black, hold power to shut down and try again.",
+        "Tap the title 5 times to enable diagnostic mode 🕵️",
+        "Gabriel's Store (golden app) is a real app, no browser needed.",
+        "Never log into PSN with the jailbreak on — it may ban your account."
+      ]
     }
   };
 
   // ============================================================
-  // TROCAR IDIOMA
+  // ESTADO GLOBAL
   // ============================================================
   var idiomaAtual = "pt-BR";
-  function aplicarIdioma(id){
-    idiomaAtual = id;
-    var t = TEXTOS[id];
-    document.documentElement.lang = id;
-    document.getElementById("t-titulo").textContent = t.titulo;
-    document.getElementById("t-sub").textContent    = t.sub;
-    document.getElementById("t-p1h").textContent = t.p1h;
-    document.getElementById("t-p1p").textContent = t.p1p;
-    document.getElementById("t-p2h").textContent = t.p2h;
-    document.getElementById("t-p2p").textContent = t.p2p;
-    document.getElementById("t-p3h").textContent = t.p3h;
-    document.getElementById("t-p3p").textContent = t.p3p;
-    document.getElementById("t-bt-comecar").textContent = t.btComecar;
-    document.getElementById("t-ajuda-h").textContent = t.ajudaH;
-    document.getElementById("t-ajuda-p").textContent = " " + t.ajudaP;
-    document.getElementById("t-and-h").textContent = t.andH;
-    document.getElementById("t-and-p").textContent = t.andP;
-    document.getElementById("t-ok-h").textContent = t.okH;
-    document.getElementById("t-ok-p").textContent = t.okP;
-    document.getElementById("t-bt-loja").textContent = t.btLoja;
-    document.getElementById("t-bt-mods").textContent = t.btMods;
-    document.getElementById("t-bt-central").textContent = t.btCentral;
-    document.getElementById("t-err-h").textContent = t.errH;
-    document.getElementById("t-err-p").textContent = t.errP;
-    document.getElementById("t-bt-retentar").textContent = t.btRetentar;
-    document.getElementById("t-bt-voltar").textContent = t.btVoltar;
-    document.getElementById("t-dica-h").textContent = t.dicaH;
-    document.getElementById("t-dica-p").textContent = " " + t.dicaP;
-    document.getElementById("t-rod").textContent = t.rod;
+  var modoDiag = false;
+  var vozLigada = false;
+  var tempoBarra = null;
+  var tempoContador = null;
+  var tempoDicas = null;
+  var inicioDesbloqueio = 0;
+  var tentativa = 0;
+  var pctAtual = 0;
+  var sessaoDesbloqueou = false;
+  var abaMotor = null;
+  var confeteAnim = null;
 
-    document.getElementById("bt-pt").classList.toggle("ativo", id === "pt-BR");
-    document.getElementById("bt-en").classList.toggle("ativo", id === "en");
-    document.getElementById("bt-pt").setAttribute("aria-pressed", id === "pt-BR" ? "true" : "false");
-    document.getElementById("bt-en").setAttribute("aria-pressed", id === "en"    ? "true" : "false");
-    try { localStorage.setItem("desbloq-idioma", id); } catch(e){}
+  function id(x){ return document.getElementById(x); }
+
+  // ============================================================
+  // TROCAR IDIOMA
+  // ============================================================
+  function aplicarIdioma(i){
+    idiomaAtual = i;
+    var t = TEXTOS[i];
+    document.documentElement.lang = i;
+    id("t-titulo").textContent = t.titulo;
+    id("t-sub").textContent = t.sub;
+    id("t-p1h").textContent = t.p1h; id("t-p1p").textContent = t.p1p;
+    id("t-p2h").textContent = t.p2h; id("t-p2p").textContent = t.p2p;
+    id("t-p3h").textContent = t.p3h; id("t-p3p").textContent = t.p3p;
+    id("t-ja-h").textContent = t.jaH; id("t-ja-p").textContent = " " + t.jaP;
+    id("t-bt-ja-loja").textContent = t.btJaLoja;
+    id("t-bt-comecar").textContent = t.btComecar;
+    id("t-ajuda-h").textContent = t.ajudaH;
+    id("t-ajuda-p").textContent = " " + t.ajudaP;
+    id("t-and-h").textContent = t.andH;
+    id("t-and-p").textContent = t.andP;
+    id("t-tent").textContent = t.tent;
+    id("t-bt-parar").textContent = t.btParar;
+    id("t-dica-titulo").textContent = t.dicaTitulo;
+    id("t-ok-h").textContent = t.okH;
+    id("t-ok-p").textContent = t.okP;
+    id("t-tempo-levou").textContent = t.tempoLevou;
+    id("t-bt-loja").textContent = t.btLoja;
+    id("t-bt-mods").textContent = t.btMods;
+    id("t-bt-loja-app").textContent = t.btLojaApp;
+    id("t-bt-central").textContent = t.btCentral;
+    id("t-qr-h").textContent = t.qrH; id("t-qr-p").textContent = " " + t.qrP;
+    id("t-err-h").textContent = t.errH;
+    id("t-err-p").textContent = t.errP;
+    id("t-bt-retentar").textContent = t.btRetentar;
+    id("t-bt-sos").textContent = t.btSos;
+    id("t-bt-voltar").textContent = t.btVoltar;
+    id("t-dica3-h").textContent = t.dica3H;
+    id("t-dica3-p").textContent = " " + t.dica3P;
+    id("t-pb-aviso").textContent = t.pbAviso;
+    id("t-pb-link").textContent = t.pbLink;
+    id("t-rod").textContent = t.rod;
+    id("bt-pt").classList.toggle("ativo", i === "pt-BR");
+    id("bt-en").classList.toggle("ativo", i === "en");
+    id("bt-pt").setAttribute("aria-pressed", i === "pt-BR" ? "true" : "false");
+    id("bt-en").setAttribute("aria-pressed", i === "en" ? "true" : "false");
+    try { localStorage.setItem("desbloq-idioma", i); } catch(e){}
+    desenharHistorico();
   }
-  document.getElementById("bt-pt").addEventListener("click", function(){ aplicarIdioma("pt-BR"); });
-  document.getElementById("bt-en").addEventListener("click", function(){ aplicarIdioma("en");    });
+  id("bt-pt").addEventListener("click", function(){ aplicarIdioma("pt-BR"); });
+  id("bt-en").addEventListener("click", function(){ aplicarIdioma("en"); });
+  id("bt-pt").addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){aplicarIdioma("pt-BR");e.preventDefault();}});
+  id("bt-en").addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){aplicarIdioma("en");e.preventDefault();}});
 
-  // idioma que o usuário já tinha escolhido antes
   try {
     var salvo = localStorage.getItem("desbloq-idioma");
     if (salvo === "en" || salvo === "pt-BR") aplicarIdioma(salvo);
+    else aplicarIdioma("pt-BR");
+  } catch(e){ aplicarIdioma("pt-BR"); }
+
+  // ============================================================
+  // MODO CLARO/ESCURO
+  // ============================================================
+  function aplicarTema(claro){
+    document.body.classList.toggle("claro", claro);
+    id("bt-claro").textContent = claro ? "☀️" : "🌙";
+    id("bt-claro").setAttribute("aria-pressed", claro ? "true" : "false");
+    try { localStorage.setItem("desbloq-tema", claro ? "claro" : "escuro"); } catch(e){}
+  }
+  id("bt-claro").addEventListener("click", function(){
+    aplicarTema(!document.body.classList.contains("claro"));
+  });
+  try {
+    if (localStorage.getItem("desbloq-tema") === "claro") aplicarTema(true);
   } catch(e){}
+
+  // ============================================================
+  // LEITOR DE TELA (Web Speech API)
+  // ============================================================
+  function falar(texto){
+    if (!vozLigada || !("speechSynthesis" in window)) return;
+    try {
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(texto);
+      u.lang = idiomaAtual === "pt-BR" ? "pt-BR" : "en-US";
+      u.rate = 1.0; u.pitch = 1.0;
+      window.speechSynthesis.speak(u);
+    } catch(e){}
+  }
+  id("bt-voz").addEventListener("click", function(){
+    vozLigada = !vozLigada;
+    id("bt-voz").textContent = vozLigada ? "🔈" : "🔊";
+    id("bt-voz").setAttribute("aria-pressed", vozLigada ? "true" : "false");
+    if (vozLigada) {
+      var t = TEXTOS[idiomaAtual];
+      falar(t.titulo + ". " + t.p1h + ". " + t.p2h + ". " + t.p3h);
+    } else if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch(e){}
+    }
+  });
+
+  // ============================================================
+  // MODO DIAGNÓSTICO (5 toques no título)
+  // ============================================================
+  var cliquesTitulo = 0;
+  var timerCliques = null;
+  id("t-titulo").addEventListener("click", function(){
+    cliquesTitulo++;
+    if (timerCliques) clearTimeout(timerCliques);
+    timerCliques = setTimeout(function(){ cliquesTitulo = 0; }, 2000);
+    if (cliquesTitulo >= 5) {
+      modoDiag = !modoDiag;
+      cliquesTitulo = 0;
+      id("diag-caixa").classList.toggle("oculto", !modoDiag);
+      alert(modoDiag ? "🕵️ Modo diagnóstico ligado!" : "Modo diagnóstico desligado.");
+    }
+  });
+
+  function logDiag(tag, detail){
+    if (!modoDiag) return;
+    var el = id("diag");
+    var linha = document.createElement("div");
+    var c = /FAIL|ERROR|THREW|TIMEOUT|LOST/.test(tag) ? "bad" :
+            /WARN|SKIP/.test(tag) ? "warn" :
+            /OK|DONE|ARMED|RUNNING/.test(tag) ? "ok" : "";
+    if (c) linha.className = c;
+    linha.textContent = tag + (detail ? "  " + String(detail).slice(0,80) : "");
+    el.appendChild(linha);
+    el.scrollTop = el.scrollHeight;
+    while (el.children.length > 200) el.removeChild(el.firstChild);
+  }
+
+  // ============================================================
+  // HISTÓRICO LOCAL
+  // ============================================================
+  function lerHistorico(){
+    try {
+      var h = JSON.parse(localStorage.getItem("desbloq-historico") || "{\"ok\":0,\"fail\":0}");
+      return h;
+    } catch(e){ return { ok:0, fail:0 }; }
+  }
+  function salvarHistorico(h){
+    try { localStorage.setItem("desbloq-historico", JSON.stringify(h)); } catch(e){}
+  }
+  function registrar(deuCerto){
+    var h = lerHistorico();
+    if (deuCerto) h.ok++; else h.fail++;
+    salvarHistorico(h);
+  }
+  function desenharHistorico(){
+    var h = lerHistorico();
+    var total = h.ok + h.fail;
+    if (total === 0) { id("historico-txt").textContent = ""; return; }
+    var txt = idiomaAtual === "pt-BR"
+      ? "Já deu certo " + h.ok + " de " + total + " vezes aqui. ✨"
+      : "Worked " + h.ok + " out of " + total + " times here. ✨";
+    id("historico-txt").textContent = txt;
+  }
+  desenharHistorico();
+
+  // Atalho: ja ligado nessa sessao?
+  try {
+    if (sessionStorage.getItem("desbloq-ja")) {
+      id("ja-ligado").classList.remove("oculto");
+      sessaoDesbloqueou = true;
+    }
+  } catch(e){}
+
+  // ============================================================
+  // CONFETE
+  // ============================================================
+  function soltarConfete(){
+    var c = id("confete");
+    c.width = window.innerWidth; c.height = window.innerHeight;
+    var ctx = c.getContext("2d");
+    var cores = ["#f4d03f","#d4af37","#22c55e","#3b82f6","#ef4444","#8b5cf6"];
+    var pecas = [];
+    for (var i = 0; i < 160; i++) {
+      pecas.push({
+        x: Math.random() * c.width,
+        y: -20 - Math.random() * 100,
+        vx: (Math.random() - 0.5) * 4,
+        vy: 2 + Math.random() * 4,
+        r: 4 + Math.random() * 5,
+        cor: cores[Math.floor(Math.random() * cores.length)],
+        rot: Math.random() * Math.PI,
+        rotV: (Math.random() - 0.5) * 0.3
+      });
+    }
+    var inicio = Date.now();
+    function anim(){
+      var decorrido = Date.now() - inicio;
+      ctx.clearRect(0, 0, c.width, c.height);
+      pecas.forEach(function(p){
+        p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+        p.vy += 0.08;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.cor;
+        ctx.fillRect(-p.r/2, -p.r/2, p.r, p.r*1.6);
+        ctx.restore();
+      });
+      if (decorrido < 5000) confeteAnim = requestAnimationFrame(anim);
+      else ctx.clearRect(0, 0, c.width, c.height);
+    }
+    anim();
+  }
+
+  // ============================================================
+  // SOM (Web Audio API)
+  // ============================================================
+  var audioCtx = null;
+  function ctxAudio(){
+    if (!audioCtx) try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); } catch(e){}
+    return audioCtx;
+  }
+  function tocarDing(){
+    var ctx = ctxAudio(); if (!ctx) return;
+    [523, 659, 784, 1046].forEach(function(f, i){  // C-E-G-C (dó-mi-sol-dó)
+      var o = ctx.createOscillator();
+      var g = ctx.createGain();
+      o.frequency.value = f; o.type = "triangle";
+      var t = ctx.currentTime + i * 0.12;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(0.18, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.9);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t); o.stop(t + 1.0);
+    });
+  }
+  function tocarErro(){
+    var ctx = ctxAudio(); if (!ctx) return;
+    [392, 330].forEach(function(f, i){  // sol-mi descendente
+      var o = ctx.createOscillator(); var g = ctx.createGain();
+      o.frequency.value = f; o.type = "triangle";
+      var t = ctx.currentTime + i * 0.2;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(0.14, t + 0.04);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t); o.stop(t + 0.6);
+    });
+  }
 
   // ============================================================
   // FLUXO DE TELAS
   // ============================================================
   function mostrar(tela){
-    ["tela-inicio","tela-andando","tela-pronto","tela-erro"].forEach(function(id){
-      document.getElementById(id).classList.add("oculto");
+    ["tela-inicio","tela-andando","tela-pronto","tela-erro"].forEach(function(x){
+      id(x).classList.add("oculto");
     });
-    document.getElementById(tela).classList.remove("oculto");
+    id(tela).classList.remove("oculto");
     window.scrollTo(0,0);
   }
 
-  // Barra de progresso simulada: dá sensação de que está andando.
-  // O resultado real vem da página do motor (que abre numa aba nova
-  // ao tocar em «Começar»). Aqui só guiamos o usuário.
-  var tempoBarra = null;
-  function animarBarra(){
-    var pct = 0;
-    var el = document.getElementById("barra");
-    var txt = document.getElementById("t-and-etapa");
+  // Progresso: tags do motor viram percentual real
+  var MAPA_PROGRESSO = {
+    "MAIN-PINNED": 5,
+    "ANCHOR-PLAN": 10,
+    "KF-TARGETS": 15,
+    "CAPS-PLAN": 20,
+    "PR-WALK-DONE": 25,
+    "PRIMITIVE-OK": 30,
+    "KRW-T1-READ32-IMG": 40,
+    "KRW-T2-READ8-IMG": 45,
+    "KRW-T3-READ32-HEAP": 50,
+    "KRW-T4-WRITE32": 55,
+    "KRW-T5-WRITE64": 60,
+    "KPATCH-COPY": 65,
+    "KPATCH-MAP": 70,
+    "KERNEL-PATCHED": 75,
+    "JB-UCRED-PROBE": 80,
+    "JB-ROOT-AND-ESCAPE": 85,
+    "PAYLOAD-COPY": 90,
+    "PAYLOAD-MAP": 92,
+    "PAYLOAD-RUN": 95,
+    "PAYLOAD-RUNNING": 98,
+    "PROOF-SUMMARY-FINAL": 99
+  };
+
+  function setPct(pct){
+    if (pct < pctAtual) return;
+    pctAtual = pct;
+    id("barra").style.width = pct + "%";
+    document.body.classList.remove("progresso-25","progresso-50","progresso-75","progresso-100");
+    if (pct >= 100) document.body.classList.add("progresso-100");
+    else if (pct >= 75) document.body.classList.add("progresso-75");
+    else if (pct >= 50) document.body.classList.add("progresso-50");
+    else if (pct >= 25) document.body.classList.add("progresso-25");
+
+    var etapa = Math.min(3, Math.floor(pct / 25));
+    id("t-and-etapa").textContent = TEXTOS[idiomaAtual].etapa[etapa];
+  }
+
+  function iniciarContadorTempo(){
+    inicioDesbloqueio = Date.now();
+    if (tempoContador) clearInterval(tempoContador);
+    tempoContador = setInterval(function(){
+      var seg = Math.floor((Date.now() - inicioDesbloqueio) / 1000);
+      var m = Math.floor(seg / 60); var s = seg % 60;
+      id("tempo").textContent = m > 0 ? m + "m " + s + "s" : s + "s";
+    }, 500);
+  }
+  function pararContadorTempo(){
+    if (tempoContador) { clearInterval(tempoContador); tempoContador = null; }
+  }
+
+  function iniciarDicas(){
+    var dicas = TEXTOS[idiomaAtual].dicas;
+    var i = Math.floor(Math.random() * dicas.length);
+    id("dica-texto").textContent = dicas[i];
+    if (tempoDicas) clearInterval(tempoDicas);
+    tempoDicas = setInterval(function(){
+      i = (i + 1) % dicas.length;
+      id("dica-texto").textContent = dicas[i];
+    }, 10000);
+  }
+  function pararDicas(){
+    if (tempoDicas) { clearInterval(tempoDicas); tempoDicas = null; }
+  }
+
+  // Simulação suave enquanto não chega sinal real do motor
+  function simularBarra(){
     if (tempoBarra) clearInterval(tempoBarra);
-    el.style.width = "0%";
     tempoBarra = setInterval(function(){
-      pct += 1;
-      if (pct > 95) pct = 95; // nunca chega em 100% sozinho
-      el.style.width = pct + "%";
-      var t = TEXTOS[idiomaAtual];
-      if      (pct < 33) txt.textContent = t.etapa1;
-      else if (pct < 66) txt.textContent = t.etapa2;
-      else               txt.textContent = t.etapa3;
-    }, 1200);
+      // Se o progresso real já passou da gente, não simula
+      if (pctAtual < 95) {
+        var passo = pctAtual < 50 ? 0.5 : 0.25;
+        setPct(Math.min(pctAtual + passo, 95));
+      }
+    }, 1500);
   }
   function pararBarra(){
-    if (tempoBarra){ clearInterval(tempoBarra); tempoBarra = null; }
+    if (tempoBarra) { clearInterval(tempoBarra); tempoBarra = null; }
   }
 
-  document.getElementById("bt-comecar").addEventListener("click", function(){
+  function comecar(){
+    tentativa++;
+    id("n-tent").textContent = tentativa;
+    pctAtual = 0;
+    id("barra").style.width = "0%";
     mostrar("tela-andando");
-    animarBarra();
-    // abre a tela do motor numa aba nova (como funciona no PS4 hoje)
+    iniciarContadorTempo();
+    iniciarDicas();
+    simularBarra();
+    falar(TEXTOS[idiomaAtual].andH);
     try {
-      window.open("jb.html", "_blank", "noopener");
+      abaMotor = window.open("jb.html" + (modoDiag ? "?log=1" : ""), "_blank", "noopener");
     } catch(e){}
-  });
+    resetarTimeoutGrande();
+  }
 
-  document.getElementById("bt-retentar").addEventListener("click", function(){
-    mostrar("tela-andando");
-    animarBarra();
-    try { window.open("jb.html", "_blank", "noopener"); } catch(e){}
+  id("bt-comecar").addEventListener("click", comecar);
+  id("bt-retentar").addEventListener("click", comecar);
+
+  id("bt-parar").addEventListener("click", function(){
+    pararBarra(); pararContadorTempo(); pararDicas();
+    mostrar("tela-inicio");
+    try { if (abaMotor && !abaMotor.closed) abaMotor.close(); } catch(e){}
   });
 
   // ============================================================
-  // PONTE COM O MOTOR
-  // Quando a página do motor termina, ela avisa a gente.
-  // Se der certo → tela PRONTO. Se não → tela TENTAR DE NOVO.
-  // Se o usuário fechar a aba do motor, a gente mostra «Tentar de novo»
-  // depois de ~3 minutos sem resposta.
+  // PONTE COM O MOTOR (postMessage)
   // ============================================================
   window.addEventListener("message", function(ev){
     if (!ev || !ev.data) return;
-    var tipo = ev.data.tipo || ev.data.type;
-    if (tipo === "desbloqueio-ok") {
-      pararBarra();
-      document.getElementById("barra").style.width = "100%";
+    var d = ev.data;
+    var tipo = d.tipo || d.type;
+
+    if (tipo === "desbloqueio-marca") {
+      // Progresso real via tag do motor
+      logDiag(d.tag, d.detail);
+      var p = MAPA_PROGRESSO[d.tag];
+      if (p !== undefined) setPct(p);
+    } else if (tipo === "desbloqueio-ok") {
+      pararBarra(); pararContadorTempo(); pararDicas();
+      setPct(100);
+      registrar(true);
+      try { sessionStorage.setItem("desbloq-ja", "1"); } catch(e){}
+      var seg = Math.floor((Date.now() - inicioDesbloqueio) / 1000);
+      var m = Math.floor(seg / 60);
+      id("tempo-final").textContent = m > 0 ? m + "m " + (seg % 60) + "s" : seg + "s";
+      // QR da Central
+      try {
+        id("qr-img").src = "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=" +
+          encodeURIComponent("https://luisgabriel102.github.io/ps4/");
+      } catch(e){}
       mostrar("tela-pronto");
+      tocarDing();
+      setTimeout(soltarConfete, 200);
+      falar(TEXTOS[idiomaAtual].okH + ". " + TEXTOS[idiomaAtual].okP);
     } else if (tipo === "desbloqueio-erro") {
-      pararBarra();
+      pararBarra(); pararContadorTempo(); pararDicas();
+      registrar(false);
       mostrar("tela-erro");
+      tocarErro();
+      falar(TEXTOS[idiomaAtual].errH);
     }
   });
 
-  // segurança: depois de 3 minutos sem resposta, mostra «tentar de novo»
-  (function(){
-    var timeoutGrande = null;
-    function resetar(){
-      if (timeoutGrande) clearTimeout(timeoutGrande);
-      timeoutGrande = setTimeout(function(){
-        if (!document.getElementById("tela-andando").classList.contains("oculto")) {
-          pararBarra();
-          mostrar("tela-erro");
-        }
-      }, 3 * 60 * 1000);
-    }
-    document.getElementById("bt-comecar").addEventListener("click", resetar);
-    document.getElementById("bt-retentar").addEventListener("click", resetar);
-  })();
+  // Timeout grande: 3 min sem resposta → mostra erro
+  var timeoutGrande = null;
+  function resetarTimeoutGrande(){
+    if (timeoutGrande) clearTimeout(timeoutGrande);
+    timeoutGrande = setTimeout(function(){
+      if (!id("tela-andando").classList.contains("oculto")) {
+        pararBarra(); pararContadorTempo(); pararDicas();
+        registrar(false);
+        mostrar("tela-erro");
+        tocarErro();
+      }
+    }, 3 * 60 * 1000);
+  }
 </script>
 
 </body>
