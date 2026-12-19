@@ -144,8 +144,19 @@
    "id": "1BuDM78qvYdaIdE59mlTY1ZhSknE0GmJ2",
    "tamanho": "64 MB",
    "estado": "app",
-   "capa": "",
-   "title_id": "LOJG00001"
+   "capa": ""
+  },
+  {
+   "apelido": "app-atualizador",
+   "nome": "Atualizador do Codex",
+   "grupo": "Apps do PS4",
+   "passo": 1,
+   "arquivo": "Atualizador-do-Codex.pkg",
+   "id": "1vz7Dee6C7XY1_nRJdOoA6g-H60ChZm7d",
+   "tamanho": "6,3 MB",
+   "estado": "app",
+   "capa": "capas/app-atualizador.png",
+   "title_id": "ATLZ00001"
   },
   {
    "apelido": "app-apollo",
