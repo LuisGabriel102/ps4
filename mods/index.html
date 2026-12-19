@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Nossos mods</title>
+<style>
+  :root{
+    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
+    --txt:#e8edf7; --sub:#9aa7c2;
+    --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --roxo:#8b5cf6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:1000px;margin:0 auto;padding:12px 16px 60px}
+  .filtros{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0 20px}
+  .filtro{background:var(--card2);color:var(--txt);border:1px solid var(--linha);
+          border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+  .filtro.ativo{background:var(--azul);border-color:var(--azul);font-weight:700}
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--azul);padding-left:10px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .mod{background:var(--card);border:1px solid var(--linha);border-radius:16px;overflow:hidden;
+       display:flex;flex-direction:column}
+  .mod .capa{width:100%;height:150px;background:#0a0d12 center/cover no-repeat;
+             display:flex;align-items:flex-end}
+  .mod .capa .etiquetas{padding:8px;display:flex;gap:6px;flex-wrap:wrap}
+  .mod .corpo{padding:14px;flex:1;display:flex;flex-direction:column;gap:8px}
+  .mod h3{margin:0;font-size:17px}
+  .mod p{margin:0;color:var(--sub);font-size:14px;line-height:1.45}
+  .et{display:inline-block;font-size:12px;padding:3px 8px;border-radius:999px;
+      background:rgba(0,0,0,.7);border:1px solid var(--linha);color:#fff}
+  .et-ok{background:rgba(34,197,94,.9);border-color:#2f6b45}
+  .et-trad{background:rgba(59,130,246,.9);border-color:#2f4e6b}
+  .et-tex{background:rgba(139,92,246,.9);border-color:#4f3786}
+  .et-cheat{background:rgba(234,179,8,.9);border-color:#6b5a2f;color:#1f1700}
+  .et-som{background:rgba(236,72,153,.85);border-color:#6b2f50}
+  .bt{display:inline-block;margin-top:auto;padding:11px 14px;background:var(--verde);
+      color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:700;text-align:center;
+      text-decoration:none;cursor:pointer}
+  .bt:focus,.bt:hover{outline:2px solid var(--amarelo);outline-offset:2px}
+  .bt.cinza{background:var(--card2);color:var(--txt);border:1px solid var(--linha)}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;padding:14px 16px;
+         margin:18px 0;font-size:15px}
+  .aviso b{color:#86efac}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>🧩 Nossos mods pro PS4</h1>
+  <p>Traduções, texturas, trapaças e trocas de som — tudo que a gente já fez</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+  <div class="aviso">
+    <b>🎯 Como funciona:</b> esses mods foram feitos pela gente. Depois do desbloqueio,
+    toca em «Instalar» e o PS4 baixa direto do nosso Drive — sem digitar nada.
+  </div>
+
+  <div class="filtros" role="group" aria-label="Filtrar mods">
+    <button type="button" class="filtro ativo" data-f="todos">🔎 Todos</button>
+    <button type="button" class="filtro" data-f="trad">🎌 Tradução</button>
+    <button type="button" class="filtro" data-f="tex">🎨 Texturas</button>
+    <button type="button" class="filtro" data-f="cheat">🎯 Trapaças</button>
+    <button type="button" class="filtro" data-f="som">🎵 Sons/Música</button>
+  </div>
+
+  <h2>✅ Prontos pra instalar</h2>
+  <div class="grade" id="prontos">
+
+    <!-- DEADPOOL -->
+    <div class="mod" data-tipos="trad tex">
+      <div class="capa" style="background-image:url('../capas/deadpool.png')">
+        <div class="etiquetas">
+          <span class="et et-trad">🎌 PT-BR</span>
+          <span class="et et-tex">🎨 Texturas</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>Deadpool (6,2 GB)</h3>
+        <p>Jogo todo em PT-BR + 6 vídeos do começo com legenda queimada + cartazes do cenário traduzidos. <b style="color:#86efac">Versão v4</b></p>
+        <a class="bt" href="../loja.html#deadpool">📦 Ver na Loja</a>
+      </div>
+    </div>
+
+    <!-- L.A. NOIRE -->
+    <div class="mod" data-tipos="trad tex">
+      <div class="capa" style="background-image:url('../capas/lanoire.png')">
+        <div class="etiquetas">
+          <span class="et et-trad">🎌 PT-BR</span>
+          <span class="et et-tex">🎨 Texturas</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>L.A. Noire (17,8 GB)</h3>
+        <p>Jogo todo em PT-BR + 1.784 texturas do cenário traduzidas (placas, documentos, jornais). <b style="color:#86efac">Versão v4</b></p>
+        <a class="bt" href="../loja.html#lanoire">📦 Ver na Loja</a>
+      </div>
+    </div>
+
+    <!-- ELDEN RING (base) -->
+    <div class="mod" data-tipos="trad tex">
+      <div class="capa" style="background-image:url('../capas/elden-tarnished.png')">
+        <div class="etiquetas">
+          <span class="et et-trad">🎌 PT-BR</span>
+          <span class="et et-tex">🎨 Texturas</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>Elden Ring + DLC (completo)</h3>
+        <p>Jogo base 1.00 + update 1.24 + DLC Shadow of the Erdtree + artbook. Tudo em PT-BR. <b style="color:#86efac">Pacote completo</b></p>
+        <a class="bt" href="../loja.html#elden">📦 Ver na Loja</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>🧪 Em preparação (chegando em breve)</h2>
+  <div class="grade" id="preparando">
+
+    <!-- CHEATS PT -->
+    <div class="mod" data-tipos="cheat">
+      <div class="capa" style="background:linear-gradient(135deg,#1f2636,#3b2a0f)">
+        <div class="etiquetas">
+          <span class="et et-cheat">🎯 Trapaças</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>Trapaças em português</h3>
+        <p>Vida infinita, dinheiro infinito, pular fase — direto no menu do GoldHEN,
+        com texto em PT-BR. Pros nossos jogos primeiro.</p>
+        <a class="bt cinza" href="../cheats/">🎯 Ver lista</a>
+      </div>
+    </div>
+
+    <!-- MUSICAS -->
+    <div class="mod" data-tipos="som">
+      <div class="capa" style="background:linear-gradient(135deg,#1f2636,#2a1033)">
+        <div class="etiquetas">
+          <span class="et et-som">🎵 Música</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>Trocar músicas dos jogos</h3>
+        <p>Botar a trilha que você quiser nos menus e lutas. Precisa escolher
+        qual música vai em qual lugar.</p>
+        <a class="bt cinza" href="#">🔜 Em breve</a>
+      </div>
+    </div>
+
+    <!-- TEXTURAS OUTROS -->
+    <div class="mod" data-tipos="tex">
+      <div class="capa" style="background:linear-gradient(135deg,#1f2636,#2a0d2a)">
+        <div class="etiquetas">
+          <span class="et et-tex">🎨 Texturas</span>
+        </div>
+      </div>
+      <div class="corpo">
+        <h3>Pack de texturas HD</h3>
+        <p>Trocar texturas antigas por versões em alta. Jogo por jogo,
+        à medida que você for jogando.</p>
+        <a class="bt cinza" href="#">🔜 Em breve</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="aviso" style="background:#251f10;border-color:#eab308">
+    <b style="color:#fde68a">💡 O que são «mods de PC no PS4»?</b>
+    Mods estilo PC que mudam como o jogo funciona por dentro (novos poderes,
+    novos mapas) não existem pro PS4 — nem a comunidade do PS4 conseguiu.
+    Mas tudo que é <b>fora do motor do jogo</b> (texto, imagens, sons, trapaças)
+    a gente faz igual ao PC.
+  </div>
+
+</div>
+
+<div class="rodape">Feito para o Gabriel · nossos mods · uso caseiro</div>
+
+<script>
+  var filtros = document.querySelectorAll('.filtro');
+  var mods = document.querySelectorAll('.mod');
+  filtros.forEach(function(b){
+    b.addEventListener('click', function(){
+      filtros.forEach(function(x){ x.classList.remove('ativo'); });
+      b.classList.add('ativo');
+      var f = b.dataset.f;
+      mods.forEach(function(m){
+        if (f === 'todos' || m.dataset.tipos.indexOf(f) >= 0) m.style.display = '';
+        else m.style.display = 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
