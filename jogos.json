@@ -165,15 +165,15 @@
     },
     {
       "apelido": "app-loja",
-      "nome": "Codex (a Loja) v1.21",
+      "nome": "Codex (a Loja) v1.22",
       "grupo": "Apps do PS4",
       "passo": 1,
-      "arquivo": "Codex-v1.21.pkg",
-      "id": "1ru02lxoYAEQ525x099KknNDBHxzhKCjJ",
+      "arquivo": "Codex-v1.22.pkg",
+      "id": "1u_9QI7QsGhPpF-mQR_aO0l5y-XkIS1ba",
       "tamanho": "66 MB",
       "estado": "app",
       "capa": "",
-      "descricao": "A loja. A v1.21 é o teste do Atualizador: o Codex se atualiza sozinho, sem pendrive."
+      "descricao": "A loja. A v1.22 se atualiza sozinha (Atualizador), baixa as capas novas num pacote só e conserta o download dos mods."
     },
     {
       "apelido": "app-atualizador",
