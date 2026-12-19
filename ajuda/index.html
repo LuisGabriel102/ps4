@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Ajuda</title>
+<style>
+  :root{
+    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
+    --txt:#e8edf7; --sub:#9aa7c2;
+    --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:780px;margin:0 auto;padding:12px 16px 60px}
+  .busca{width:100%;padding:12px 14px;background:var(--card);color:var(--txt);
+         border:1px solid var(--linha);border-radius:12px;font-size:16px;margin:14px 0 20px}
+  .busca:focus{outline:2px solid var(--azul);outline-offset:1px}
+
+  details{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+          margin-bottom:10px;overflow:hidden}
+  details[open]{border-color:var(--azul)}
+  summary{padding:14px 16px;font-size:16px;font-weight:600;cursor:pointer;
+          list-style:none;display:flex;align-items:center;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"▼";margin-left:auto;color:var(--sub);transition:.2s;font-size:12px}
+  details[open] summary::after{transform:rotate(180deg)}
+  summary:hover{background:var(--card2)}
+  .ic{width:28px;height:28px;flex-shrink:0;display:inline-flex;align-items:center;
+      justify-content:center;background:var(--card2);border-radius:50%;font-size:14px}
+  .resp{padding:4px 16px 16px;color:var(--sub);font-size:15px;line-height:1.6}
+  .resp b{color:var(--txt)}
+  .resp ol{margin:8px 0;padding-left:22px}
+  .resp li{margin-bottom:4px}
+  .cat{margin:22px 0 10px;font-size:19px;border-left:5px solid var(--azul);padding-left:10px}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>🆘 Ajuda em PT-BR</h1>
+  <p>Problemas comuns e como resolver</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+  <input type="text" id="busca" class="busca" placeholder="🔎 Digite uma palavra: tela preta, save, lentidão…">
+
+  <h2 class="cat">🔓 Desbloqueio</h2>
+
+  <details data-palavras="desbloqueio sumiu desligou">
+    <summary><span class="ic">🔄</span> Meu desbloqueio sumiu</summary>
+    <div class="resp">
+      Isso é normal: <b>o desbloqueio sai quando o PS4 desliga ou reinicia</b>. Ele não é permanente.
+      <ol>
+        <li>Abra o navegador do PS4;</li>
+        <li>Entre na <a href="../">nossa Central</a>;</li>
+        <li>Toque em <b>🔓 Ligar o desbloqueio</b>;</li>
+        <li>Espere o «PRONTO 🎉» (uns 2 minutos).</li>
+      </ol>
+      Os jogos instalados <b>ficam no console</b> — você não precisa baixar de novo. Só o desbloqueio sai.
+    </div>
+  </details>
+
+  <details data-palavras="desbloqueio falha nao funciona erro">
+    <summary><span class="ic">⚠️</span> O desbloqueio não dá certo</summary>
+    <div class="resp">
+      Tenta nessa ordem:
+      <ol>
+        <li>Toque em <b>«Tentar de novo»</b> (a página sabe recomeçar sozinha).</li>
+        <li>Se falhar 3 vezes seguidas: <b>reinicie o console</b> (segure o botão de ligar até desligar de tudo, espere 10 segundos e ligue de novo). Depois entre aqui outra vez.</li>
+        <li>Se a tela ficar travada: feche o navegador do PS4 e abra de novo.</li>
+      </ol>
+      <b>Não precisa</b> ter medo: o desbloqueio ou dá certo, ou não dá. Ele não estraga o PS4.
+    </div>
+  </details>
+
+  <details data-palavras="13.52 firmware versao atualizar">
+    <summary><span class="ic">📌</span> A atualização do PS4 vai travar o desbloqueio?</summary>
+    <div class="resp">
+      <b>Sim</b>, e não dá pra voltar atrás.
+      <ol>
+        <li>No PS4, vá em <b>Ajustes → Atualização do software do sistema</b>;</li>
+        <li><b>Desligue</b> a atualização automática.</li>
+      </ol>
+      A versão <b>13.52</b> é a última que dá pra desbloquear. Se o PS4 subir pra 14.00, acabou.
+    </div>
+  </details>
+
+  <h2 class="cat">🎮 Instalar e jogar</h2>
+
+  <details data-palavras="loja nao abre nao carrega">
+    <summary><span class="ic">🛒</span> A Loja não carrega</summary>
+    <div class="resp">
+      <ol>
+        <li>Confira se o desbloqueio está ligado;</li>
+        <li>Use o <b>Plano B</b>: no computador, clique duas vezes no atalho <b>INSTALAR-DEADPOOL</b> na Área de Trabalho. Ele acha o PS4 sozinho e manda o jogo.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details data-palavras="jogo nao instala nao baixa">
+    <summary><span class="ic">📦</span> O jogo não baixa</summary>
+    <div class="resp">
+      <ol>
+        <li>No PS4, <b>abra o app «Instalador»</b> uma vez (o motor que recebe os jogos). Deixe aberto.</li>
+        <li>Volte na Loja e toque em <b>«⬇️ Instalar»</b> de novo.</li>
+        <li>O download aparece na <b>tela inicial</b> do PS4.</li>
+      </ol>
+      Se aparecer <b>«0x80990015»</b>: esse jogo já está instalado, só abrir.
+    </div>
+  </details>
+
+  <details data-palavras="mass effect corrompido estragado">
+    <summary><span class="ic">🚫</span> O Mass Effect não instala</summary>
+    <div class="resp">
+      O arquivo completo do Mass Effect no Drive está <b>estragado</b>: o começo dele está vazio.
+      <b>Não tente instalar esse</b> até a gente refazer. Os outros jogos (Deadpool, L.A. Noire, Elden Ring) estão normais.
+    </div>
+  </details>
+
+  <h2 class="cat">💾 Saves e backup</h2>
+
+  <details data-palavras="save perder backup copiar">
+    <summary><span class="ic">💾</span> Como fazer backup do meu save?</summary>
+    <div class="resp">
+      Use o <b>Apollo Save Tool</b> (está na Central, seção Apps):
+      <ol>
+        <li>Abra o Apollo no PS4;</li>
+        <li>Escolha o jogo;</li>
+        <li>Toque em <b>«Copy to USB»</b> com um pendrive conectado.</li>
+      </ol>
+      Pronto: o save fica no pendrive. Se o PS4 der problema, você restaura dali.
+    </div>
+  </details>
+
+  <details data-palavras="save pendrive restaurar">
+    <summary><span class="ic">📥</span> Como restaurar um save do pendrive?</summary>
+    <div class="resp">
+      <ol>
+        <li>Conecte o pendrive no PS4;</li>
+        <li>Abra o Apollo;</li>
+        <li>Escolha <b>«From USB»</b> → selecione o save → <b>«Copy to HDD»</b>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <h2 class="cat">🎯 Trapaças e mods</h2>
+
+  <details data-palavras="goldhen menu abre l3 r3">
+    <summary><span class="ic">🎮</span> Como abrir o menu do GoldHEN?</summary>
+    <div class="resp">
+      Durante o jogo, aperte <b>L3 + R3</b> (as duas analógicas pressionadas ao mesmo tempo).
+      <br><br>
+      O menu abre no meio da tela. Dá pra ligar trapaças, trocar FPS, mudar resolução.
+      Pra fechar, aperte <b>O (círculo)</b>.
+    </div>
+  </details>
+
+  <details data-palavras="trapaca cheat nao aparece">
+    <summary><span class="ic">🎯</span> Não aparece trapaça pro meu jogo</summary>
+    <div class="resp">
+      O GoldHEN só mostra trapaça pros jogos que <b>tem arquivo de trapaça instalado</b>.
+      <br><br>
+      Pros nossos jogos (Deadpool, L.A. Noire, Elden Ring): as trapaças <b>vêm embutidas no próprio PKG</b>. Se você instalou pela nossa Loja, já tá lá.
+      <br><br>
+      Pros outros: ainda não fiz. Fica na fila 😄
+    </div>
+  </details>
+
+  <h2 class="cat">🖥️ Problemas no console</h2>
+
+  <details data-palavras="tela preta travou">
+    <summary><span class="ic">⬛</span> Tela preta depois do desbloqueio</summary>
+    <div class="resp">
+      <ol>
+        <li>Aguarde 20 segundos (às vezes é só carregamento);</li>
+        <li>Se não voltar, segure o botão de ligar até desligar de tudo;</li>
+        <li>Ligue de novo. O desbloqueio terá saído, mas o PS4 volta normal.</li>
+      </ol>
+      Isso não quebra o console.
+    </div>
+  </details>
+
+  <details data-palavras="lentidao travando fps">
+    <summary><span class="ic">🐢</span> Jogo travando ou com queda de FPS</summary>
+    <div class="resp">
+      Opções:
+      <ol>
+        <li>No menu do GoldHEN (L3+R3), ligue <b>«60 FPS»</b> se o jogo tiver esse patch;</li>
+        <li>Diminua a resolução pra <b>1080p</b> no mesmo menu;</li>
+        <li>Deixe o console descansar por 1-2 minutos (o cooler pode estar sobrecarregado).</li>
+      </ol>
+    </div>
+  </details>
+
+  <details data-palavras="pendrive hd externo espaco">
+    <summary><span class="ic">💽</span> PS4 sem espaço pra instalar</summary>
+    <div class="resp">
+      Duas opções:
+      <ol>
+        <li><b>Jogo pequeno:</b> apague um que você não vai jogar (os saves ficam, não perde progresso).</li>
+        <li><b>HD externo:</b> conecte no PS4 → <b>Ajustes → Dispositivos → Dispositivos USB</b> → formatar como <b>armazenamento estendido</b>. Daí dá pra instalar jogos nele.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details data-palavras="controle ps5 dualsense">
+    <summary><span class="ic">🎮</span> Como usar o controle do PS5 no PS4</summary>
+    <div class="resp">
+      Use o app <b>OneFamily</b> (está na Central, seção Apps):
+      <ol>
+        <li>Instale o OneFamily uma vez;</li>
+        <li>Abra o app;</li>
+        <li>Conecte o DualSense (controle do PS5) por cabo ou Bluetooth;</li>
+        <li>Pronto, funciona nos jogos.</li>
+      </ol>
+    </div>
+  </details>
+
+  <h2 class="cat">🌐 Outras dúvidas</h2>
+
+  <details data-palavras="psn online conta">
+    <summary><span class="ic">🚫</span> Posso entrar na PSN?</summary>
+    <div class="resp">
+      <b>Não</b>. Nunca entre na PSN com o PS4 desbloqueado.
+      <br><br>
+      A Sony pode banir sua conta. Jogue sempre <b>offline</b>. Nada de multiplayer online.
+    </div>
+  </details>
+
+  <details data-palavras="banir legal pirata">
+    <summary><span class="ic">⚖️</span> É legal fazer isso?</summary>
+    <div class="resp">
+      Pra <b>uso caseiro</b>, dos jogos que você comprou ou pra ter versões traduzidas feitas por você,
+      é como «modificar seu próprio console». Milhões de pessoas fazem.
+      <br><br>
+      <b>Não vende, não distribui pra outros, não conecta na PSN</b>. Simples.
+    </div>
+  </details>
+
+  <details data-palavras="atualizacao update patch">
+    <summary><span class="ic">🔄</span> Como instalar atualização de jogo (patch)?</summary>
+    <div class="resp">
+      Igual ao jogo base: na Loja aparece como <b>«Correção»</b> ou <b>«Atualização»</b>.
+      Toque em <b>Instalar</b>. O PS4 cuida de aplicar em cima do jogo.
+    </div>
+  </details>
+
+  <details data-palavras="dlc expansao">
+    <summary><span class="ic">🎁</span> DLC não aparece no jogo</summary>
+    <div class="resp">
+      Instale o <b>jogo base</b> primeiro, depois o <b>DLC</b>.
+      <br><br>
+      Se mesmo assim não aparecer: feche o jogo, abra de novo. No menu principal deve aparecer «Começar DLC» ou algo parecido.
+    </div>
+  </details>
+
+</div>
+
+<div class="rodape">Feito para o Gabriel · ajuda em PT · uso caseiro</div>
+
+<script>
+  var input = document.getElementById('busca');
+  var itens = document.querySelectorAll('details');
+  input.addEventListener('input', function(){
+    var q = input.value.toLowerCase().trim();
+    itens.forEach(function(d){
+      var txt = (d.dataset.palavras || '') + ' ' + d.textContent.toLowerCase();
+      if (!q || txt.indexOf(q) >= 0) d.style.display = '';
+      else d.style.display = 'none';
+    });
+  });
+</script>
+
+</body>
+</html>

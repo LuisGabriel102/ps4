@@ -8,10 +8,36 @@
   :root{ --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447; --txt:#e8edf7; --sub:#9aa7c2;
          --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444; --roxo:#8b5cf6; }
   *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
-  .topo{padding:26px 18px 10px;text-align:center}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5;
+       position:relative;overflow-x:hidden}
+  /* bolinhas sutis no fundo */
+  .fundo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+  .fundo span{position:absolute;display:block;width:6px;height:6px;background:var(--azul);
+              border-radius:50%;opacity:.12;animation:sobe 18s linear infinite}
+  .fundo span:nth-child(2n){background:var(--verde);animation-duration:22s}
+  .fundo span:nth-child(3n){background:var(--roxo);animation-duration:26s;width:4px;height:4px}
+  @keyframes sobe{
+    0%{transform:translateY(100vh) scale(.5);opacity:0}
+    15%{opacity:.14}
+    85%{opacity:.14}
+    100%{transform:translateY(-10vh) scale(1);opacity:0}
+  }
+  .topo{padding:26px 18px 10px;text-align:center;position:relative}
   .topo h1{margin:0;font-size:30px}
   .topo p{margin:6px 0 0;color:var(--sub);font-size:16px}
+  /* controle de musica, no cantinho */
+  .musica{position:absolute;top:18px;right:18px;display:flex;gap:6px}
+  .musica button{background:var(--card2);border:1px solid var(--linha);color:var(--txt);
+                 width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px}
+  .musica button:hover,.musica button:focus{border-color:var(--azul);outline:none}
+  @keyframes aparecer{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .card{animation:aparecer .35s ease both}
+  .grade .card:nth-child(1){animation-delay:.05s}
+  .grade .card:nth-child(2){animation-delay:.1s}
+  .grade .card:nth-child(3){animation-delay:.15s}
+  .grade .card:nth-child(4){animation-delay:.2s}
+  .grade .card:nth-child(5){animation-delay:.25s}
+  .grade .card:nth-child(6){animation-delay:.3s}
   .fw{display:inline-block;margin-top:12px;background:var(--card2);border:1px solid var(--linha);
       border-radius:999px;padding:8px 16px;font-size:16px}
   .fw b{color:var(--verde)}
@@ -36,10 +62,27 @@
 </style>
 </head>
 <body>
+  <!-- bolinhas sutis no fundo (desligar colocando display:none no .fundo) -->
+  <div class="fundo" aria-hidden="true">
+    <span style="left:8%;animation-delay:0s"></span>
+    <span style="left:22%;animation-delay:3s"></span>
+    <span style="left:36%;animation-delay:6s"></span>
+    <span style="left:50%;animation-delay:9s"></span>
+    <span style="left:64%;animation-delay:12s"></span>
+    <span style="left:78%;animation-delay:2s"></span>
+    <span style="left:92%;animation-delay:5s"></span>
+    <span style="left:15%;animation-delay:10s"></span>
+    <span style="left:45%;animation-delay:14s"></span>
+    <span style="left:72%;animation-delay:7s"></span>
+  </div>
+
   <div class="topo">
     <h1>🎮 PS4 do Gabriel</h1>
     <p>Minha central — desbloqueio, jogos traduzidos e mods</p>
     <div class="fw">Sistema: <b>13.52</b> · dá para desbloquear · <b>não atualizar</b></div>
+    <div class="musica" role="group" aria-label="Música">
+      <button type="button" id="bt-musica" title="Ligar/desligar música" aria-pressed="false">🔇</button>
+    </div>
   </div>
 
   <div class="wrap">
@@ -215,11 +258,29 @@
       </div>
     </div>
 
-    <h2>🛠️ Mods e páginas</h2>
+    <h2>🛠️ Mais páginas nossas</h2>
     <div class="grade">
+      <a class="card" href="primeira-vez/">
+        <span class="emoji">👋</span>
+        <h3>Primeira vez</h3>
+        <p>Guia visual com fotos: tudo que precisa acontecer na primeira vez.</p>
+        <span class="tag t-ok">novo</span>
+      </a>
+      <a class="card" href="ajuda/">
+        <span class="emoji">🆘</span>
+        <h3>Ajuda em PT</h3>
+        <p>17 perguntas comuns com resposta curta. Tem busca.</p>
+        <span class="tag t-ok">novo</span>
+      </a>
+      <a class="card" href="sugestoes/">
+        <span class="emoji">💭</span>
+        <h3>Próximos jogos pra traduzir</h3>
+        <p>10 ideias que combinam com você, com minha opinião.</p>
+        <span class="tag t-ok">novo</span>
+      </a>
       <a class="card" href="https://luisgabriel102.github.io/mods-switch/" target="_blank" rel="noopener">
         <span class="emoji">🧩</span>
-        <h3>Página de Mods</h3>
+        <h3>Mods (Switch e PS4)</h3>
         <p>Aba PS4 desbloqueado: 41 jogos com ideias de mod.</p>
         <span class="tag t-of">minha página</span>
       </a>
@@ -231,17 +292,6 @@
       </a>
     </div>
 
-    <h2>📖 Passo a passo</h2>
-    <ol class="passos">
-      <li>Desligar a atualização automática (aviso roxo lá em cima).</li>
-      <li>Abrir esta página no navegador do PS4 (deixe como <b>página inicial</b> = abre sozinha).</li>
-      <li>Tocar em <b>🚀 Ligar o desbloqueio</b> e esperar (~2 min, a tela pisca).</li>
-      <li><b>Primeira vez só:</b> instalar o <b>PKGi</b>, o <b>Itemzflow</b> e o <b>OneFamily</b> (controle PS5).</li>
-      <li>Abrir o <b>PKGi</b> → escolher um jogo → baixa e instala sozinho.</li>
-      <li>Abrir o jogo pela <b>estante do Itemzflow</b> (com capa).</li>
-      <li>Desligou o PS4? O desbloqueio sai — repita do passo 2 (os apps e jogos ficam instalados).</li>
-    </ol>
-
     <div class="aviso" style="border-color:var(--verde);background:#16251b">
       💡 <b>Esta página é nossa.</b> Dá para mudar tudo: botões, fotos, cores, adicionar cada jogo traduzido com a capa, lista de payloads favoritos, o que a gente quiser. É só me pedir.
     </div>
@@ -251,5 +301,58 @@
 
 <!-- O botão do desbloqueio agora aponta para a nossa própria página (/desbloqueio/).
      Motor conferido por impressão digital (SHA-256). Em PT-BR, com botão de idioma. -->
+
+<script>
+  // Música opcional (começa desligada, igual à Loja).
+  // Toca uma melodia épica curta em loop, tudo gerado no navegador (sem internet, sem royalties).
+  (function(){
+    var bt = document.getElementById('bt-musica');
+    if (!bt) return;
+    var ctx, tempo, ligada = false;
+    // Ré menor com progressão i–VI–III–VII (soa épica/quente, do jeito que ele gosta)
+    var notas = [
+      [147, 220, 294], // Dm
+      [233, 277, 349], // Bb
+      [175, 262, 349], // F
+      [220, 277, 349]  // C
+    ];
+    function toca(freqs, inicio, dur){
+      var g = ctx.createGain();
+      g.gain.setValueAtTime(0, inicio);
+      g.gain.linearRampToValueAtTime(0.045, inicio + 0.08);
+      g.gain.linearRampToValueAtTime(0, inicio + dur);
+      g.connect(ctx.destination);
+      freqs.forEach(function(f){
+        var o = ctx.createOscillator();
+        o.type = 'triangle';
+        o.frequency.value = f;
+        o.connect(g);
+        o.start(inicio);
+        o.stop(inicio + dur);
+      });
+    }
+    function iniciar(){
+      if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+      var agora = ctx.currentTime, passo = 1.6, i = 0;
+      tempo = setInterval(function(){
+        toca(notas[i % 4], ctx.currentTime, passo);
+        i++;
+      }, passo * 1000);
+      // primeira nota já
+      toca(notas[0], agora, passo);
+    }
+    function parar(){
+      if (tempo){ clearInterval(tempo); tempo = null; }
+      if (ctx){ ctx.close().catch(function(){}); ctx = null; }
+    }
+    bt.addEventListener('click', function(){
+      ligada = !ligada;
+      bt.textContent = ligada ? '🔊' : '🔇';
+      bt.setAttribute('aria-pressed', ligada ? 'true' : 'false');
+      if (ligada) iniciar(); else parar();
+    });
+  })();
+</script>
+
 </body>
 </html>

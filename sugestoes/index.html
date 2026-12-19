@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Próximos jogos</title>
+<style>
+  :root{
+    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
+    --txt:#e8edf7; --sub:#9aa7c2;
+    --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:1000px;margin:0 auto;padding:12px 16px 60px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:15px}
+  .aviso b{color:#86efac}
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--azul);padding-left:10px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:16px;
+        padding:16px;display:flex;flex-direction:column;gap:10px}
+  .jogo h3{margin:0;font-size:18px;display:flex;align-items:center;gap:8px}
+  .cp{width:100%;aspect-ratio:3/4;max-height:120px;border-radius:10px;
+      display:flex;align-items:center;justify-content:center;font-size:52px;
+      background:var(--card2);margin-bottom:4px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px}
+  .et{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;
+      background:var(--card2);border:1px solid var(--linha)}
+  .et.ok{background:#1a3a28;border-color:#2f6b45;color:#86efac}
+  .et.med{background:#2a2510;border-color:#6b5a2f;color:#fde68a}
+  .et.dif{background:#3a1a1a;border-color:#6b2f2f;color:#fca5a5}
+  .et.gen{background:#1a2a3a;border-color:#2f4e6b;color:#93c5fd}
+  .jogo p{margin:4px 0 0;color:var(--sub);font-size:14px;line-height:1.5}
+  .jogo .porque{color:var(--txt);font-size:14px}
+  .nota{display:flex;align-items:center;gap:4px;font-size:13px;color:#fde68a}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>💭 Próximos jogos pra traduzir</h1>
+  <p>Combinam com o seu gosto e dá pra traduzir no PS4</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+  <div class="aviso">
+    <b>🎯 Critérios:</b> 1) RPG, história ou aventura (que você gosta);
+    2) não tem PT-BR oficial (ou o oficial é ruim);
+    3) tem texto acessível pra traduzir;
+    4) roda no PS4.
+  </div>
+
+  <h2>⭐ Minhas 3 recomendações do topo</h2>
+  <div class="grade">
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#2a1a3a,#4a1a1a)">⚔️</div>
+      <h3>🥇 Divinity: Original Sin 2</h3>
+      <div class="meta">
+        <span class="et gen">RPG turnos</span>
+        <span class="et med">🔧 Média</span>
+        <span class="nota">⭐⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que ⭐:</b> é o RPG por turnos mais aclamado de 2020 pra cá. Lembra MUITO BG2 na estrutura: grupo, história ramificada, escolhas pesadas, romance com companheiros.</p>
+      <p>🌍 <b>Sem PT-BR oficial.</b> Comunidade PC tem tradução.<br>📜 Texto: muito, mas organizado em XML (acessível).</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#1a3a2a,#3a2a1a)">⚒️</div>
+      <h3>🥈 Kingdom Come: Deliverance</h3>
+      <div class="meta">
+        <span class="et gen">RPG medieval</span>
+        <span class="et med">🔧 Média</span>
+        <span class="nota">⭐⭐⭐⭐½</span>
+      </div>
+      <p class="porque"><b>Por que ⭐:</b> RPG medieval REALISTA (Boêmia, 1403). História forte, protagonista masculino, DLCs com romance. Dá uma sensação de «peregrinar» que você curte.</p>
+      <p>🌍 <b>Com PT-BR oficial</b> (razoável). Dá pra melhorar com humor.<br>📜 Texto: enorme, em XML.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#2a0d33,#1f1a3a)">🩸</div>
+      <h3>🥉 Code Vein</h3>
+      <div class="meta">
+        <span class="et gen">RPG ação</span>
+        <span class="et ok">✅ Fácil</span>
+        <span class="nota">⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que ⭐:</b> «Dark Souls anime» com companheiras femininas (romance implícito), história sobre vampiros. Combina 100% com seu estilo.</p>
+      <p>🌍 <b>Sem PT-BR.</b><br>📜 Texto: médio, bem acessível.</p>
+    </div>
+
+  </div>
+
+  <h2>🎮 Mais opções (todos combinam com você)</h2>
+  <div class="grade">
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#1a1a3a,#3a1a3a)">🤖</div>
+      <h3>NieR: Automata</h3>
+      <div class="meta">
+        <span class="et gen">Ação RPG</span>
+        <span class="et med">🔧 Média</span>
+        <span class="nota">⭐⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> história profunda (filosofia, melancolia), protagonista feminina (2B, uma das mais famosas dos games).</p>
+      <p>🌍 <b>Sem PT-BR oficial.</b> Comunidade tem.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#3a2a1a,#2a1a1a)">🐲</div>
+      <h3>Dragon's Dogma: Dark Arisen</h3>
+      <div class="meta">
+        <span class="et gen">RPG ação</span>
+        <span class="et ok">✅ Fácil</span>
+        <span class="nota">⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> RPG medieval com criaturas gigantes, companheiros «peões» (parecido com NPCs do BG2). Romance com qualquer NPC do mapa!</p>
+      <p>🌍 <b>Sem PT-BR.</b><br>📜 Texto: médio.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#3a1a1a,#1a1a1a)">⚔️</div>
+      <h3>Nioh 2</h3>
+      <div class="meta">
+        <span class="et gen">RPG ação</span>
+        <span class="et dif">⚠️ Difícil</span>
+        <span class="nota">⭐⭐⭐⭐½</span>
+      </div>
+      <p class="porque"><b>Por que:</b> samurai no Japão feudal, muita história, muito loot. Pesado.</p>
+      <p>🌍 <b>Com PT-BR oficial.</b> Não precisa.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#2a1a3a,#1a2a3a)">🎭</div>
+      <h3>Persona 5 Royal</h3>
+      <div class="meta">
+        <span class="et gen">JRPG</span>
+        <span class="et dif">⚠️ Difícil</span>
+        <span class="nota">⭐⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> história enorme, personagens femininas românticas, estilo visual único. Nós já estamos traduzindo no Switch!</p>
+      <p>🌍 <b>Em andamento (Switch).</b><br>📜 Texto: enorme (3M+ palavras).</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#1a3a3a,#1a2a1a)">🧙</div>
+      <h3>Pillars of Eternity II</h3>
+      <div class="meta">
+        <span class="et gen">RPG clássico</span>
+        <span class="et med">🔧 Média</span>
+        <span class="nota">⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> estilo BG2 moderno! Grupo, diálogo, moral complexa, romance com companheiros.</p>
+      <p>🌍 <b>Sem PT-BR.</b><br>📜 Texto: muito, em JSON.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#1a3a1a,#1a1a1a)">🦕</div>
+      <h3>Monster Hunter: World</h3>
+      <div class="meta">
+        <span class="et gen">Ação</span>
+        <span class="et ok">✅ Fácil</span>
+        <span class="nota">⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> caça de monstros gigantes, mundo vivo, bom pra relaxar.</p>
+      <p>🌍 <b>Com PT-BR.</b> Não precisa.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:linear-gradient(135deg,#3a1a2a,#2a1a1a)">🎰</div>
+      <h3>Yakuza: Like a Dragon</h3>
+      <div class="meta">
+        <span class="et gen">RPG turnos</span>
+        <span class="et med">🔧 Média</span>
+        <span class="nota">⭐⭐⭐⭐⭐</span>
+      </div>
+      <p class="porque"><b>Por que:</b> história do protagonista Ichiban na yakuza moderna, humor pesado (combina com você), RPG por turnos.</p>
+      <p>🌍 <b>Sem PT-BR.</b><br>📜 Texto: enorme, mas organizado.</p>
+    </div>
+
+  </div>
+
+  <h2>❌ Que NÃO vale traduzir</h2>
+  <div class="grade">
+
+    <div class="jogo">
+      <div class="cp" style="background:#1f2636">🚫</div>
+      <h3>Pathfinder: Wrath of the Righteous</h3>
+      <p><b>Não tem versão PS4.</b> Só PC/Switch.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:#1f2636">🚫</div>
+      <h3>Baldur's Gate 3</h3>
+      <p><b>Só PS5.</b> Não roda no PS4.</p>
+    </div>
+
+    <div class="jogo">
+      <div class="cp" style="background:#1f2636">🚫</div>
+      <h3>Dragon Age: Veilguard</h3>
+      <p><b>Só PS5.</b> Não roda no PS4.</p>
+    </div>
+
+  </div>
+
+  <div class="aviso" style="background:#251f10;border-color:var(--amarelo);margin-top:20px">
+    <b style="color:#fde68a">💡 Quando quiser decidir:</b> me diga qual te chamou mais atenção.
+    Eu faço um estudo rápido do jogo (tamanho do texto, quanto tempo levaria, se a comunidade já ajudou),
+    e você escolhe se vale o esforço.
+  </div>
+
+</div>
+
+<div class="rodape">Feito para o Gabriel · ideias de tradução · uso caseiro</div>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Primeira vez</title>
+<style>
+  :root{
+    --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447;
+    --txt:#e8edf7; --sub:#9aa7c2;
+    --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:720px;margin:0 auto;padding:12px 16px 60px}
+
+  .passo{
+    background:var(--card);border:1px solid var(--linha);border-radius:18px;
+    padding:0;margin-bottom:16px;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .passo .capa{
+    width:100%;aspect-ratio:16/9;background:var(--card2);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;overflow:hidden;
+  }
+  .passo .capa svg{width:100%;height:100%}
+  .passo .num{
+    position:absolute;top:10px;left:10px;width:40px;height:40px;
+    background:var(--azul);color:#fff;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:20px;font-weight:700;border:3px solid var(--card);
+  }
+  .passo .texto{padding:14px 16px 18px}
+  .passo h3{margin:0 0 6px;font-size:19px}
+  .passo p{margin:0;color:var(--sub);font-size:15px}
+
+  .ok{background:#13251a;border-color:var(--verde)}
+  .aviso{background:#251f10;border:1px solid var(--amarelo);border-radius:14px;
+         padding:14px;margin:16px 0;font-size:15px}
+  .aviso b{color:#fde68a}
+  .bt{display:block;width:100%;padding:16px;margin:14px 0;
+      background:var(--verde);color:#fff;border:none;border-radius:14px;
+      font-size:18px;font-weight:700;text-align:center;text-decoration:none}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>👋 Primeira vez</h1>
+  <p>Tudo que precisa acontecer, uma vez só</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+<div class="aviso">
+  <b>📌 Pra que serve esta página:</b> só pra <b>primeira vez</b> que você ligar o PS4 desbloqueado.
+  Depois disso, basta ligar o desbloqueio e abrir o jogo.
+</div>
+
+<!-- PASSO 1 -->
+<div class="passo">
+  <div class="capa">
+    <span class="num">1</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#0b0e14"/>
+      <rect x="50" y="40" width="300" height="140" rx="12" fill="#1f2636" stroke="#2b3447"/>
+      <text x="200" y="100" text-anchor="middle" fill="#fde68a" font-family="Segoe UI" font-size="18" font-weight="700">⚙️ Ajustes</text>
+      <text x="200" y="130" text-anchor="middle" fill="#9aa7c2" font-family="Segoe UI" font-size="13">→ Atualização do software</text>
+      <text x="200" y="148" text-anchor="middle" fill="#9aa7c2" font-family="Segoe UI" font-size="13">→ Automática: ⭕ DESLIGADO</text>
+      <circle cx="320" cy="150" r="14" fill="#ef4444"/>
+      <text x="320" y="156" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">×</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Desligue a atualização automática</h3>
+    <p>No PS4: <b>Ajustes → Atualização do software → Downloads automáticos → Desligar</b>. Se você atualizar pra 14.00, o desbloqueio não funciona mais.</p>
+  </div>
+</div>
+
+<!-- PASSO 2 -->
+<div class="passo">
+  <div class="capa">
+    <span class="num">2</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#0b0e14"/>
+      <rect x="40" y="30" width="320" height="160" rx="14" fill="#171c28" stroke="#3b82f6" stroke-width="2"/>
+      <text x="200" y="70" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI" font-size="16" font-weight="700">🌐 Navegador do PS4</text>
+      <rect x="70" y="90" width="260" height="36" rx="6" fill="#0e1118" stroke="#2b3447"/>
+      <text x="200" y="113" text-anchor="middle" fill="#9aa7c2" font-family="Segoe UI" font-size="12">luisgabriel102.github.io/ps4</text>
+      <rect x="140" y="140" width="120" height="36" rx="18" fill="#22c55e"/>
+      <text x="200" y="164" text-anchor="middle" fill="#fff" font-family="Segoe UI" font-size="14" font-weight="700">Página inicial</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Deixe nossa Central como página inicial</h3>
+    <p>No navegador do PS4, abra <b>luisgabriel102.github.io/ps4</b> e, no menu do navegador, toque em <b>«Definir como página inicial»</b>. Assim ela abre sozinha toda vez.</p>
+  </div>
+</div>
+
+<!-- PASSO 3 -->
+<div class="passo ok">
+  <div class="capa">
+    <span class="num">3</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#0b0e14"/>
+      <circle cx="200" cy="113" r="55" fill="none" stroke="#2b3447" stroke-width="7"/>
+      <circle cx="200" cy="113" r="55" fill="none" stroke="#22c55e" stroke-width="7"
+              stroke-dasharray="270 100" stroke-linecap="round" transform="rotate(-90 200 113)">
+        <animateTransform attributeName="transform" type="rotate" from="-90 200 113" to="270 200 113" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="200" y="195" text-anchor="middle" fill="#9aa7c2" font-family="Segoe UI" font-size="13">Ligando o desbloqueio…</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Ligue o desbloqueio</h3>
+    <p>Na nossa Central, toque em <b>🔓 Ligar o desbloqueio</b> e depois em <b>🚀 Começar</b>. A tela pode piscar — <b>é normal</b>. Espere a tela verde «PRONTO 🎉» (uns 2 minutos).</p>
+  </div>
+</div>
+
+<!-- PASSO 4 -->
+<div class="passo">
+  <div class="capa">
+    <span class="num">4</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#0b0e14"/>
+      <rect x="140" y="35" width="120" height="120" rx="20" fill="#eab308"/>
+      <text x="200" y="100" text-anchor="middle" font-size="60">📥</text>
+      <text x="200" y="185" text-anchor="middle" fill="#fde68a" font-family="Segoe UI" font-size="14" font-weight="700">Instalador (PKGi)</text>
+      <text x="200" y="207" text-anchor="middle" fill="#9aa7c2" font-family="Segoe UI" font-size="12">Abrir UMA vez e deixar aberto</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Abra o app «Instalador» uma vez</h3>
+    <p>Depois do PRONTO, saia do navegador. Na tela inicial do PS4, abra uma vez o app <b>Instalador</b> (ícone amarelo com 📥). Pode fechar. Só precisa abrir uma vez a cada desbloqueio.</p>
+  </div>
+</div>
+
+<!-- PASSO 5 -->
+<div class="passo">
+  <div class="capa">
+    <span class="num">5</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#0b0e14"/>
+      <rect x="50" y="30" width="300" height="165" rx="14" fill="#171c28" stroke="#2b3447"/>
+      <text x="200" y="60" text-anchor="middle" fill="#e8edf7" font-family="Segoe UI" font-size="16" font-weight="700">🎮 Loja de jogos</text>
+
+      <rect x="70" y="80" width="80" height="80" rx="10" fill="#ef4444"/>
+      <text x="110" y="128" text-anchor="middle" font-size="40">🦸</text>
+      <text x="110" y="175" text-anchor="middle" fill="#9aa7c2" font-size="11">Deadpool</text>
+
+      <rect x="170" y="80" width="80" height="80" rx="10" fill="#8b5cf6"/>
+      <text x="210" y="128" text-anchor="middle" font-size="40">🎖️</text>
+      <text x="210" y="175" text-anchor="middle" fill="#9aa7c2" font-size="11">L.A. Noire</text>
+
+      <rect x="270" y="80" width="80" height="80" rx="10" fill="#f59e0b"/>
+      <text x="310" y="128" text-anchor="middle" font-size="40">⚔️</text>
+      <text x="310" y="175" text-anchor="middle" fill="#9aa7c2" font-size="11">Elden Ring</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Volte aqui e abra a Loja</h3>
+    <p>Volte no navegador, abra nossa Central, toque em <b>🎮 Loja de jogos</b>, escolha um jogo e toque em <b>«⬇️ Instalar»</b>. O PS4 baixa direto do nosso Drive. <b>Zero digitação.</b></p>
+  </div>
+</div>
+
+<!-- PASSO 6 -->
+<div class="passo ok">
+  <div class="capa" style="background:#13251a">
+    <span class="num">6</span>
+    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="225" fill="#13251a"/>
+      <text x="200" y="130" text-anchor="middle" font-size="80">🎉</text>
+      <text x="200" y="180" text-anchor="middle" fill="#86efac" font-family="Segoe UI" font-size="24" font-weight="700">JOGAR!</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <h3>Pronto, jogue!</h3>
+    <p>O jogo vai aparecer na <b>tela inicial do PS4</b>. É só abrir e divertir. 😄</p>
+  </div>
+</div>
+
+<div class="aviso" style="background:#13251a;border-color:var(--verde)">
+  <b style="color:#86efac">💡 Da próxima vez:</b> você só precisa ligar o desbloqueio (passo 3)
+  e abrir o jogo. Os passos 1 e 2 são «uma vez só, pra sempre».
+</div>
+
+<a href="../desbloqueio/" class="bt">🚀 Ir ligar o desbloqueio</a>
+
+</div>
+
+<div class="rodape">Feito para o Gabriel · primeira vez · uso caseiro</div>
+
+</body>
+</html>
