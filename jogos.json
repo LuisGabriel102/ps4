@@ -177,11 +177,11 @@
     },
     {
       "apelido": "app-atualizador",
-      "nome": "Atualizador do Codex v1.03",
+      "nome": "Atualizador do Codex v1.04",
       "grupo": "Apps do PS4",
       "passo": 1,
-      "arquivo": "Atualizador-do-Codex-v1.03.pkg",
-      "id": "1sl7YVkFghKlEu-e9v8LgDZtv5OlQycVo",
+      "arquivo": "Atualizador-do-Codex-v1.04.pkg",
+      "id": "1-VaUEbYusMmWYQV50QdX2CEV78w0sOfZ",
       "tamanho": "6,3 MB",
       "estado": "app",
       "capa": "capas/app-atualizador.png",
@@ -332,6 +332,18 @@
       "tamanho": "4,7 MB",
       "capa": "",
       "descricao": "O nosso modo roguelike do Elden Ring, primeiro teste. Precisa da atualização 1.24 e da DLC. Use um personagem NOVO. Faça backup do save com o Apollo antes."
+    },
+    {
+      "apelido": "masseffect-mod",
+      "nome": "Mod: placas, vídeos e menus em português",
+      "grupo": "Mass Effect Legendary Edition",
+      "passo": 3,
+      "cusa": "CUSA19515",
+      "arquivo": "Mass Effect [CUSA19515][placas, videos e menus PT-BR][mod AFR sobre a 01.05].tar",
+      "id": "1wt2ZOBm8EGhpO6rKbA8epx7Zy3EYOi-i",
+      "tamanho": "7,2 GB",
+      "capa": "",
+      "descricao": "Placas, vídeos e menus do jogo em português. Instale DEPOIS do jogo e da Correção 01.05. As próximas correções da tradução chegam por aqui e baixam só o que mudou."
     }
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
