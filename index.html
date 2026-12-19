@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PS4 do Gabriel — Central</title>
+<script>/* modo leve no PS4: o navegador dele é fraco — sem bolinhas, animações e sombras */
+if (/PlayStation/i.test(navigator.userAgent)) document.documentElement.className += ' ps4';</script>
+<style>
+  .ps4 .fundo{display:none!important}
+  .ps4 *,.ps4 *:before,.ps4 *:after{animation:none!important;transition:none!important;box-shadow:none!important;
+       filter:none!important;text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+</style>
 <style>
   :root{ --bg:#0e1118; --card:#171c28; --card2:#1f2636; --linha:#2b3447; --txt:#e8edf7; --sub:#9aa7c2;
          --azul:#3b82f6; --verde:#22c55e; --amarelo:#eab308; --vermelho:#ef4444; --roxo:#8b5cf6; }
