@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — PKGi em PT-BR</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;--amarelo:#eab308}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:820px;margin:0 auto;padding:12px 16px 60px}
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--azul);padding-left:10px}
+  .box{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+       padding:14px 16px;margin-bottom:12px}
+  .box h3{margin:0 0 6px;font-size:16px}
+  .box p{margin:0;color:var(--sub);font-size:14px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:14px}
+  .aviso.aten{background:#251f10;border-color:var(--amarelo)}
+  .aviso b{color:#86efac}
+  .aviso.aten b{color:#fde68a}
+  pre{background:#0a0d12;border:1px solid var(--linha);border-radius:10px;
+      padding:12px;overflow:auto;font-size:12px;line-height:1.5;color:#cbd5e1}
+  .passo{display:flex;gap:12px;margin:8px 0;align-items:flex-start}
+  .num{width:30px;height:30px;background:var(--azul);color:#fff;border-radius:50%;
+       display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0}
+  .passo p{margin:5px 0 0}
+  .bt{display:inline-block;margin-top:8px;padding:10px 14px;background:var(--verde);color:#fff;
+      border:none;border-radius:10px;font-weight:700;text-decoration:none;cursor:pointer}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="topo">
+  <h1>📥 Instalador em PT-BR</h1>
+  <p>Personalizar o PKGi (o app da nossa Loja) pra ficar com nossa cara</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+<div class="wrap">
+
+  <div class="aviso">
+    <b>🎯 O que é:</b> o <b>PKGi</b> é o app amarelo com 📥 que você instala no PS4.
+    Ele <b>já é o nosso «app da loja sem navegador»</b>: abre pelo console, mostra a lista, baixa.
+    Mas vem em inglês. Essa página mostra como <b>deixar ele em português e com nossa cara</b>.
+  </div>
+
+  <h2>✅ O que já dá pra fazer agora (sem programar nada)</h2>
+
+  <div class="box">
+    <h3>📝 1. Lista de jogos em PT-BR</h3>
+    <p>O PKGi lê um arquivo de texto com os nomes dos jogos. Eu posso trocar «Deadpool (PT-BR)»
+    pra «Deadpool traduzido pelo Gabriel 🦸» ou o que você quiser. Só editar nosso arquivo <code>games.tsv</code>.</p>
+    <button class="bt" onclick="baixarTsv()">⬇️ Baixar modelo em PT</button>
+  </div>
+
+  <div class="box">
+    <h3>⚙️ 2. Arquivo de configuração em PT</h3>
+    <p>O PKGi tem um arquivo <code>pkgi.txt</code> que configura cores, idioma e endereço.
+    Eu já deixo pronto com cores escuras (seu gosto) e nossa ponte do Drive.</p>
+    <button class="bt" onclick="baixarConfig()">⬇️ Baixar pkgi.txt pronto</button>
+  </div>
+
+  <div class="box">
+    <h3>🎨 3. Nossa capa/ícone no app</h3>
+    <p>Dá pra trocar o ícone do app pra algo nosso («PS4 do Gabriel 🎮» em vez de «PKGi»).
+    Isso precisa só de trocar uma imagem dentro do PKG antes de instalar.</p>
+  </div>
+
+  <h2>🔧 O que precisa de mais trabalho (projeto médio)</h2>
+
+  <div class="box">
+    <h3>🇧🇷 Tradução dos botões do PKGi</h3>
+    <p>«Install» → «Instalar», «Downloads» → «Baixando», «Settings» → «Ajustes»…
+    Pra isso tem que <b>recompilar o PKGi</b> com as strings trocadas. Tem código aberto,
+    mas requer ferramenta específica (Open Orbis SDK). Dá, mas é projeto de vários dias.</p>
+  </div>
+
+  <div class="box">
+    <h3>🖼️ Nosso tema visual (fundo, cores)</h3>
+    <p>O PKGi tem cores limitadas. Pra trocar o fundo e o estilo todo precisa recompilar também.
+    Alternativa fácil: usar o <b>Itemzflow</b>, que já tem capas grandes bonitas.</p>
+  </div>
+
+  <h2>💡 Minha recomendação</h2>
+  <div class="aviso aten">
+    <b>⭐ Melhor caminho:</b>
+    <ol style="margin:8px 0 0;padding-left:22px">
+      <li><b>Agora:</b> usar o <b>Itemzflow</b> em vez do PKGi. Ele tem a mesma função mas com capa grande em alta e visual bonito. Nossa capa já aparece.</li>
+      <li><b>Daqui pra frente:</b> toda vez que a gente lançar jogo novo, eu já boto o texto em PT na lista do PKGi.</li>
+      <li><b>Futuro (projeto grande):</b> se você quiser muito ter o «nosso PKGi», aí a gente estuda a recompilação com calma.</li>
+    </ol>
+  </div>
+
+  <h2>📄 Nosso arquivo de configuração pronto</h2>
+  <p style="color:var(--sub);font-size:14px">Este é o <b>pkgi.txt</b> que vai dentro do PKGi. Já tá em PT na lista, aponta pra nossa ponte e usa cores escuras:</p>
+
+<pre id="cfg"># =============================================
+# PKGi do Gabriel - config em PT-BR
+# =============================================
+
+# Nossa ponte: a lista mora no Drive, puxada pelo Worker
+url=http://ponte-ps4.volley-sync.workers.dev/lista-pkgi.tsv
+
+# Trocar em PT
+install_pkg_hdd=1
+no_version_check=1
+
+# Cores (escuro, do gosto dele)
+background_color=0e1118
+text_color=e8edf7
+selected_background_color=1f2636
+selected_text_color=3b82f6
+
+# Fonte um pouco maior pra ler facil
+font_text_scale=1.1
+
+# ===========================
+# (Daqui pra baixo tudo que o PKGi lê, nao precisa mexer)
+# ===========================
+</pre>
+
+  <div class="aviso" style="margin-top:12px">
+    <b>💾 Como aplicar:</b> coloca esse arquivo em <code>/data/pkgi/pkgi.txt</code> no PS4
+    (pelo FTP do GoldHEN) ou dentro do PKG do PKGi antes de instalar.
+  </div>
+
+</div>
+<div class="rodape">Feito para o Gabriel · PKGi em PT · uso caseiro</div>
+
+<script>
+  function baixa(texto, nome){
+    var blob = new Blob([texto], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = nome; a.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 500);
+  }
+  function baixarConfig(){
+    baixa(document.getElementById('cfg').textContent, 'pkgi.txt');
+  }
+  function baixarTsv(){
+    var tsv = 'contentid\tflags\tname\tlast_modification\tsize\tdescription\turl\r\n' +
+      'CUSA00000\t0\tDeadpool traduzido 🏴\t20261207\t6700000000\tPT-BR + texturas + videos\thttp://ponte-ps4.volley-sync.workers.dev/deadpool/Deadpool-PTBR-v4.pkg\r\n' +
+      'CUSA00001\t0\tL.A. Noire traduzido 🕵️\t20261203\t19100000000\tPT-BR + 1784 texturas\thttp://ponte-ps4.volley-sync.workers.dev/lanoire/LA-Noire-PTBR-v4.pkg\r\n' +
+      'CUSA00002\t0\tElden Ring ⚔️ (base 1.00)\t20261205\t42700000000\tPT-BR + mods\thttp://ponte-ps4.volley-sync.workers.dev/elden/EldenRing-1.00-base.pkg\r\n';
+    baixa(tsv, 'games.tsv');
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Diário do projeto</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;--amarelo:#eab308;--roxo:#8b5cf6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:780px;margin:0 auto;padding:12px 16px 60px}
+  .dia{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+       padding:14px 16px;margin-bottom:14px;position:relative}
+  .dia.hoje{border-color:var(--verde)}
+  .dia .data{font-size:12px;color:var(--sub);margin-bottom:6px;font-weight:600;letter-spacing:.5px}
+  .dia.hoje .data{color:#86efac}
+  .dia h3{margin:0 0 8px;font-size:17px}
+  .dia ul{margin:4px 0 8px;padding-left:20px;color:var(--sub);font-size:14px}
+  .dia li{margin-bottom:4px}
+  .dia .et{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;
+           background:var(--card2);border:1px solid var(--linha);margin-right:5px}
+  .fito{background:#1a3a28;border-color:#2f6b45;color:#86efac}
+  .fprox{background:#2a2510;border-color:#6b5a2f;color:#fde68a}
+  .fideia{background:#2a1a3a;border-color:#4f3786;color:#d8b4fe}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="topo">
+  <h1>📔 Diário do projeto</h1>
+  <p>O que eu fiz, o que vou fazer, o que estou pensando</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+<div class="wrap">
+
+  <div class="dia hoje">
+    <div class="data">HOJE · sexta, 19/12</div>
+    <h3>🏗️ Reforma grande na Central</h3>
+    <ul>
+      <li>Nova página de <b>desbloqueio</b> em PT (nossa casca + motor open-source conferido)</li>
+      <li>Sala de controle com <b>6 áreas grandes</b></li>
+      <li>Páginas novas: <b>mods</b>, <b>cheats</b>, <b>status</b>, <b>ajuda</b>, <b>primeira-vez</b>, <b>sugestões</b>, <b>galeria</b>, <b>histórico</b>, <b>diário</b></li>
+      <li>Música opcional + bolinhas sutis no fundo</li>
+      <li>10+ páginas publicadas num dia 🎉</li>
+    </ul>
+    <span class="et fito">✅ feito</span>
+    <span class="et fprox">🔜 tema do PS4, celular, PKGi em PT, ferramentas</span>
+  </div>
+
+  <div class="dia">
+    <div class="data">quinta, 18/12</div>
+    <h3>☁️ Backup do BG2 inteiro no Drive</h3>
+    <ul>
+      <li>Pacotes 1, 2, 3 e 4 (~54 GB) trancados e testados</li>
+      <li>Liberou +34 GB no C:</li>
+      <li>Loja do PS4 com capas oficiais e música no navegador</li>
+      <li>Supervisei o terminal irmão a noite toda (foi decisivo)</li>
+    </ul>
+    <span class="et fito">✅ feito</span>
+  </div>
+
+  <div class="dia">
+    <div class="data">quarta, 17/12</div>
+    <h3>🎭 BG2: versão DEFINITIVA L aprovada</h3>
+    <ul>
+      <li>26/26 testes OK</li>
+      <li>+216 diálogos novos (chegou a 68% de cobertura)</li>
+      <li>Versão com MENU #32</li>
+    </ul>
+    <span class="et fito">✅ feito</span>
+  </div>
+
+  <div class="dia">
+    <div class="data">terça, 16/12</div>
+    <h3>💫 BG2: especiais das namoradas</h3>
+    <ul>
+      <li>7 de 19 especiais prontos (AER→IMO, à mão)</li>
+    </ul>
+    <span class="et fito">✅ feito</span>
+  </div>
+
+  <div class="dia">
+    <div class="data">em breve</div>
+    <h3>💭 Próximas ideias que estou pensando</h3>
+    <ul>
+      <li><b>Divinity: Original Sin 2</b> — o jogo mais parecido com BG2 do PS4. Vale levantar o tamanho do texto.</li>
+      <li><b>Code Vein</b> — mais fácil de traduzir, tem romance com companheiras.</li>
+      <li><b>Pacote de trapaças</b> em PT pros nossos 3 jogos (mas preciso dos endereços da comunidade).</li>
+      <li><b>App nativo da Loja no PS4</b> — personalizar o PKGi pra ficar com nossa cara.</li>
+    </ul>
+    <span class="et fideia">💭 ideia</span>
+  </div>
+
+  <div class="dia">
+    <div class="data">a decidir</div>
+    <h3>⚠️ Pendências esperando você</h3>
+    <ul>
+      <li><b>Mass Effect:</b> base no Drive está estragada, refazer upload?</li>
+      <li><b>Repositório PS4 público:</b> colocar senha na ponte do Drive?</li>
+      <li><b>Cópias do backup no pendrive E:</b> apagar pra liberar espaço?</li>
+    </ul>
+    <span class="et fprox">🔜 esperando</span>
+  </div>
+
+</div>
+<div class="rodape">Feito para o Gabriel · diário do projeto · atualizo a cada dia de trabalho</div>
+</body>
+</html>

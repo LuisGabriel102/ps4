@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Galeria de capas</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;--amarelo:#eab308}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:1100px;margin:0 auto;padding:12px 16px 60px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:15px}
+  .aviso b{color:#86efac}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+  .capa{background:var(--card);border:1px solid var(--linha);border-radius:14px;overflow:hidden;
+        display:flex;flex-direction:column}
+  .capa img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#0a0d12}
+  .capa .corpo{padding:10px 12px;flex:1;display:flex;flex-direction:column;gap:6px}
+  .capa h3{margin:0;font-size:14px}
+  .capa p{margin:0;color:var(--sub);font-size:12px}
+  .bts{display:flex;gap:5px;margin-top:auto;padding-top:6px}
+  .bt{flex:1;padding:7px 8px;background:var(--verde);color:#fff;border:none;border-radius:8px;
+      font-size:12px;font-weight:600;text-align:center;text-decoration:none;cursor:pointer}
+  .bt.azul{background:var(--azul)}
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;
+         justify-content:center;align-items:center;padding:20px}
+  .modal.aberto{display:flex}
+  .modal img{max-width:100%;max-height:85vh;border-radius:12px}
+  .modal .x{position:absolute;top:16px;right:20px;background:var(--card);color:#fff;
+            border:1px solid var(--linha);border-radius:50%;width:44px;height:44px;
+            font-size:20px;cursor:pointer}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>🖼️ Galeria de capas</h1>
+  <p>Todas as capas oficiais em alta — pra ver grande e salvar</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+  <div class="aviso">
+    <b>💡 Pra que serve:</b> toca numa capa pra ver no tamanho grande.
+    No celular/PS4, toca em «💾 Salvar» pra usar como fundo de tela do console.
+  </div>
+
+  <div class="grade">
+    <div class="capa">
+      <img src="../capas/deadpool.png" alt="Deadpool" data-g>
+      <div class="corpo"><h3>Deadpool</h3><p>Ação · 6,2 GB</p>
+        <div class="bts"><a class="bt azul" href="../capas/deadpool.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/lanoire.png" alt="L.A. Noire" data-g>
+      <div class="corpo"><h3>L.A. Noire</h3><p>Detetive · 17,8 GB</p>
+        <div class="bts"><a class="bt azul" href="../capas/lanoire.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden.png" alt="Elden Ring" data-g>
+      <div class="corpo"><h3>Elden Ring</h3><p>RPG · 39,8 GB</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden-sote.png" alt="Shadow of the Erdtree" data-g>
+      <div class="corpo"><h3>Elden — DLC</h3><p>Shadow of the Erdtree</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden-sote.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden-tarnished.png" alt="Elden Deluxe" data-g>
+      <div class="corpo"><h3>Elden — Deluxe</h3><p>Edição especial</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden-tarnished.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden-artbook.png" alt="Elden Artbook" data-g>
+      <div class="corpo"><h3>Elden — Artbook</h3><p>Livro de arte</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden-artbook.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden-guia.png" alt="Elden Guia" data-g>
+      <div class="corpo"><h3>Elden — Guia</h3><p>Guia oficial</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden-guia.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/elden-gesture.png" alt="Elden Gesture" data-g>
+      <div class="corpo"><h3>Elden — Gestos</h3><p>Pacote de gestos</p>
+        <div class="bts"><a class="bt azul" href="../capas/elden-gesture.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/masseffect.png" alt="Mass Effect" data-g>
+      <div class="corpo"><h3>Mass Effect LE</h3><p>⚠️ Base estragada</p>
+        <div class="bts"><a class="bt azul" href="../capas/masseffect.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/masseffect-patch.png" alt="Mass Effect Patch" data-g>
+      <div class="corpo"><h3>Mass Effect — Patch</h3><p>Correção + mods</p>
+        <div class="bts"><a class="bt azul" href="../capas/masseffect-patch.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/app-apollo.png" alt="Apollo" data-g>
+      <div class="corpo"><h3>Apollo Save Tool</h3><p>App · saves</p>
+        <div class="bts"><a class="bt azul" href="../capas/app-apollo.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/app-onefamily.png" alt="OneFamily" data-g>
+      <div class="corpo"><h3>OneFamily</h3><p>App · controle PS5</p>
+        <div class="bts"><a class="bt azul" href="../capas/app-onefamily.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+    <div class="capa">
+      <img src="../capas/app-instalador.png" alt="Instalador" data-g>
+      <div class="corpo"><h3>Instalador (PKGi)</h3><p>App · baixar jogos</p>
+        <div class="bts"><a class="bt azul" href="../capas/app-instalador.png" download>💾 Salvar</a></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="modal" id="modal" onclick="this.classList.remove('aberto')">
+  <button class="x" aria-label="Fechar">×</button>
+  <img src="" id="modal-img" alt="">
+</div>
+
+<div class="rodape">Feito para o Gabriel · galeria · uso caseiro</div>
+
+<script>
+  var modal = document.getElementById('modal');
+  var img = document.getElementById('modal-img');
+  document.querySelectorAll('[data-g]').forEach(function(el){
+    el.addEventListener('click', function(){
+      img.src = el.src;
+      modal.classList.add('aberto');
+    });
+  });
+</script>
+
+</body>
+</html>

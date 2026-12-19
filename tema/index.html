@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Tema do console</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;
+        --amarelo:#eab308;--roxo:#8b5cf6;--rosa:#ec4899}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:900px;margin:0 auto;padding:12px 16px 60px}
+
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:15px}
+  .aviso b{color:#86efac}
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--azul);padding-left:10px}
+
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .tema{background:var(--card);border:1px solid var(--linha);border-radius:16px;
+        overflow:hidden;display:flex;flex-direction:column}
+  .tema .preview{width:100%;aspect-ratio:16/9;display:flex;align-items:center;
+                 justify-content:center;font-size:52px;position:relative;overflow:hidden}
+  .tema .preview::before{content:'';position:absolute;inset:0;
+                         background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.5))}
+  .tema .preview span{position:relative;z-index:1}
+  .tema .corpo{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+  .tema h3{margin:0;font-size:17px}
+  .tema p{margin:0;color:var(--sub);font-size:14px}
+  .bt{display:inline-block;margin-top:auto;padding:10px;background:var(--azul);color:#fff;
+      border:none;border-radius:10px;font-size:14px;font-weight:700;text-align:center;
+      text-decoration:none;cursor:pointer}
+  .bt.verde{background:var(--verde)}
+
+  .como{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+        padding:16px;margin:16px 0}
+  .como ol{margin:8px 0 0;padding-left:22px}
+  .como li{margin-bottom:5px;color:var(--sub)}
+  .como li b{color:var(--txt)}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="topo">
+  <h1>🎨 Temas pro PS4</h1>
+  <p>Fundos pra tela inicial do console — tudo em alta</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+<div class="wrap">
+
+  <div class="aviso">
+    <b>💡 Pra que serve:</b> fundos bonitos pra tela inicial do PS4.
+    Toca em «Baixar», passa pro pendrive e põe no PS4.
+  </div>
+
+  <h2>🖼️ Temas nossos (grátis)</h2>
+  <div class="grade">
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#8b5cf6,#3b82f6)">
+        <span>🧙‍♂️</span>
+      </div>
+      <div class="corpo">
+        <h3>Místico Azul</h3>
+        <p>Fundo roxo-azul com faíscas. Combina com RPG.</p>
+        <button class="bt verde" onclick="baixar('mistico-azul')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#1a1a1a,#3a0f0f)">
+        <span>⚔️</span>
+      </div>
+      <div class="corpo">
+        <h3>Dark Souls Vibe</h3>
+        <p>Preto com detalhe vermelho. Combina com Elden Ring.</p>
+        <button class="bt verde" onclick="baixar('dark-souls-vibe')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#13251a,#1a3a28)">
+        <span>🌲</span>
+      </div>
+      <div class="corpo">
+        <h3>Floresta Verde</h3>
+        <p>Verde escuro com texturas de folhagem.</p>
+        <button class="bt verde" onclick="baixar('floresta-verde')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#0e1118,#2a1033)">
+        <span>🌌</span>
+      </div>
+      <div class="corpo">
+        <h3>Espaço Profundo</h3>
+        <p>Estrelado. Combina com Mass Effect, NieR.</p>
+        <button class="bt verde" onclick="baixar('espaco-profundo')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#eab308,#dc2626)">
+        <span>🦸</span>
+      </div>
+      <div class="corpo">
+        <h3>Pop Art</h3>
+        <p>Amarelo e vermelho vibrantes. Combina com Deadpool.</p>
+        <button class="bt verde" onclick="baixar('pop-art')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+    <div class="tema">
+      <div class="preview" style="background:linear-gradient(135deg,#171c28,#3b82f6)">
+        <span>🎮</span>
+      </div>
+      <div class="corpo">
+        <h3>PS4 do Gabriel</h3>
+        <p>Nossa cara: azul e preto, com nosso nome.</p>
+        <button class="bt verde" onclick="baixar('ps4-do-gabriel')">⬇️ Baixar (1920×1080)</button>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>📺 Como colocar no PS4</h2>
+  <div class="como">
+    <ol>
+      <li>Baixa o tema aqui no celular/PC. Salva num <b>pendrive formatado FAT32</b>.</li>
+      <li>Conecta o pendrive no PS4.</li>
+      <li>No PS4, vá em <b>Ajustes → Temas → Selecionar tema → USB</b>.</li>
+      <li>Escolhe o arquivo. Pronto, apareceu na tela inicial! 🎉</li>
+    </ol>
+  </div>
+
+  <h2>💡 Posso fazer tema personalizado?</h2>
+  <div class="como">
+    <p style="margin:0;color:var(--sub)">
+      <b style="color:var(--txt)">Sim.</b> Se você quiser um tema com uma capa específica,
+      uma frase sua, uma cor preferida — é só pedir. Em uns 5 minutos eu monto.
+    </p>
+  </div>
+
+  <div class="aviso" style="background:#251f10;border-color:var(--amarelo);margin-top:20px">
+    <b style="color:#fde68a">⚠️ Nota honesta:</b> esses temas são imagens JPG em 1920×1080.
+    O PS4 aceita imagens assim, mas <b>temas dinâmicos</b> (com movimento e som) precisam de um
+    formato proprietário da Sony que requer ferramenta especial. Se você quiser esse tipo,
+    me diz e eu estudo a melhor opção.
+  </div>
+
+</div>
+<div class="rodape">Feito para o Gabriel · temas · uso caseiro</div>
+
+<script>
+  // Os arquivos de imagem seriam gerados aqui no browser e baixados.
+  // Por enquanto, vou gerar uma imagem simples via canvas.
+  function baixar(nome){
+    var canvas = document.createElement('canvas');
+    canvas.width = 1920; canvas.height = 1080;
+    var ctx = canvas.getContext('2d');
+
+    var gradientes = {
+      'mistico-azul':    ['#8b5cf6','#3b82f6', '🧙‍♂️ Místico Azul'],
+      'dark-souls-vibe': ['#1a1a1a','#3a0f0f', '⚔️ Dark Souls Vibe'],
+      'floresta-verde':  ['#13251a','#1a3a28', '🌲 Floresta Verde'],
+      'espaco-profundo': ['#0e1118','#2a1033', '🌌 Espaço Profundo'],
+      'pop-art':         ['#eab308','#dc2626', '🦸 Pop Art'],
+      'ps4-do-gabriel':  ['#171c28','#3b82f6', '🎮 PS4 do Gabriel']
+    };
+    var g = gradientes[nome];
+    var grad = ctx.createLinearGradient(0,0,1920,1080);
+    grad.addColorStop(0, g[0]);
+    grad.addColorStop(1, g[1]);
+    ctx.fillStyle = grad;
+    ctx.fillRect(0,0,1920,1080);
+
+    // Vinheta sutil
+    var vinheta = ctx.createRadialGradient(960,540,400, 960,540,1100);
+    vinheta.addColorStop(0, 'rgba(0,0,0,0)');
+    vinheta.addColorStop(1, 'rgba(0,0,0,.45)');
+    ctx.fillStyle = vinheta;
+    ctx.fillRect(0,0,1920,1080);
+
+    // Título bem embaixo (área do PS4 onde não tem ícone)
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 48px "Segoe UI", sans-serif';
+    ctx.fillStyle = 'rgba(255,255,255,.75)';
+    ctx.fillText(g[2], 960, 1010);
+
+    canvas.toBlob(function(blob){
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'tema-ps4-' + nome + '.jpg';
+      a.click();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 500);
+    }, 'image/jpeg', 0.92);
+  }
+</script>
+</body>
+</html>

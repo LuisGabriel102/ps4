@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Controle pelo celular</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;
+        --amarelo:#eab308;--vermelho:#ef4444}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:16px 14px 6px;text-align:center}
+  .topo h1{margin:0;font-size:22px}
+  .topo p{margin:4px 0 0;color:var(--sub);font-size:14px}
+  .voltar{display:inline-block;margin:8px 0 0;color:#93c5fd;text-decoration:none;font-size:13px}
+  .wrap{max-width:500px;margin:0 auto;padding:10px 14px 60px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:12px;
+         padding:12px;margin:12px 0;font-size:14px}
+  .aviso.aten{background:#251f10;border-color:var(--amarelo)}
+  .aviso b{color:#86efac}
+  .aviso.aten b{color:#fde68a}
+
+  .ip{display:flex;gap:8px;margin:12px 0}
+  .ip input{flex:1;padding:12px;background:var(--card);color:var(--txt);
+            border:1px solid var(--linha);border-radius:10px;font-size:15px}
+  .ip button{padding:12px 18px;background:var(--azul);color:#fff;border:none;
+             border-radius:10px;font-size:15px;font-weight:700;cursor:pointer}
+
+  .jogo{background:var(--card);border:1px solid var(--linha);border-radius:12px;
+        padding:12px;margin-bottom:10px;display:flex;gap:12px;align-items:center}
+  .jogo img{width:60px;height:60px;border-radius:8px;object-fit:cover;background:#0a0d12;flex-shrink:0}
+  .jogo .info{flex:1;min-width:0}
+  .jogo h3{margin:0 0 3px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .jogo p{margin:0;color:var(--sub);font-size:12px}
+  .jogo button{padding:10px 14px;background:var(--verde);color:#fff;border:none;
+               border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;flex-shrink:0}
+  .jogo button:disabled{opacity:.5;cursor:default}
+
+  .status{text-align:center;padding:10px;border-radius:10px;margin:12px 0;font-size:14px;display:none}
+  .status.ok{display:block;background:#1a3a28;color:#86efac;border:1px solid #2f6b45}
+  .status.err{display:block;background:#3a1a1a;color:#fca5a5;border:1px solid #6b2f2f}
+  .status.andando{display:block;background:#1a2a3a;color:#93c5fd;border:1px solid #2f4e6b}
+
+  .rodape{text-align:center;color:var(--sub);font-size:11px;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="topo">
+  <h1>📱 Controle remoto</h1>
+  <p>Baixar jogo pro PS4 do celular</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+<div class="wrap">
+
+  <div class="aviso">
+    <b>💡 Como funciona:</b><br>
+    1) PS4 ligado com desbloqueio.<br>
+    2) Abrir o app <b>Instalador</b> no PS4 uma vez.<br>
+    3) Digitar o <b>endereço</b> do PS4 abaixo (tipo <code>192.168.1.10</code>).<br>
+    4) Clicar «Instalar» no jogo que você quer.
+  </div>
+
+  <div class="ip">
+    <input type="text" id="ip" placeholder="192.168.1.___" inputmode="decimal">
+    <button type="button" id="conectar">Conectar</button>
+  </div>
+
+  <div class="status" id="status"></div>
+
+  <div id="lista">
+    <!-- jogos preenchidos pelo JS -->
+  </div>
+
+  <div class="aviso aten">
+    <b>Onde achar o endereço do PS4?</b><br>
+    No console: <b>Ajustes → Rede → Ver status da conexão</b>. O número do «Endereço IP» é o que você digita aqui.
+  </div>
+
+</div>
+<div class="rodape">Feito para o Gabriel · controle pelo celular · uso caseiro</div>
+
+<script>
+  // Nossa lista de jogos
+  var JOGOS = [
+    { nome: "Deadpool", arquivo: "Deadpool-PTBR-v4.pkg", tamanho: "6,2 GB",
+      capa: "../capas/deadpool.png",
+      url: "http://ponte-ps4.volley-sync.workers.dev/deadpool/Deadpool-PTBR-v4.pkg" },
+    { nome: "L.A. Noire", arquivo: "LA-Noire-PTBR-v4.pkg", tamanho: "17,8 GB",
+      capa: "../capas/lanoire.png",
+      url: "http://ponte-ps4.volley-sync.workers.dev/lanoire/LA-Noire-PTBR-v4.pkg" },
+    { nome: "Elden Ring (base)", arquivo: "EldenRing-1.00-base.pkg", tamanho: "39,8 GB",
+      capa: "../capas/elden.png",
+      url: "http://ponte-ps4.volley-sync.workers.dev/elden/EldenRing-1.00-base.pkg" },
+    { nome: "Elden — Update 1.24", arquivo: "EldenRing-1.24-update.pkg", tamanho: "10 MB",
+      capa: "../capas/elden-update.png",
+      url: "http://ponte-ps4.volley-sync.workers.dev/elden-update/EldenRing-1.24-update.pkg" },
+    { nome: "Elden — DLC", arquivo: "EldenRing-ShadowOfTheErdtree-DLC.pkg", tamanho: "8,5 GB",
+      capa: "../capas/elden-sote.png",
+      url: "http://ponte-ps4.volley-sync.workers.dev/elden-sote/EldenRing-ShadowOfTheErdtree-DLC.pkg" }
+  ];
+
+  var lista = document.getElementById('lista');
+  var status = document.getElementById('status');
+  var ipInput = document.getElementById('ip');
+
+  // IP salvo
+  try {
+    var ipSalvo = localStorage.getItem('ps4-ip');
+    if (ipSalvo) ipInput.value = ipSalvo;
+  } catch(e){}
+
+  // Montar lista de jogos
+  JOGOS.forEach(function(j){
+    var el = document.createElement('div');
+    el.className = 'jogo';
+    el.innerHTML = '<img src="' + j.capa + '" alt="">' +
+                   '<div class="info"><h3>' + j.nome + '</h3>' +
+                   '<p>' + j.tamanho + '</p></div>' +
+                   '<button type="button">⬇️ Instalar</button>';
+    el.querySelector('button').addEventListener('click', function(){
+      instalar(j);
+    });
+    lista.appendChild(el);
+  });
+
+  function msg(texto, tipo){
+    status.className = 'status ' + tipo;
+    status.textContent = texto;
+    if (tipo === 'ok' || tipo === 'err') {
+      setTimeout(function(){ status.className = 'status'; }, 6000);
+    }
+  }
+
+  document.getElementById('conectar').addEventListener('click', function(){
+    var ip = ipInput.value.trim();
+    if (!ip) { msg('⚠️ Digite o endereço do PS4 primeiro.', 'err'); return; }
+    try { localStorage.setItem('ps4-ip', ip); } catch(e){}
+    msg('✅ Endereço salvo. Agora toca em «Instalar» num jogo.', 'ok');
+  });
+
+  function instalar(j){
+    var ip = ipInput.value.trim();
+    if (!ip) { msg('⚠️ Digite o endereço do PS4 primeiro.', 'err'); return; }
+
+    msg('📡 Enviando ' + j.nome + ' pro PS4…', 'andando');
+
+    fetch('http://' + ip + ':12800/api/install', {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        type: 'direct',
+        packages: [ j.url ]
+      })
+    }).then(function(){
+      msg('🎉 ' + j.nome + ' foi mandado! Olha a tela inicial do PS4 pra ver o download.', 'ok');
+    }).catch(function(e){
+      msg('❌ Não deu certo. Confere: desbloqueio ligado + app Instalador aberto + endereço certo.', 'err');
+    });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS4 do Gabriel — Ferramentas de tradução</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;--amarelo:#eab308}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .topo{padding:22px 16px 10px;text-align:center}
+  .topo h1{margin:0;font-size:26px}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+  .wrap{max-width:900px;margin:0 auto;padding:12px 16px 60px}
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--azul);padding-left:10px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .fer{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+       padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+  .fer h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px}
+  .fer p{margin:0;color:var(--sub);font-size:14px}
+  .fer .et{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;
+           background:var(--card2);border:1px solid var(--linha);align-self:flex-start}
+  .fer .et-ok{background:#1a3a28;border-color:#2f6b45;color:#86efac}
+  .fer .et-cui{background:#2a2510;border-color:#6b5a2f;color:#fde68a}
+  .fer code{background:#0a0d12;padding:2px 6px;border-radius:5px;font-size:12px}
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:14px}
+  .aviso b{color:#86efac}
+</style>
+</head>
+<body>
+<div class="topo">
+  <h1>🛠️ Ferramentas de tradução</h1>
+  <p>Os programas que a gente usa pra traduzir jogos de PS4</p>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+<div class="wrap">
+
+  <div class="aviso">
+    <b>💡 Pra que serve:</b> lista das ferramentas que eu uso quando a gente pega um jogo novo
+    pra traduzir. Útil pra lembrar e pra você saber «como mágica acontece».
+  </div>
+
+  <h2>📦 Abrir e remontar PKG (jogo do PS4)</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🔧 OrbisLibDocs + pkg-tools</h3>
+      <p>Abre o arquivo <code>.pkg</code> pra extrair o conteúdo do jogo (gráficos, textos, sons).</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>📦 PkgEditor</h3>
+      <p>Remonta o PKG depois que eu traduzi os arquivos. Também assina pra rodar no desbloqueado.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🔑 OpenOrbis SDK</h3>
+      <p>Pra compilar homebrew e assinar PKGs com certificado falso (pro desbloqueado aceitar).</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+  </div>
+
+  <h2>📝 Extrair e trocar texto</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🐍 Scripts Python nossos</h3>
+      <p>Programinhas que eu escrevo pra cada jogo, pra pegar o texto onde ele mora
+      (às vezes é arquivo XML, às vezes é formato proprietário).</p>
+      <span class="et et-ok">faço na hora</span>
+    </div>
+    <div class="fer">
+      <h3>📂 HxD (editor hex)</h3>
+      <p>Editor de byte pra arquivos que nenhum programa abre direito. Último recurso.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🔎 ImHex</h3>
+      <p>Igual ao HxD, mas moderno. Dá pra marcar estrutura de arquivo.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+  </div>
+
+  <h2>🎨 Texturas (imagens dentro do jogo)</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🎨 GIMP + Photoshop</h3>
+      <p>Editar texturas depois de extraídas (placas, cartazes, documentos em PT).</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🖼️ Noesis</h3>
+      <p>Abrir formatos exóticos de textura (.gnf, .dds, .tex) e salvar como PNG.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🗜️ texconv</h3>
+      <p>Converter PNG de volta pro formato que o jogo precisa (.gnf, .dds).</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+  </div>
+
+  <h2>🎬 Vídeos (com legenda queimada)</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🎞️ RAD Video Tools (Bink)</h3>
+      <p>Extrair e remontar vídeos no formato Bink (que muitos jogos usam).</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🎬 FFmpeg</h3>
+      <p>Queimar a legenda em cima do vídeo e trocar sons.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>📝 Aegisub</h3>
+      <p>Fazer a legenda sincronizada antes de queimar no vídeo.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+  </div>
+
+  <h2>🎵 Sons e música</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🔊 vgmstream</h3>
+      <p>Abrir qualquer formato de som de jogo e converter pra WAV.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+    <div class="fer">
+      <h3>🎚️ Audacity</h3>
+      <p>Editar áudio — remover vozes, trocar música, ajustar volume.</p>
+      <span class="et et-ok">tenho</span>
+    </div>
+  </div>
+
+  <h2>🤖 Automação e tradução em massa</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>🧠 API do Grok (xAI)</h3>
+      <p>Pra traduzir lote grande de texto. Teto caseiro: US$ 10. Só uso com autorização.</p>
+      <span class="et et-cui">cuidado · pago</span>
+    </div>
+    <div class="fer">
+      <h3>🧠 API do OpenAI (GPT)</h3>
+      <p>Mesma coisa. Teto caseiro: US$ 10. Só uso com autorização.</p>
+      <span class="et et-cui">cuidado · pago</span>
+    </div>
+    <div class="fer">
+      <h3>🐍 Nosso «buracos_grok.py»</h3>
+      <p>Script que divide o texto em pedaços, traduz pela API e remonta sem perder a ordem.</p>
+      <span class="et et-ok">nosso</span>
+    </div>
+  </div>
+
+  <h2>🔧 Gerenciamento no PS4</h2>
+  <div class="grade">
+    <div class="fer">
+      <h3>📁 FTP do GoldHEN</h3>
+      <p>Mandar arquivos do PC pro PS4 sem pendrive (quando o PKG não serve).</p>
+      <span class="et et-ok">já ligado</span>
+    </div>
+    <div class="fer">
+      <h3>📦 RPI (Remote PKG Installer)</h3>
+      <p>Mandar o PS4 baixar um PKG direto da nuvem. É o que a Loja usa.</p>
+      <span class="et et-ok">já ligado</span>
+    </div>
+  </div>
+
+</div>
+<div class="rodape">Feito para o Gabriel · ferramentas · uso caseiro</div>
+</body>
+</html>
