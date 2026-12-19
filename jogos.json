@@ -1,5 +1,5 @@
 {
-  "ponte": "https://ponte-ps4.volley-sync.workers.dev",
+  "ponte": "http://ponte-ps4.volley-sync.workers.dev",
   "jogos": [
     {
       "apelido": "deadpool",

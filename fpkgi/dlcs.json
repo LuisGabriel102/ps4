@@ -1,6 +1,6 @@
 {
  "DATA": {
-  "https://ponte-ps4.volley-sync.workers.dev/elden-sote": {
+  "http://ponte-ps4.volley-sync.workers.dev/elden-sote": {
    "region": null,
    "name": "Elden Ring DLC - Shadow of the Erdtree",
    "version": "1.00",
@@ -9,7 +9,7 @@
    "min_fw": null,
    "cover_url": null
   },
-  "https://ponte-ps4.volley-sync.workers.dev/elden-tarnished": {
+  "http://ponte-ps4.volley-sync.workers.dev/elden-tarnished": {
    "region": null,
    "name": "Elden Ring DLC - Tarnished Pack",
    "version": "1.00",
@@ -18,7 +18,7 @@
    "min_fw": null,
    "cover_url": null
   },
-  "https://ponte-ps4.volley-sync.workers.dev/elden-gesture": {
+  "http://ponte-ps4.volley-sync.workers.dev/elden-gesture": {
    "region": null,
    "name": "Elden Ring DLC - Bonus Gesture",
    "version": "1.00",

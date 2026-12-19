@@ -1,6 +1,6 @@
 {
  "DATA": {
-  "https://ponte-ps4.volley-sync.workers.dev/deadpool": {
+  "http://ponte-ps4.volley-sync.workers.dev/deadpool": {
    "region": null,
    "name": "Deadpool (PT-BR)",
    "version": "1.00",
@@ -9,7 +9,7 @@
    "min_fw": null,
    "cover_url": null
   },
-  "https://ponte-ps4.volley-sync.workers.dev/lanoire": {
+  "http://ponte-ps4.volley-sync.workers.dev/lanoire": {
    "region": null,
    "name": "L.A. Noire (PT-BR)",
    "version": "1.00",
@@ -18,7 +18,7 @@
    "min_fw": null,
    "cover_url": null
   },
-  "https://ponte-ps4.volley-sync.workers.dev/masseffect": {
+  "http://ponte-ps4.volley-sync.workers.dev/masseffect": {
    "region": null,
    "name": "Mass Effect Legendary Edition (PT-BR)",
    "version": "1.00",
@@ -27,7 +27,7 @@
    "min_fw": null,
    "cover_url": null
   },
-  "https://ponte-ps4.volley-sync.workers.dev/elden": {
+  "http://ponte-ps4.volley-sync.workers.dev/elden": {
    "region": null,
    "name": "Elden Ring - base (p/ nosso mod)",
    "version": "1.00",
