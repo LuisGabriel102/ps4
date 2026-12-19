@@ -139,14 +139,15 @@
   },
   {
    "apelido": "app-loja",
-   "nome": "Codex (a Loja) v1.12",
+   "nome": "Codex (a Loja) v1.13",
    "grupo": "Apps do PS4",
    "passo": 1,
-   "arquivo": "Codex-v1.12.pkg",
-   "id": "1BuDM78qvYdaIdE59mlTY1ZhSknE0GmJ2",
-   "tamanho": "64 MB",
+   "arquivo": "Codex-v1.13.pkg",
+   "id": "1MdEGug9VgxvRuxXjuXOKHfipNobP4Fxg",
+   "tamanho": "66 MB",
    "estado": "app",
-   "capa": ""
+   "capa": "",
+   "descricao": "A loja. A v1.13 traz a aba Desejos, a explicação de cada plugin, o botão Remover plugin e conserta o «instalado» de jogo que ainda está baixando."
   },
   {
    "apelido": "app-atualizador",
