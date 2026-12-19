@@ -485,11 +485,5 @@
   "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini.",
   "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC). Correção (estado «correcao») com \"cusa\": o Codex 1.19+ pergunta ao FTP do GoldHEN se existe /user/patch/<cusa>/patch.pkg.",
   "_como_descricao": "descricao: texto da ficha (pra que serve). cuidado: plugin que muda TODOS os jogos (aviso amarelo; Baixar tudo pula). content_id: jogo, para o Codex mostrar o download em andamento em vez de «instalado».",
-  "_como_codex": "DESLIGADO 19/12: o LoadExec do Codex (sem jailbreak) derruba o app (CE-34878-0). Não pôr a chave 'codex' de volta sem um Codex que se desbloqueie antes.",
-  "codex": {
-    "versao": "1.20",
-    "apelido": "codex-self",
-    "sha256": "254ec3121b217e65bb3b3f37147db547b877ecac2cee4f7d4091dd1addcbfd0d",
-    "tamanho": 1578128
-  }
+  "_como_codex": "DESLIGADO 19/12: o LoadExec do Codex (sem jailbreak) derruba o app (CE-34878-0). Não pôr a chave 'codex' de volta sem um Codex que se desbloqueie antes."
 }
