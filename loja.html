@@ -57,11 +57,12 @@
 
   /* capa/banner temático */
   .banner{position:relative;height:150px;display:flex;align-items:flex-end;padding:14px 16px;overflow:hidden}
+  .banner .capa{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
   .banner .ic{position:absolute;right:14px;top:10px;font-size:64px;opacity:.9;filter:drop-shadow(0 3px 8px rgba(0,0,0,.5));
-    animation:flutua 5s ease-in-out infinite}
+    animation:flutua 5s ease-in-out infinite;z-index:3}
   @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
-  .banner h3{position:relative;z-index:2;margin:0;font-size:25px;text-shadow:0 2px 10px rgba(0,0,0,.6);max-width:72%}
+  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 100%);z-index:2}
+  .banner h3{position:relative;z-index:3;margin:0;font-size:25px;text-shadow:0 2px 10px rgba(0,0,0,.6);max-width:72%}
 
   .corpo{padding:0 16px}
   .meta{color:var(--sub);font-size:14px;margin:12px 0 2px}
@@ -183,7 +184,9 @@ fetch('jogos.json?v=' + Date.now()).then(function(r){ return r.json(); }).then(f
     }
 
     return '<div class="jogo" style="animation-delay:'+(idx*0.07)+'s">'
-      + '<div class="banner" style="background:'+tema.grad+'"><span class="ic">'+tema.ic+'</span><h3>'+esc(g)+'</h3></div>'
+      + '<div class="banner" style="background:'+tema.grad+'">'
+      +   '<img class="capa" src="https://luisgabriel102.github.io/ps4/capas/'+esc(partes[0].apelido)+'.png" alt="" onerror="this.style.display=\'none\'">'
+      +   '<span class="ic">'+tema.ic+'</span><h3>'+esc(g)+'</h3></div>'
       + '<div class="corpo">'+detalhe+btnPrincipal+'</div>'
       + '</div>';
   }).join('');
