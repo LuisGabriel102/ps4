@@ -47,7 +47,8 @@
       "id": "1l7TSEbAX6y5XlSoHyTbLPuqaL7yon5Pr",
       "tamanho": "1,8 GB",
       "estado": "correcao",
-      "capa": ""
+      "capa": "",
+      "cusa": "CUSA19515"
     },
     {
       "apelido": "elden",
@@ -69,7 +70,8 @@
       "id": "1x12bp6xurOcD1RS6F_G4jaSqdNJiHV_d",
       "tamanho": "10 MB",
       "estado": "correcao",
-      "capa": ""
+      "capa": "",
+      "cusa": "CUSA18723"
     },
     {
       "apelido": "elden-sote",
@@ -148,6 +150,18 @@
       "estado": "pronto",
       "capa": "",
       "title_id": "CUSA58757"
+    },
+    {
+      "apelido": "coveiro2-update",
+      "nome": "Atualização 1.03 (o jogo pede)",
+      "grupo": "Graveyard Keeper 2",
+      "passo": 2,
+      "arquivo": "GraveyardKeeper2-CUSA58757-1.03-atualizacao.pkg",
+      "id": "10EFIvKilhzzphF-XaBa5nlF9GDqTN8pc",
+      "tamanho": "5,5 MB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA58757"
     },
     {
       "apelido": "app-loja",
@@ -468,7 +482,7 @@
     }
   ],
   "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini.",
-  "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC).",
+  "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC). Correção (estado «correcao») com \"cusa\": o Codex 1.19+ pergunta ao FTP do GoldHEN se existe /user/patch/<cusa>/patch.pkg.",
   "_como_descricao": "descricao: texto da ficha (pra que serve). cuidado: plugin que muda TODOS os jogos (aviso amarelo; Baixar tudo pula). content_id: jogo, para o Codex mostrar o download em andamento em vez de «instalado».",
   "_como_codex": "DESLIGADO 19/12: o LoadExec do Codex (sem jailbreak) derruba o app (CE-34878-0). Não pôr a chave 'codex' de volta sem um Codex que se desbloqueie antes."
 }
