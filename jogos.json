@@ -165,15 +165,15 @@
     },
     {
       "apelido": "app-loja",
-      "nome": "Codex (a Loja) v1.23",
+      "nome": "Codex (a Loja) v1.27",
       "grupo": "Apps do PS4",
       "passo": 1,
-      "arquivo": "Codex-v1.23.pkg",
-      "id": "17hCE5gleUJA-5ePAT1gHQnOfTFfD1a7g",
+      "arquivo": "Codex-v1.27.pkg",
+      "id": "1lsginGH6_ya5z_fvXGLW_3b5a820HVS1",
       "tamanho": "66 MB",
       "estado": "app",
       "capa": "",
-      "descricao": "A loja. Versões novas do Codex: instalar pelo pendrive (Package Installer) — decisão de 19/12, o Atualizador dava erro no PS4."
+      "descricao": "A loja. Atualiza sozinha pelo Atualizador 1.03 (troca o arquivo, sem desinstalar) — teste de 19/12."
     },
     {
       "apelido": "app-atualizador",
