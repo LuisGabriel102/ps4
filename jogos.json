@@ -279,6 +279,18 @@
    "id": "1_PycO0ZAMiPycFiXBhxUkZ0laDWRQdz3",
    "tamanho": "2,5 GB",
    "capa": ""
+  },
+  {
+   "apelido": "elden-legado",
+   "nome": "Legado — prova de vida",
+   "grupo": "Elden Ring (para o nosso mod)",
+   "passo": 9,
+   "cusa": "CUSA18723",
+   "arquivo": "Elden Ring [CUSA18723][Legado - prova de vida][mod AFR].tar",
+   "id": "1vtBorpxNdFsDatjJXNE1J2PYMeQ0O-IB",
+   "tamanho": "4,7 MB",
+   "capa": "",
+   "descricao": "O nosso modo roguelike do Elden Ring, primeiro teste. Precisa da atualização 1.24 e da DLC. Use um personagem NOVO. Faça backup do save com o Apollo antes."
   }
  ],
  "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
