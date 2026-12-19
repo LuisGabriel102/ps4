@@ -11,7 +11,8 @@
    "tamanho": "6,2 GB",
    "estado": "pronto",
    "capa": "",
-   "title_id": "CUSA03528"
+   "title_id": "CUSA03528",
+   "content_id": "EP0002-CUSA03528_00-DEADPOOLPS400000"
   },
   {
    "apelido": "lanoire",
@@ -23,7 +24,8 @@
    "tamanho": "17,8 GB",
    "estado": "pronto",
    "capa": "",
-   "title_id": "CUSA09172"
+   "title_id": "CUSA09172",
+   "content_id": "EP1004-CUSA09172_00-LANOIRE000000PS4"
   },
   {
    "apelido": "masseffect",
@@ -156,7 +158,8 @@
    "tamanho": "6,3 MB",
    "estado": "app",
    "capa": "capas/app-atualizador.png",
-   "title_id": "ATLZ00001"
+   "title_id": "ATLZ00001",
+   "descricao": "Atualiza o Codex sozinho: o Codex fecha, ele instala a versão nova e abre o Codex de novo. Você não precisa abrir ele."
   },
   {
    "apelido": "app-apollo",
@@ -288,7 +291,8 @@
    "arquivo": "no_share_watermark.prx",
    "id": "1MwIte6BwvTmPr8fNEScGRCTI-YWaNN32",
    "tamanho": "71 KB",
-   "fonte": "GoldHEN/GoldHEN_Plugins_Repository GoldPlugins 1.210 (sha256 conferido)"
+   "fonte": "GoldHEN/GoldHEN_Plugins_Repository GoldPlugins 1.210 (sha256 conferido)",
+   "descricao": "Tira a marca d'água «Share» que o PS4 põe nas fotos e vídeos que você grava dos jogos."
   },
   {
    "apelido": "plugin-controle",
@@ -300,7 +304,8 @@
    "id": "1CyBY8E5CczsCOqYvlsYSqFLxSHAdjJ15",
    "tamanho": "89 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Ajuda o controle: corrige analógico que «anda sozinho» (zona morta) e deixa trocar botões. Só muda algo se você configurar."
   },
   {
    "apelido": "plugin-saves",
@@ -312,7 +317,8 @@
    "id": "1QP4xwdb32uMNZCsGLx77poMEtHfgGnIh",
    "tamanho": "869 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Faz uma cópia dos seus saves toda vez que você abre um jogo. Se um save estragar, dá para voltar ao anterior."
   },
   {
    "apelido": "plugin-xbox",
@@ -324,7 +330,8 @@
    "id": "1zNh7UK4ecTRpgN_TildFRWTFmyXRBJxd",
    "tamanho": "90 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Deixa jogar com controle de Xbox 360 ligado no cabo USB do PS4."
   },
   {
    "apelido": "plugin-botoes",
@@ -336,7 +343,9 @@
    "id": "169ANDEZwGlRv-FYbUEC7JN4ztogwla_B",
    "tamanho": "55 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Troca o X com a Bola em todos os jogos (como nos jogos japoneses). Se você não pediu isso, não instale.",
+   "cuidado": true
   },
   {
    "apelido": "plugin-trava",
@@ -348,7 +357,9 @@
    "id": "1Rcg7HOEEReMq_2xeChgqPilRH31i91cw",
    "tamanho": "70 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Destrava os quadros por segundo: alguns jogos ficam mais fluidos, mas outros podem ficar instáveis ou rápidos demais.",
+   "cuidado": true
   },
   {
    "apelido": "plugin-1080p",
@@ -360,7 +371,9 @@
    "id": "13pYy3OjrNpk9YkxB9po8-CJR5MNMi_H6",
    "tamanho": "70 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Força a imagem em 1080p. Bom para TV Full HD; numa TV 4K a imagem pode ficar pior.",
+   "cuidado": true
   },
   {
    "apelido": "plugin-30fps",
@@ -372,7 +385,9 @@
    "id": "1XwGn-MJWU24pDbMqVLiiVnWF-XShfZqC",
    "tamanho": "70 KB",
    "estado": "plugin",
-   "capa": ""
+   "capa": "",
+   "descricao": "Trava todos os jogos em 30 quadros: o PS4 esquenta e faz menos barulho, mas os jogos ficam menos fluidos.",
+   "cuidado": true
   }
  ],
  "_como_plugins": "Lista à parte (como mods/internos) para não aparecer nas páginas que leem só 'jogos'. O Codex baixa o .prx pela ponte, grava em /data/GoldHEN/plugins/<prx>, liga em [default] no plugins.ini e põe PluginLoader_Enabled = 1 no config.ini.",
@@ -388,7 +403,8 @@
    "tamanho": "199 KB",
    "estado": "plugin",
    "capa": "",
-   "cusa": "CUSA01705"
+   "cusa": "CUSA01705",
+   "descricao": "Disney Infinity 3.0: cria uma base virtual controlada pelo celular, sem precisar da base e dos bonecos de verdade."
   },
   {
    "apelido": "plugin-dmc5",
@@ -401,7 +417,8 @@
    "tamanho": "55 KB",
    "estado": "plugin",
    "capa": "",
-   "cusa": "CUSA08216,CUSA08215,CUSA08217"
+   "cusa": "CUSA08216,CUSA08215,CUSA08217",
+   "descricao": "Devil May Cry 5: liga o modo turbo (o jogo fica mais rápido, como no PC). Só vale no DMC5."
   },
   {
    "apelido": "plugin-rdr2",
@@ -414,9 +431,11 @@
    "tamanho": "54 KB",
    "estado": "plugin",
    "capa": "",
-   "cusa": "CUSA08519"
+   "cusa": "CUSA08519",
+   "descricao": "Red Dead Redemption 2 (versão 1.32): tira a bolsa que fica pendurada no Arthur. Só vale no RDR2."
   }
  ],
  "_como_plugins_jogo": "Plugins de UM jogo: campo cusa (vários separados por vírgula). Só o Codex 1.11+ lê esta lista; ele liga o .prx só nas seções [CUSA] do plugins.ini.",
- "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC)."
+ "_como_title_id": "title_id: o Codex 1.11+ pergunta ao PS4 se esse título já está instalado e mostra «Já instalado». Pôr só em apps e no PKG do jogo (nunca em correção/DLC).",
+ "_como_descricao": "descricao: texto da ficha (pra que serve). cuidado: plugin que muda TODOS os jogos (aviso amarelo; Baixar tudo pula). content_id: jogo, para o Codex mostrar o download em andamento em vez de «instalado»."
 }

@@ -1,0 +1,148 @@
+{
+ "desejos": [
+  {
+   "apelido": "age-of-wonders",
+   "nome": "Age of Wonders: Planetfall",
+   "rank": "S",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "O Age of Wonders que saiu no PS4.",
+   "capa": "age-of-wonders.png"
+  },
+  {
+   "apelido": "persona-5",
+   "nome": "Persona 5 Royal",
+   "rank": "S",
+   "plataforma": "PS4",
+   "mod": true,
+   "nota": "Com mod. A tradução do Royal já existe.",
+   "capa": "persona-5.png"
+  },
+  {
+   "apelido": "skyrim",
+   "nome": "Skyrim Special Edition",
+   "rank": "S",
+   "plataforma": "PS4",
+   "mod": true,
+   "nota": "Com mods.",
+   "capa": "skyrim.png"
+  },
+  {
+   "apelido": "budokai-tenkaichi-3",
+   "nome": "Dragon Ball Z: Budokai Tenkaichi 3",
+   "rank": "S",
+   "plataforma": "PS2",
+   "mod": false,
+   "nota": "Clássico do PS2, roda por emulador.",
+   "capa": "budokai-tenkaichi-3.png"
+  },
+  {
+   "apelido": "bioshock",
+   "nome": "BioShock: The Collection",
+   "rank": "A",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Os 3 jogos.",
+   "capa": "bioshock.png"
+  },
+  {
+   "apelido": "dishonored",
+   "nome": "Dishonored",
+   "rank": "A",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "O 1, o 2 e Death of the Outsider.",
+   "capa": "dishonored.png"
+  },
+  {
+   "apelido": "metro",
+   "nome": "Metro Redux",
+   "rank": "A",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Metro 2033 e Last Light (sem o Exodus).",
+   "capa": "metro.png"
+  },
+  {
+   "apelido": "pillars",
+   "nome": "Pillars of Eternity 1 e 2",
+   "rank": "A",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Complete Edition e Deadfire.",
+   "capa": "pillars.png"
+  },
+  {
+   "apelido": "evil-within",
+   "nome": "The Evil Within 1 e 2",
+   "rank": "A",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Terror de sobrevivência.",
+   "capa": "evil-within.png"
+  },
+  {
+   "apelido": "prototype-2",
+   "nome": "Prototype 2",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Vem no Prototype Biohazard Bundle.",
+   "capa": "prototype-2.png"
+  },
+  {
+   "apelido": "aragami",
+   "nome": "Aragami 1 e 2",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Furtividade com poderes das sombras.",
+   "capa": "aragami.png"
+  },
+  {
+   "apelido": "atom-rpg",
+   "nome": "ATOM RPG",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "RPG pós-apocalíptico.",
+   "capa": "atom-rpg.png"
+  },
+  {
+   "apelido": "crysis",
+   "nome": "Crysis Remastered Trilogy",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Os 3 Crysis.",
+   "capa": "crysis.png"
+  },
+  {
+   "apelido": "sleeping-dogs",
+   "nome": "Sleeping Dogs: Definitive Edition",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "Mundo aberto em Hong Kong.",
+   "capa": "sleeping-dogs.png"
+  },
+  {
+   "apelido": "thief",
+   "nome": "Thief",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": false,
+   "nota": "O Thief de 2014.",
+   "capa": "thief.png"
+  },
+  {
+   "apelido": "pathfinder",
+   "nome": "Pathfinder: Kingmaker e Wrath of the Righteous",
+   "rank": "B",
+   "plataforma": "PS4",
+   "mod": true,
+   "nota": "Com mod. Rank ainda a confirmar.",
+   "capa": "pathfinder.png"
+  }
+ ]
+}
