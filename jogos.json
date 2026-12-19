@@ -165,15 +165,15 @@
     },
     {
       "apelido": "app-loja",
-      "nome": "Codex (a Loja) v1.24",
+      "nome": "Codex (a Loja) v1.23",
       "grupo": "Apps do PS4",
       "passo": 1,
-      "arquivo": "Codex-v1.24.pkg",
-      "id": "1pQNAOLVkZOt3SOepkZp_tTtlmrIsR2T_",
+      "arquivo": "Codex-v1.23.pkg",
+      "id": "17hCE5gleUJA-5ePAT1gHQnOfTFfD1a7g",
       "tamanho": "66 MB",
       "estado": "app",
       "capa": "",
-      "descricao": "A loja. A v1.24 é o teste da troca sem desinstalar (sem o erro CE-36329-3)."
+      "descricao": "A loja. Versões novas do Codex: instalar pelo pendrive (Package Installer) — decisão de 19/12, o Atualizador dava erro no PS4."
     },
     {
       "apelido": "app-atualizador",
