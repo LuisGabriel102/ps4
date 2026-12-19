@@ -255,5 +255,19 @@
    "capa": ""
   }
  ],
- "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\"."
+ "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
+ "plugins": [
+  {
+   "apelido": "plugin-marca",
+   "nome": "Sem marca d'água (fotos e vídeos)",
+   "grupo": "Plugins do GoldHEN",
+   "passo": 1,
+   "prx": "no_share_watermark.prx",
+   "arquivo": "no_share_watermark.prx",
+   "id": "1MwIte6BwvTmPr8fNEScGRCTI-YWaNN32",
+   "tamanho": "71 KB",
+   "fonte": "GoldHEN/GoldHEN_Plugins_Repository GoldPlugins 1.210 (sha256 conferido)"
+  }
+ ],
+ "_como_plugins": "Lista à parte (como mods/internos) para não aparecer nas páginas que leem só 'jogos'. O Codex baixa o .prx pela ponte, grava em /data/GoldHEN/plugins/<prx>, liga em [default] no plugins.ini e põe PluginLoader_Enabled = 1 no config.ini."
 }
