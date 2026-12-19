@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loja do Gabriel — app nativo do PS4</title>
+<style>
+  :root{--bg:#0e1118;--card:#171c28;--card2:#1f2636;--linha:#2b3447;
+        --txt:#e8edf7;--sub:#9aa7c2;--azul:#3b82f6;--verde:#22c55e;
+        --amarelo:#eab308;--ouro:#d4af37;--ouro2:#f4d03f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  .topo{padding:30px 16px 16px;text-align:center;
+        background:radial-gradient(ellipse at top,#2a2410 0%,#0e1118 60%)}
+  .topo h1{margin:0;font-size:32px;
+           background:linear-gradient(90deg,var(--ouro2),var(--ouro),var(--ouro2));
+           -webkit-background-clip:text;background-clip:text;color:transparent;
+           text-shadow:0 2px 8px rgba(212,175,55,.3)}
+  .topo p{margin:6px 0 0;color:var(--sub);font-size:15px}
+  .topo .versao{display:inline-block;margin-top:10px;background:rgba(212,175,55,.15);
+                color:var(--ouro2);border:1px solid var(--ouro);border-radius:999px;
+                padding:6px 14px;font-size:14px;font-weight:600}
+  .voltar{display:inline-block;margin:10px 0 0;color:#93c5fd;text-decoration:none;font-size:14px}
+
+  .wrap{max-width:1000px;margin:0 auto;padding:12px 16px 60px}
+
+  .baixar{background:linear-gradient(135deg,#3a2a0a,#1a1408);border:1px solid var(--ouro);
+          border-radius:16px;padding:18px;margin:18px 0;text-align:center}
+  .baixar h2{margin:0 0 6px;font-size:20px;color:var(--ouro2)}
+  .baixar p{margin:0 0 12px;color:var(--sub);font-size:14px}
+  .bt-ouro{display:inline-block;padding:14px 22px;
+           background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#1a1408;
+           border:none;border-radius:12px;font-size:17px;font-weight:700;
+           text-decoration:none;cursor:pointer;box-shadow:0 4px 12px rgba(212,175,55,.3)}
+  .bt-ouro:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(212,175,55,.4)}
+
+  h2{margin:26px 0 10px;font-size:20px;border-left:5px solid var(--ouro);padding-left:10px}
+  .aviso{background:#13251a;border:1px solid var(--verde);border-radius:14px;
+         padding:14px;margin:14px 0 18px;font-size:14px}
+  .aviso b{color:#86efac}
+
+  .passo{counter-increment:p;background:var(--card);border:1px solid var(--linha);
+         border-radius:12px;padding:12px 14px 12px 50px;position:relative;margin-bottom:10px}
+  .passo::before{content:counter(p);position:absolute;left:12px;top:50%;
+                 transform:translateY(-50%);width:28px;height:28px;border-radius:50%;
+                 background:var(--ouro);color:#1a1408;display:flex;align-items:center;
+                 justify-content:center;font-weight:700;font-size:14px}
+  .passos{counter-reset:p;list-style:none;padding:0;margin:0}
+  .passo b{color:var(--ouro2)}
+
+  .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .foto{background:var(--card);border:1px solid var(--linha);border-radius:14px;
+        overflow:hidden;cursor:pointer;transition:.15s}
+  .foto:hover{border-color:var(--ouro);transform:translateY(-2px)}
+  .foto img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#0a0d12;display:block}
+  .foto .legenda{padding:10px 12px;font-size:14px;color:var(--txt)}
+
+  .abas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .aba{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:14px}
+  .aba h3{margin:0 0 6px;font-size:16px;color:var(--ouro2)}
+  .aba p{margin:0;color:var(--sub);font-size:13px}
+
+  .bt-tabela{width:100%;border-collapse:collapse;background:var(--card);
+             border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+  .bt-tabela td{padding:10px 12px;font-size:14px;border-top:1px solid var(--linha)}
+  .bt-tabela tr:first-child td{border-top:none}
+  .bt-tabela td:first-child{font-weight:700;color:var(--ouro2);width:120px}
+  .bt-tabela td code{background:#0a0d12;padding:2px 8px;border-radius:5px;font-size:12px}
+
+  /* modal pra ver screenshot grande */
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:100;
+         justify-content:center;align-items:center;padding:20px;flex-direction:column}
+  .modal.aberto{display:flex}
+  .modal img{max-width:100%;max-height:85vh;border-radius:12px}
+  .modal .x{position:absolute;top:16px;right:20px;background:var(--card);color:#fff;
+            border:1px solid var(--linha);border-radius:50%;width:44px;height:44px;
+            font-size:20px;cursor:pointer}
+
+  .rodape{text-align:center;color:var(--sub);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>🏆 Loja do Gabriel</h1>
+  <p>App nativo do PS4 · visual estilo Biblioteca do PSN</p>
+  <div class="versao">✨ Versão 1.04</div>
+  <br>
+  <a href="../" class="voltar">← Voltar à Central</a>
+</div>
+
+<div class="wrap">
+
+  <div class="baixar">
+    <h2>⬇️ Baixar o app</h2>
+    <p>32 MB · versão mais recente · pronto pra instalar no PS4 desbloqueado</p>
+    <a class="bt-ouro" href="Loja-do-Gabriel-v1.04.pkg" download>⬇️ Baixar Loja-do-Gabriel-v1.04.pkg</a>
+  </div>
+
+  <h2>📸 Como fica no console</h2>
+  <div class="galeria">
+    <div class="foto"><img src="fotos/1-jogos.png" alt="Aba Jogos" data-g><div class="legenda">🎮 Aba Jogos — grade de capas</div></div>
+    <div class="foto"><img src="fotos/2-sobre-o-jogo.png" alt="Sobre o jogo" data-g><div class="legenda">📖 Sobre o jogo</div></div>
+    <div class="foto"><img src="fotos/3-traducao.png" alt="Tradução" data-g><div class="legenda">🎌 Estado da tradução</div></div>
+    <div class="foto"><img src="fotos/4-mods.png" alt="Mods" data-g><div class="legenda">🧩 Mods que vêm junto</div></div>
+    <div class="foto"><img src="fotos/5-24-regras.png" alt="24 regras" data-g><div class="legenda">✅ 24 regras de qualidade</div></div>
+    <div class="foto"><img src="fotos/6-baixar.png" alt="Baixar" data-g><div class="legenda">⬇️ Baixar (jogo, DLC, patch)</div></div>
+    <div class="foto"><img src="fotos/7-downloads.png" alt="Downloads" data-g><div class="legenda">📥 Downloads em andamento</div></div>
+    <div class="foto"><img src="fotos/8-temas.png" alt="Temas" data-g><div class="legenda">🎨 Temas do app</div></div>
+    <div class="foto"><img src="fotos/9-musica.png" alt="Música" data-g><div class="legenda">🎵 Música de fundo</div></div>
+  </div>
+
+  <h2>📥 Como instalar (uma vez só)</h2>
+  <ol class="passos">
+    <li class="passo"><b>Baixe o arquivo</b> no PC (botão dourado acima) e copie pro <b>pendrive</b>.</li>
+    <li class="passo"><b>Coloque o pendrive no PS4.</b></li>
+    <li class="passo"><b>Ligue o desbloqueio</b> (GoldHEN) como sempre.</li>
+    <li class="passo">No PS4: <b>Configurações → Debug Settings → Game → Package Installer</b>.</li>
+    <li class="passo">Escolha <b>Loja-do-Gabriel-v1.04</b> e aperte ✕.</li>
+    <li class="passo">O <b>ícone dourado 🏆 «Loja do Gabriel»</b> aparece na tela inicial.</li>
+  </ol>
+
+  <h2>🗂️ As 4 abas</h2>
+  <p style="color:var(--sub);margin-top:0;font-size:14px">Troque com <b>L1</b> ou <b>R1</b>.</p>
+  <div class="abas">
+    <div class="aba"><h3>🎮 Jogos</h3><p>Grade de capas + filtros Todos / Para baixar / Instalados</p></div>
+    <div class="aba"><h3>⬇️ Downloads</h3><p>O que está baixando agora e o que já foi</p></div>
+    <div class="aba"><h3>🎨 Temas</h3><p>Dourado, RPG, Soulslike, Cyberpunk</p></div>
+    <div class="aba"><h3>🎵 Música</h3><p>Liga/desliga a música de fundo e escolhe faixa</p></div>
+  </div>
+
+  <h2>📖 Dentro de cada jogo (5 abas, troque com ⬅️ ➡️)</h2>
+  <div class="abas">
+    <div class="aba"><h3>📝 Sobre</h3><p>Do que o jogo trata</p></div>
+    <div class="aba"><h3>🎌 Tradução</h3><p>O que traduzimos + o que ainda falta</p></div>
+    <div class="aba"><h3>🧩 Mods</h3><p>Os mods que vêm junto no PKG</p></div>
+    <div class="aba"><h3>✅ 24 regras</h3><p>24 regras de qualidade, cada uma com a situação real</p></div>
+    <div class="aba"><h3>⬇️ Baixar</h3><p>Itens pra baixar (jogo, correção, DLC): ⬆️⬇️ escolhe, ✕ baixa</p></div>
+  </div>
+
+  <h2>🕹️ Botões</h2>
+  <table class="bt-tabela">
+    <tr><td>setas</td><td>Andar pela grade</td></tr>
+    <tr><td>✕</td><td>Abrir o jogo / baixar</td></tr>
+    <tr><td>○</td><td>Voltar</td></tr>
+    <tr><td><b>L1 / R1</b></td><td>Trocar de aba</td></tr>
+    <tr><td>△</td><td>Liga/desliga música</td></tr>
+    <tr><td>□</td><td>Atualiza a lista</td></tr>
+    <tr><td>OPTIONS</td><td>Sai do app</td></tr>
+  </table>
+
+  <h2>🚨 Se algo der errado</h2>
+  <div class="aviso">
+    <b>Tela preta ou o app fecha:</b> me conta em qual momento foi (abrindo? abrindo um jogo? trocando tema?).<br>
+    <b>Sem música:</b> aperte △ uma vez.<br>
+    <b>Plano B do PC:</b> o atalho <b>INSTALAR-DEADPOOL</b> continua valendo mesmo com a Loja aberta.
+  </div>
+
+  <h2>🎨 Sinais das regras</h2>
+  <table class="bt-tabela">
+    <tr><td>✅ feita</td><td>Já está pronta</td></tr>
+    <tr><td>🌗 em parte</td><td>Fizemos uma parte</td></tr>
+    <tr><td>➖ não se aplica</td><td>Essa regra não vale pra esse jogo</td></tr>
+    <tr><td>⭕ falta</td><td>Ainda precisa fazer</td></tr>
+  </table>
+
+</div>
+
+<div class="modal" id="modal" onclick="this.classList.remove('aberto')">
+  <button class="x" aria-label="Fechar">×</button>
+  <img src="" id="modal-img" alt="">
+</div>
+
+<div class="rodape">Feito para o Gabriel · Loja do Gabriel v1.04 · uso caseiro</div>
+
+<script>
+  var modal = document.getElementById('modal');
+  var img = document.getElementById('modal-img');
+  document.querySelectorAll('[data-g]').forEach(function(el){
+    el.addEventListener('click', function(){
+      img.src = el.src; modal.classList.add('aberto');
+    });
+  });
+</script>
+
+</body>
+</html>
