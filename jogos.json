@@ -232,5 +232,16 @@
       "estado": "app",
       "capa": ""
     }
-  ]
+  ],
+  "internos": [
+    {
+      "apelido": "plugin-afr",
+      "nome": "Plugin AFR do GoldHEN (oficial, GoldPlugins 1.210)",
+      "arquivo": "afr.prx",
+      "id": "18AGjD6Pg832pMuFJuZq8uAg5vJG_AU7w",
+      "tamanho": "71 KB"
+    }
+  ],
+  "mods": [],
+  "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\"."
 }
