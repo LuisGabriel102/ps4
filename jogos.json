@@ -235,6 +235,75 @@
       "content_id": "EP1121-CUSA14729_00-DDCE000000000001"
     },
     {
+      "apelido": "darkest2",
+      "nome": "Darkest Dungeon II",
+      "grupo": "Darkest Dungeon II",
+      "passo": 1,
+      "arquivo": "DarkestDungeon2-CUSA46034-1.00.pkg",
+      "id": "1hyT-jY4jvlz-4I78_oKkXLK51atAZd-t",
+      "tamanho": "4,4 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA46034",
+      "content_id": "EP2483-CUSA46034_00-0828895955152476"
+    },
+    {
+      "apelido": "darkest2-update",
+      "nome": "Atualização 1.17",
+      "grupo": "Darkest Dungeon II",
+      "passo": 2,
+      "arquivo": "DarkestDungeon2-CUSA46034-1.17-atualizacao.pkg",
+      "id": "12oPEUEgMs-7AgciqO1yTgOyR5_Hc55e0",
+      "tamanho": "13 MB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA46034"
+    },
+    {
+      "apelido": "darkest2-dlc1",
+      "nome": "DLC Hero Origin Pack",
+      "grupo": "Darkest Dungeon II",
+      "passo": 3,
+      "arquivo": "DarkestDungeon2-CUSA46034-DLC-HeroOriginPack.pkg",
+      "id": "1tEZghYce-wj4cqK9UHCFDCRXCyruMSRx",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "darkest2-dlc2",
+      "nome": "DLC Infernal Support Pack",
+      "grupo": "Darkest Dungeon II",
+      "passo": 4,
+      "arquivo": "DarkestDungeon2-CUSA46034-DLC-InfernalSupportPack.pkg",
+      "id": "15q--mNeViqNwHACC99NxAWnkSl6XMc_v",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "darkest2-dlc3",
+      "nome": "DLC Inhuman Bondage",
+      "grupo": "Darkest Dungeon II",
+      "passo": 5,
+      "arquivo": "DarkestDungeon2-CUSA46034-DLC-InhumanBondage.pkg",
+      "id": "1L4eUU4Q0A_CRVEZUzlmOUf0pugy1xkmz",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "darkest2-dlc4",
+      "nome": "DLC The Binding Blade",
+      "grupo": "Darkest Dungeon II",
+      "passo": 6,
+      "arquivo": "DarkestDungeon2-CUSA46034-DLC-TheBindingBlade.pkg",
+      "id": "1tzW4I2GL61ylB1FC8tq59WKKK3VisSv1",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
       "apelido": "app-loja",
       "nome": "Codex (a Loja) v1.23",
       "grupo": "Apps do PS4",
