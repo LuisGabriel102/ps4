@@ -164,6 +164,77 @@
       "cusa": "CUSA58757"
     },
     {
+      "apelido": "coveiro",
+      "nome": "Graveyard Keeper",
+      "grupo": "Graveyard Keeper",
+      "passo": 1,
+      "arquivo": "GraveyardKeeper-CUSA10811-1.00.pkg",
+      "id": "1eha5jsMCAi8y5wQiXdROsmDFhhCJFqqj",
+      "tamanho": "272 MB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA10811",
+      "content_id": "EP0096-CUSA10811_00-GRAVEYARDKEEPER0"
+    },
+    {
+      "apelido": "coveiro-update",
+      "nome": "Atualização 1.05",
+      "grupo": "Graveyard Keeper",
+      "passo": 2,
+      "arquivo": "GraveyardKeeper-CUSA10811-1.05-atualizacao.pkg",
+      "id": "1gDTZGGRSu72ASJBg7K9FNxPoAbZqftgE",
+      "tamanho": "579 MB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA10811"
+    },
+    {
+      "apelido": "coveiro-dlc1",
+      "nome": "DLC Breaking Dead",
+      "grupo": "Graveyard Keeper",
+      "passo": 3,
+      "arquivo": "GraveyardKeeper-CUSA10811-DLC-BreakingDead.pkg",
+      "id": "1A_TLDOE5cT_26MUWXxDP7w-zY-3ApX9Y",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "coveiro-dlc2",
+      "nome": "DLC Stranger Sins",
+      "grupo": "Graveyard Keeper",
+      "passo": 4,
+      "arquivo": "GraveyardKeeper-CUSA10811-DLC-StrangerSins.pkg",
+      "id": "1xs_wFtKoEAwktbIAaGow6jatrimzFxwf",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "coveiro-dlc3",
+      "nome": "DLC Game of Crone",
+      "grupo": "Graveyard Keeper",
+      "passo": 5,
+      "arquivo": "GraveyardKeeper-CUSA10811-DLC-GameOfCrone.pkg",
+      "id": "1PKM6r5W0Sqc3PHwL_PY7rdqWiLoFDJn0",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "darkest",
+      "nome": "Darkest Dungeon (Collector's Edition)",
+      "grupo": "Darkest Dungeon",
+      "passo": 1,
+      "arquivo": "DarkestDungeon-CUSA14729-1.00.pkg",
+      "id": "1X16Daf8HunOOqzjDo8luN2VooXQO2cx6",
+      "tamanho": "2,1 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA14729",
+      "content_id": "EP1121-CUSA14729_00-DDCE000000000001"
+    },
+    {
       "apelido": "app-loja",
       "nome": "Codex (a Loja) v1.23",
       "grupo": "Apps do PS4",
