@@ -2,7 +2,7 @@
   "ponte": "http://ponte-ps4.volley-sync.workers.dev",
   "jogos": [
     {
-      "apelido": "deadpool",
+      "apelido": "deadpool", "app_ver": "01.04",
       "nome": "Deadpool",
       "grupo": "Deadpool",
       "passo": 1,
@@ -41,7 +41,7 @@
       "capa": ""
     },
     {
-      "apelido": "masseffect-patch",
+      "apelido": "masseffect-patch", "app_ver": "01.05",
       "nome": "Correção 01.05: tradução + mods (depois do jogo)",
       "grupo": "Mass Effect Legendary Edition",
       "passo": 2,
@@ -65,7 +65,7 @@
       "capa": ""
     },
     {
-      "apelido": "elden-update",
+      "apelido": "elden-update", "app_ver": "01.24",
       "nome": "Atualização 1.24",
       "grupo": "Elden Ring (para o nosso mod)",
       "passo": 2,
@@ -155,7 +155,7 @@
       "title_id": "CUSA58757"
     },
     {
-      "apelido": "coveiro2-update",
+      "apelido": "coveiro2-update", "app_ver": "01.03",
       "nome": "Atualização 1.03 (o jogo pede)",
       "grupo": "Graveyard Keeper 2",
       "passo": 2,
@@ -180,7 +180,7 @@
       "content_id": "EP0096-CUSA10811_00-GRAVEYARDKEEPER0"
     },
     {
-      "apelido": "coveiro-update",
+      "apelido": "coveiro-update", "app_ver": "01.05",
       "nome": "Atualização 1.05",
       "grupo": "Graveyard Keeper",
       "passo": 2,
@@ -251,7 +251,7 @@
       "content_id": "EP2483-CUSA46034_00-0828895955152476"
     },
     {
-      "apelido": "darkest2-update",
+      "apelido": "darkest2-update", "app_ver": "01.17",
       "nome": "Atualização 1.17",
       "grupo": "Darkest Dungeon II",
       "passo": 2,
