@@ -491,6 +491,18 @@
       "tamanho": "7,2 GB",
       "capa": "",
       "descricao": "Placas, vídeos e menus do jogo em português. Instale DEPOIS do jogo e da Correção 01.05. As próximas correções da tradução chegam por aqui e baixam só o que mudou."
+    },
+    {
+      "apelido": "lanoire-mod",
+      "nome": "Mod: cenário em português (v6)",
+      "grupo": "L.A. Noire",
+      "passo": 2,
+      "cusa": "CUSA09172",
+      "arquivo": "L.A. Noire [CUSA09172][PT-BR v6 cenario][mod AFR sobre a v4].tar",
+      "id": "1E2qu4TiqLqGy7aPj5AEVUHvQKgVbIO3O",
+      "tamanho": "1,7 GB",
+      "capa": "",
+      "descricao": "Mais 1.346 texturas do cenário em português: placas, lojas, cartazes, jornais, documentos e pistas. Instale DEPOIS do L.A. Noire v4. Se o jogo travar ou mostrar textura preta, desligue o mod com X."
     }
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
