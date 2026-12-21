@@ -30,6 +30,7 @@
     },
     {
       "apelido": "masseffect",
+      "title_id": "CUSA19515",
       "nome": "Jogo original (instale primeiro)",
       "grupo": "Mass Effect Legendary Edition",
       "passo": 1,
@@ -53,6 +54,7 @@
     },
     {
       "apelido": "elden",
+      "title_id": "CUSA18723",
       "nome": "Jogo base (1.00)",
       "grupo": "Elden Ring (para o nosso mod)",
       "passo": 1,
