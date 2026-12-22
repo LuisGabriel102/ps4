@@ -114,6 +114,48 @@
       "descricao": "Textos, legendas, mapas de carregamento e avisos da abertura em português. No menu de idiomas, deixe os textos em PORTUGUÊS (fica no lugar do espanhol) e as vozes em inglês. Já traz a última atualização oficial. Ainda não testada no PS4."
     },
     {
+      "apelido": "bioshock1",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "BioShock: Legacy Edition",
+      "passo": 1,
+      "arquivo": "BioShock1-CUSA13049-1.00.pkg",
+      "id": "1672fTe7Qy_UspOCLbfUcsnoH_Ep0NDAM",
+      "tamanho": "15,9 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA13049",
+      "content_id": "UP1001-CUSA13049_00-BIO1REMASTERED00",
+      "descricao": "Jogo original. A tradução vem na Atualização 1.03 PT-BR, que você instala depois."
+    },
+    {
+      "apelido": "bioshock1-update",
+      "nome": "Atualização 1.03 PT-BR completa (depois do jogo)",
+      "grupo": "BioShock: Legacy Edition",
+      "passo": 2,
+      "arquivo": "BioShock1-PTBR-v1-0103.pkg",
+      "id": "1O5Gs2uKDZEtnUwHSn-TowgU2cvqBmSaR",
+      "tamanho": "5,7 GB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA13049",
+      "app_ver": "01.03",
+      "descricao": "Textos, vídeos e placas do cenário em português, com vozes em inglês. Já traz a atualização 1.02 inteira. Deixe o PS4 em espanhol para jogar. Ainda não testada no PS4."
+    },
+    {
+      "apelido": "bioshock1-semplacas",
+      "nome": "Plano B: 1.04 sem as placas (só se a 1.03 der problema)",
+      "grupo": "BioShock: Legacy Edition",
+      "passo": 3,
+      "arquivo": "BioShock1-PTBR-v1-semplacas-0104.pkg",
+      "id": "1gXDTm67XvvqtnriF2PXDBQb-7Gsmr446",
+      "tamanho": "5,0 GB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA13049",
+      "app_ver": "01.04",
+      "descricao": "Igual à 1.03, mas com as placas do cenário em inglês. Use só se as imagens derem problema; instala por cima da 1.03. Ainda não testada no PS4."
+    },
+    {
       "apelido": "tonydownhill",
       "app_ver": "01.00",
       "nome": "Tony Hawk's Downhill Jam",
