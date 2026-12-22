@@ -43,6 +43,21 @@
       "descricao": "Jogo completo em português: textos, menus e manual. Ainda não testado no PS4."
     },
     {
+      "apelido": "tonydownhill",
+      "app_ver": "01.00",
+      "nome": "Tony Hawk's Downhill Jam",
+      "grupo": "Tony Hawk's Downhill Jam",
+      "passo": 1,
+      "arquivo": "TonyDownhillJam-PTBR-v1.pkg",
+      "id": "1LEXA_-TCMn0XnKIFSjFCWwR7YaDDf1i6",
+      "tamanho": "2,5 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "SLUS21456",
+      "content_id": "UP9000-SLUS21456_00-SLUS214560000001",
+      "descricao": "Jogo de PS2 em português. Se a versão em inglês está instalada, apague o jogo antes (o save fica). Testado no emulador do PC, ainda não no PS4."
+    },
+    {
       "apelido": "masseffect",
       "title_id": "CUSA19515",
       "nome": "Jogo original (instale primeiro)",
