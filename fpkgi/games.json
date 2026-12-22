@@ -35,6 +35,15 @@
    "size": 39840120832,
    "min_fw": null,
    "cover_url": null
+  },
+  "http://ponte-ps4.volley-sync.workers.dev/dragonsdogma": {
+   "region": null,
+   "name": "Dragon's Dogma Dark Arisen (PT-BR)",
+   "version": "1.01",
+   "release": null,
+   "size": 19646513152,
+   "min_fw": null,
+   "cover_url": null
   }
  }
 }

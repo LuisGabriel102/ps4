@@ -29,6 +29,20 @@
       "descricao": "Versão 6: tradução revisada + 1.346 texturas do cenário em português (placas, lojas, jornais, pistas). O PS4 instala sozinho."
     },
     {
+      "apelido": "dragonsdogma", "app_ver": "01.01",
+      "nome": "Dragon's Dogma: Dark Arisen",
+      "grupo": "Dragon's Dogma",
+      "passo": 1,
+      "arquivo": "DragonsDogma-PTBR-v1.pkg",
+      "id": "1X0DmaijajrzfLnJVLb5fOrhSEoUtCYPd",
+      "tamanho": "19,6 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA07340",
+      "content_id": "EP0102-CUSA07340_00-DDDAFULLGAME0000",
+      "descricao": "Jogo completo em português: textos, menus e manual. Ainda não testado no PS4."
+    },
+    {
       "apelido": "masseffect",
       "title_id": "CUSA19515",
       "nome": "Jogo original (instale primeiro)",
