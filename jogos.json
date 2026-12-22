@@ -176,6 +176,34 @@
       "capa": ""
     },
     {
+      "apelido": "tsukihime",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "Tsukihime: A piece of blue glass moon",
+      "passo": 1,
+      "arquivo": "Tsukihime-CUSA47999-1.00.pkg",
+      "id": "1HXx_iFc4sPhCu698chcUSepFFnFN_oOJ",
+      "tamanho": "37 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA47999",
+      "content_id": "HP3279-CUSA47999_00-GAME000TSUKIHIME",
+      "descricao": "Jogo original. A tradução vem na Atualização 1.02 PT-BR, que você instala depois."
+    },
+    {
+      "apelido": "tsukihime-update",
+      "nome": "Atualização 1.02 PT-BR (depois do jogo)",
+      "grupo": "Tsukihime: A piece of blue glass moon",
+      "passo": 2,
+      "arquivo": "Tsukihime-PTBR-v1-0102.pkg",
+      "id": "1qAxFIr8R1qLipzcc_9hcFG8heH2i5-FA",
+      "tamanho": "2,2 GB",
+      "estado": "correcao",
+      "capa": "",
+      "app_ver": "01.02",
+      "cusa": "CUSA47999",
+      "descricao": "Tradução em português (base do grupo de fãs Fate Café, completada) + atualização 1.01 inteira. No jogo, escolha o idioma English. Ainda não testada no PS4."
+    },
+    {
       "apelido": "elden",
       "title_id": "CUSA18723",
       "nome": "Jogo base (1.00)",
