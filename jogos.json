@@ -141,8 +141,6 @@
       "app_ver": "01.05",
       "descricao": "Textos, vídeos e placas do cenário em português, com vozes em inglês. Revisada em 23/12: legendas mais curtas, cartela da abertura e nomes acertados. Funciona com o PS4 em português, inglês ou espanhol. Ainda não testada no PS4."
     },
-    {"apelido": "wolfamongus", "nome": "Jogo original (instale primeiro)", "grupo": "The Wolf Among Us", "passo": 1, "arquivo": "The Wolf Among Us [CUSA01009][jogo original 1.00].pkg", "id": "1NJVroOu2stUPhaOR7_i1Zc7P9pxqhYzM", "tamanho": "4,7 GB", "estado": "pronto", "capa": "", "title_id": "CUSA01009", "content_id": "EP2026-CUSA01009_00-TWAU00000000GAME", "descricao": "Jogo original, com os 5 episódios. A tradução vem na Atualização 01.01 PT-BR, que você instala depois."},
-    {"apelido": "wolfamongus-update", "nome": "Atualização 01.01 PT-BR (depois do jogo)", "grupo": "The Wolf Among Us", "passo": 2, "arquivo": "The Wolf Among Us [CUSA01009][PT-BR v2][atualizacao 01.01].pkg", "id": "1qaqWqMRsawixsFHvic7wdSpSRKigqL84", "tamanho": "231 MB", "estado": "correcao", "capa": "", "cusa": "CUSA01009", "app_ver": "01.01", "descricao": "Textos, legendas e imagens em português (ficam no lugar do inglês), com vozes em inglês. 5 episódios. Ainda não testada no PS4."},
     {
       "apelido": "bioshock2",
       "nome": "Jogo original (instale primeiro)",
