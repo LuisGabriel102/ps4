@@ -156,6 +156,48 @@
       "descricao": "Igual à 1.03, mas com as placas do cenário em inglês. Use só se as imagens derem problema; instala por cima da 1.03. Ainda não testada no PS4."
     },
     {
+      "apelido": "bioshock2",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "BioShock 2: Legacy Edition",
+      "passo": 1,
+      "arquivo": "BioShock2-CUSA13050-1.00.pkg",
+      "id": "1bR_ZI9GE5Wyh7nz7mdirMwjzHwVKg0Ju",
+      "tamanho": "13,9 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA13050",
+      "content_id": "UP1001-CUSA13050_00-BIO2REMASTERED00",
+      "descricao": "Jogo original. A tradução vem na Atualização 1.03 PT-BR, que você instala depois."
+    },
+    {
+      "apelido": "bioshock2-update",
+      "nome": "Atualização 1.03 PT-BR completa (depois do jogo)",
+      "grupo": "BioShock 2: Legacy Edition",
+      "passo": 2,
+      "arquivo": "BioShock2-PTBR-v1-0103.pkg",
+      "id": "10yOGB5jzXjc_XrfQoYAfDiPPOxgBO20U",
+      "tamanho": "7,6 GB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA13050",
+      "app_ver": "01.03",
+      "descricao": "Textos, vídeos e placas do cenário em português, com vozes em inglês. Já traz a atualização 1.02 inteira. Deixe o PS4 em espanhol para jogar. Ainda não testada no PS4."
+    },
+    {
+      "apelido": "bioshock2-semplacas",
+      "nome": "Plano B: 1.04 sem as placas (só se a 1.03 der problema)",
+      "grupo": "BioShock 2: Legacy Edition",
+      "passo": 3,
+      "arquivo": "BioShock2-PTBR-v1-semplacas-0104.pkg",
+      "id": "1_ttR3-BTJ-7ZiMOCL_PHvVI2hKaBo35m",
+      "tamanho": "7,0 GB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA13050",
+      "app_ver": "01.04",
+      "descricao": "Igual à 1.03, mas com as placas do cenário em inglês. Use só se as imagens derem problema; instala por cima da 1.03. Ainda não testada no PS4."
+    },
+    {
       "apelido": "tonydownhill",
       "app_ver": "01.00",
       "nome": "Tony Hawk's Downhill Jam",
