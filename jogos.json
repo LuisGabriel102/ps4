@@ -789,18 +789,8 @@
       "capa": "",
       "descricao": "O nosso modo roguelike do Elden Ring, primeiro teste. Precisa da atualização 1.24 e da DLC. Use um personagem NOVO. Faça backup do save com o Apollo antes."
     },
-    {
-      "apelido": "masseffect-mod",
-      "nome": "Mod: placas, vídeos e menus em português",
-      "grupo": "Mass Effect Legendary Edition",
-      "passo": 3,
-      "cusa": "CUSA19515",
-      "arquivo": "Mass Effect [CUSA19515][placas, videos e menus PT-BR][mod AFR sobre a 01.05].tar",
-      "id": "1wt2ZOBm8EGhpO6rKbA8epx7Zy3EYOi-i",
-      "tamanho": "7,2 GB",
-      "capa": "",
-      "descricao": "Placas, vídeos e menus do jogo em português. Instale DEPOIS do jogo e da Correção 01.05. As próximas correções da tradução chegam por aqui e baixam só o que mudou."
-    }
+    {"apelido": "masseffect-mod", "nome": "Mod 1: placas e menus em português (completo)", "grupo": "Mass Effect Legendary Edition", "passo": 3, "cusa": "CUSA19515", "arquivo": "Mass Effect [CUSA19515][mod AFR v2 sobre a 01.05][placas PT-BR completas].tar", "id": "19WNYP6N-EUJB2e8hE644YIZpymKgVcpG", "tamanho": "16,8 GB", "capa": "", "descricao": "Todas as placas, telões e menus em português, com as 190 placas novas. Instale DEPOIS do jogo e da Correção 01.05 e ANTES do Mod 2. Ainda não testado no PS4."},
+    {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_videos_PTBR_v2_instalar_por_ultimo.tar", "id": "1kb_edI2iZa-8XeoAgQ1JULREn8NdpOwg", "tamanho": "0,6 GB", "capa": "", "descricao": "Vídeos e telões em português. Instale por ÚLTIMO, depois do Mod 1. Se um vídeo travar ou der tela preta, não desinstale: avise o Claude. Ainda não testado no PS4."}
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
   "plugins": [
