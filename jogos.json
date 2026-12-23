@@ -142,20 +142,6 @@
       "descricao": "Textos, vídeos e placas do cenário em português, com vozes em inglês. Revisada em 23/12: legendas mais curtas, cartela da abertura e nomes acertados. Deixe o PS4 em espanhol. Ainda não testada no PS4."
     },
     {
-      "apelido": "bioshock1-semplacas",
-      "nome": "Plano B: 1.04 sem as placas (só se a 1.03 der problema)",
-      "grupo": "BioShock: Legacy Edition",
-      "passo": 3,
-      "arquivo": "BioShock1-PTBR-v1-semplacas-0104.pkg",
-      "id": "1puP76w08z5u19l2LIZXmnYCfn4cj87kd",
-      "tamanho": "5,0 GB",
-      "estado": "correcao",
-      "capa": "",
-      "cusa": "CUSA13049",
-      "app_ver": "01.04",
-      "descricao": "Igual à 1.03, mas com as placas do cenário em inglês. Use só se as imagens derem problema; instala por cima da 1.03. Ainda não testada no PS4."
-    },
-    {
       "apelido": "bioshock2",
       "nome": "Jogo original (instale primeiro)",
       "grupo": "BioShock 2: Legacy Edition",
@@ -182,20 +168,6 @@
       "cusa": "CUSA13050",
       "app_ver": "01.03",
       "descricao": "Textos, vídeos e placas do cenário em português, com vozes em inglês. Revisada em 23/12: dicas com o botão certo do PS4 e vídeos extras traduzidos. Deixe o PS4 em espanhol. Ainda não testada no PS4."
-    },
-    {
-      "apelido": "bioshock2-semplacas",
-      "nome": "Plano B: 1.04 sem as placas (só se a 1.03 der problema)",
-      "grupo": "BioShock 2: Legacy Edition",
-      "passo": 3,
-      "arquivo": "BioShock2-PTBR-v1-semplacas-0104.pkg",
-      "id": "1duPFfe1GxXpIufzq9kIfFXV9SQXhllVK",
-      "tamanho": "7,5 GB",
-      "estado": "correcao",
-      "capa": "",
-      "cusa": "CUSA13050",
-      "app_ver": "01.04",
-      "descricao": "Igual à 1.03, mas com as placas do cenário em inglês. Use só se as imagens derem problema; instala por cima da 1.03. Ainda não testada no PS4."
     },
     {
       "apelido": "tonydownhill",
