@@ -214,6 +214,116 @@
       "cusa": "CUSA17419",
       "descricao": "Textos, menus, imagens e telas de ajuda em português + atualização 1.01 inteira. No jogo, deixe o idioma em English, com voz em inglês ou japonês. Ainda não testada no PS4."
     },
+    {
+      "apelido": "persona5-dlc1",
+      "nome": "DLC Pacote Clássico (Legacy)",
+      "grupo": "Persona 5 Royal",
+      "passo": 3,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-PacoteClassico.pkg",
+      "id": "1cAvZSGDOIs2RNlyRqR5B_nAF0PL7mOTA",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc2",
+      "nome": "DLC Pacote de Batalha",
+      "grupo": "Persona 5 Royal",
+      "passo": 4,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-PacoteBatalha.pkg",
+      "id": "1uimS-U8cTPGNXThnVlTk_Uhgqt0-rBmU",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc3",
+      "nome": "DLC Pacote de Personas",
+      "grupo": "Persona 5 Royal",
+      "passo": 5,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-PacotePersonas.pkg",
+      "id": "1Q4xB9o-iYBO6UYZgN7f7kfQsVbx-XlOw",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc4",
+      "nome": "DLC Trajes da Kasumi",
+      "grupo": "Persona 5 Royal",
+      "passo": 6,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesKasumi.pkg",
+      "id": "1mJvDkKzdAwV2qlbd_FYJM-eqki_lebc5",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc5",
+      "nome": "DLC Trajes e músicas: Persona 5 Dancing",
+      "grupo": "Persona 5 Royal",
+      "passo": 7,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesP5D.pkg",
+      "id": "1eANSbwnboays2AOcxNS_qBSPPZbGf3Vq",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc6",
+      "nome": "DLC Trajes e músicas: Sala de Veludo",
+      "grupo": "Persona 5 Royal",
+      "passo": 8,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesVeludo.pkg",
+      "id": "1emzYUUhbFI4L07Ivu-Jp8vql_Bs-9aeL",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc7",
+      "nome": "DLC Trajes e músicas: Featherman",
+      "grupo": "Persona 5 Royal",
+      "passo": 9,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesFeatherman.pkg",
+      "id": "1csDcsCsjMDAtBxcswg1oy1i-kFPGmUXw",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc8",
+      "nome": "DLC Trajes e músicas: Strange Journey Redux",
+      "grupo": "Persona 5 Royal",
+      "passo": 10,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesSJR.pkg",
+      "id": "12pn3i5jCLpuz_BoAMWf_I3kVdyZ89MbC",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc9",
+      "nome": "DLC Trajes: Agasalhos",
+      "grupo": "Persona 5 Royal",
+      "passo": 11,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesAgasalhos.pkg",
+      "id": "1SIaDcdDGYtK4KWOe0JTdTy8BikfnPOV_",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "persona5-dlc10",
+      "nome": "DLC Trajes e músicas: Persona Q2",
+      "grupo": "Persona 5 Royal",
+      "passo": 12,
+      "arquivo": "Persona5Royal-CUSA17419-DLC-TrajesPQ2.pkg",
+      "id": "1uMxNE8_GkCgZDBz11wVc80SWlDmY5-OG",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
     {"apelido": "wolfamongus", "nome": "Jogo original (instale primeiro)", "grupo": "The Wolf Among Us", "passo": 1, "arquivo": "The Wolf Among Us [CUSA01009][jogo original 1.00].pkg", "id": "1NJVroOu2stUPhaOR7_i1Zc7P9pxqhYzM", "tamanho": "4,7 GB", "estado": "pronto", "capa": "", "title_id": "CUSA01009", "content_id": "EP2026-CUSA01009_00-TWAU00000000GAME", "descricao": "Jogo original, com os 5 episódios. A tradução vem na Atualização 01.01 PT-BR, que você instala depois."},
     {"apelido": "wolfamongus-update", "nome": "Atualização 01.01 PT-BR (depois do jogo)", "grupo": "The Wolf Among Us", "passo": 2, "arquivo": "The Wolf Among Us [CUSA01009][PT-BR v3][atualizacao 01.01].pkg", "id": "1IfjCmRYPBqmgV7ovlZ92uFSjwgi17FR6", "tamanho": "243 MB", "estado": "correcao", "capa": "", "cusa": "CUSA01009", "app_ver": "01.01", "descricao": "Textos, legendas e imagens em português (ficam no lugar do inglês), com vozes em inglês. 5 episódios. Ainda não testada no PS4."},
     {
