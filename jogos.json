@@ -44,7 +44,7 @@
       "capa": "",
       "title_id": "CUSA42391",
       "content_id": "EP2886-CUSA42391_00-OREGONGAMESIEE00",
-      "descricao": "Jogo original, ainda em inglês. A tradução vem num mod separado, que ainda está sendo terminado. Espere o mod para jogar."
+      "descricao": "Jogo original, ainda em inglês. A tradução vem no mod: instale depois do jogo e da DLC."
     },
     {
       "apelido": "highonlife-dlc1",
@@ -995,7 +995,19 @@
     {"apelido": "planetfall-mod-v1", "nome": "Mod v2: textos, mapa e cartazes (depois da atualização 1.29)", "grupo": "Age of Wonders: Planetfall", "passo": 3, "cusa": "CUSA13236", "arquivo": "Planetfall [CUSA13236][mod AFR v2][textos, mapa e cartazes].tar", "id": "1Kilc04S6SaHpaOHIoLf0lovOQDwzixRy", "tamanho": "502 MB", "capa": "", "descricao": "Corrige textos que podiam aparecer em espanhol e põe em português o mapa da campanha, os cartazes e os botões que faltavam. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4. Para conferir: no Tomo das Maravilhas, a aba deve dizer «Básico».", "_anterior": "v1 = 1sALd5t7TXVzxwGYFg_RGNh4k8PKN6mB_"},
     {"apelido": "dragonsdogma-mod-v2", "nome": "Mod v3: falas, créditos e textos (instale depois do jogo)", "grupo": "Dragon's Dogma", "passo": 2, "cusa": "CUSA07340", "arquivo": "Dragons Dogma [CUSA07340][mod AFR v3][falas, textos e creditos].tar", "id": "1-6CkrVek3DSFCG28BqovnzcvQyjvgwbB", "tamanho": "6,3 GB", "capa": "", "descricao": "Necessário para as falas em português: corrige o arquivo principal de textos do jogo. Traz também créditos finais, manual e abertura. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4.", "_anterior": "v2 = 18o03QYbk5ObBGkX_VQLR2P8N_s3HRiwD"},
     {"apelido": "masseffect-mod", "nome": "Mod 1: placas e menus em português (completo)", "grupo": "Mass Effect Legendary Edition", "passo": 3, "cusa": "CUSA19515", "arquivo": "Mass Effect [CUSA19515][mod AFR v2 sobre a 01.05][placas PT-BR completas].tar", "id": "19WNYP6N-EUJB2e8hE644YIZpymKgVcpG", "tamanho": "16,8 GB", "capa": "", "descricao": "Todas as placas, telões e menus em português, com as 190 placas novas. Instale DEPOIS do jogo e da Correção 01.05 e ANTES do Mod 2. Ainda não testado no PS4."},
-    {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos e painéis em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_textos_videos_e_paineis_PTBR_v6_instalar_por_ultimo.tar", "id": "1xJOVuH7npUNtyxcf6jMM5vuhZROVqYN1", "tamanho": "2,2 GB", "capa": "", "descricao": "Versão 6: traduz 1.207 textos do Mass Effect 1 que estavam em inglês (Presidium, embaixadas e cenas do começo e do final). Traz também os vídeos, telões e painéis da versão 5. Instale por ÚLTIMO, depois do Mod 1, por cima da versão anterior. Os textos novos ainda não foram vistos no PS4."}
+    {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos e painéis em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_textos_videos_e_paineis_PTBR_v6_instalar_por_ultimo.tar", "id": "1xJOVuH7npUNtyxcf6jMM5vuhZROVqYN1", "tamanho": "2,2 GB", "capa": "", "descricao": "Versão 6: traduz 1.207 textos do Mass Effect 1 que estavam em inglês (Presidium, embaixadas e cenas do começo e do final). Traz também os vídeos, telões e painéis da versão 5. Instale por ÚLTIMO, depois do Mod 1, por cima da versão anterior. Os textos novos ainda não foram vistos no PS4."},
+    {
+      "apelido": "highonlife-mod",
+      "nome": "Tradução PT-BR (depois do jogo e da DLC)",
+      "grupo": "High on Life",
+      "passo": 3,
+      "cusa": "CUSA42391",
+      "arquivo": "HighOnLife_PTBR_v3.tar",
+      "id": "1Vl3T9j2voa_a-sdYCP5GaqVjOOzNmYcA",
+      "tamanho": "1,0 GB",
+      "capa": "",
+      "descricao": "Versão 3: textos, menus, placas e legendas em português, inclusive nos comerciais e nos filmes inteiros que passam na TV. Instale por último, depois do jogo e da DLC. Ainda não testada no PS4."
+    }
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
   "plugins": [
