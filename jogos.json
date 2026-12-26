@@ -2,6 +2,23 @@
   "ponte": "http://ponte-ps4.volley-sync.workers.dev",
   "jogos": [
     {
+      "apelido": "xcom2",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "XCOM 2",
+      "passo": 1,
+      "arquivo": "xcom2_base.pkg",
+      "local": {
+        "tam": 20330971136,
+        "md5": "aff53bc7964f20b4913e8c7ab353533d"
+      },
+      "tamanho": "20,3 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA04552",
+      "content_id": "UP1001-CUSA04552_00-XCOM200000000000",
+      "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.07 PT-BR, que você instala depois."
+    },
+    {
       "apelido": "deadpool", "app_ver": "01.04",
       "nome": "Deadpool",
       "grupo": "Deadpool",
