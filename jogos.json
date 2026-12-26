@@ -19,6 +19,34 @@
       "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.07 PT-BR, que você instala depois."
     },
     {
+      "apelido": "xcom2-dlc1",
+      "nome": "DLC Guerreiros da Resistência",
+      "grupo": "XCOM 2",
+      "passo": 2,
+      "arquivo": "xcom2_dlc1.pkg",
+      "local": {
+        "tam": 126681088,
+        "md5": "a2e00ef10f818740a2b5bbf3de3d4c33"
+      },
+      "tamanho": "0,1 GB",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
+      "apelido": "xcom2-dlc2",
+      "nome": "DLC Filhos da Anarquia",
+      "grupo": "XCOM 2",
+      "passo": 3,
+      "arquivo": "xcom2_dlc2.pkg",
+      "local": {
+        "tam": 173801472,
+        "md5": "8f3d9abf586e7dc77f4c1eceebb65d57"
+      },
+      "tamanho": "0,2 GB",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
       "apelido": "deadpool", "app_ver": "01.04",
       "nome": "Deadpool",
       "grupo": "Deadpool",
