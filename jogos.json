@@ -360,14 +360,15 @@
       "nome": "Tony Hawk's Downhill Jam",
       "grupo": "Tony Hawk's Downhill Jam",
       "passo": 1,
-      "arquivo": "TonyDownhillJam-PTBR-v3.pkg",
-      "id": "1HzshCMgzx5GTHOyDxhPyvU42_Je3LI3g",
+      "arquivo": "TonyDownhillJam-PTBR-v4.pkg",
+      "id": "1-qkI7Z0zXHUkTZwbS0E0bqddGX1FVfK9",
       "tamanho": "2,5 GB",
       "estado": "pronto",
       "capa": "",
       "title_id": "SLUS21456",
       "content_id": "UP9000-SLUS21456_00-SLUS214560000001",
-      "descricao": "Jogo de PS2 em português, limitado a 60 FPS. Peças do criar skatista também traduzidas. Vozes originais. Falta testar no PS4. É o jogo completo: exclua o antigo antes de instalar, sem mexer nos dados salvos."
+      "descricao": "Jogo de PS2 em português, limitado a 60 FPS. A versão 4 traz a abertura, os créditos e mais 3 vídeos em português, a tela de controles e 76 textos que faltavam. Vozes originais. Falta testar no PS4. É o jogo completo: exclua o antigo antes de instalar, sem mexer nos dados salvos.",
+      "_anterior": "v3 = 1HzshCMgzx5GTHOyDxhPyvU42_Je3LI3g"
     },
     {
       "apelido": "masseffect",
