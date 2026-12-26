@@ -924,15 +924,15 @@
   "mods": [
     {
       "apelido": "deadpool-mod",
-      "nome": "Mod de tradução v4.3 (legenda do Cable)",
+      "nome": "Mod de tradução v4.5 (placas e falas)",
       "grupo": "Deadpool",
       "passo": 9,
       "cusa": "CUSA03528",
-      "arquivo": "Deadpool [CUSA03528][PT-BR v4.3 legenda do Cable][mod AFR].tar",
-      "id": "1JjIRvt1QfJynv4CpfUER_uPMDtWNcSRe",
+      "arquivo": "Deadpool [CUSA03528][PT-BR v4.5 placas e falas][mod AFR].tar",
+      "id": "1LLLKk3bYwC7QL340YicXGzrjOzEX-I77",
       "tamanho": "2,5 GB",
       "capa": "",
-      "_anterior": "v4.2 = 1Ci0YV6AJp8OgpmLrzo7ZoVcIw0BP39wK (legenda grande, sem o fim da música do Cable); v4 = 1_PycO0ZAMiPycFiXBhxUkZ0laDWRQdz3 — voltar para um deles se a v4.3 der problema. v4.3 = v4.2 + 1 arquivo (DFMV_D04_WhoisCable.txt, 285 bytes): o Codex baixa só ele"
+      "_anterior": "v4.3 = 1JjIRvt1QfJynv4CpfUER_uPMDtWNcSRe e v4.4 = 1cmo6CeTHsjpBU_TjGFeUWM5u4-if46ZM: voltar para um deles se a v4.5 der problema"
     },
     {
       "apelido": "elden-legado",
