@@ -19,30 +19,16 @@
       "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.07 PT-BR, que você instala depois."
     },
     {
-      "apelido": "xcom2-dlc3",
-      "nome": "DLC Caçadores de Alienígenas",
+      "apelido": "xcom2-wotc1",
+      "nome": "DLC War of the Chosen, parte 1",
       "grupo": "XCOM 2",
       "passo": 2,
-      "arquivo": "xcom2_dlc3.pkg",
+      "arquivo": "xcom2_wotc1.pkg",
       "local": {
-        "tam": 1047396352,
-        "md5": "6dfeff6958a0cbf029b39d7fbee80931"
+        "tam": 24117968896,
+        "md5": "d723b0bd2ba6ec85fe8314b94d20f71d"
       },
-      "tamanho": "1,0 GB",
-      "estado": "dlc",
-      "capa": ""
-    },
-    {
-      "apelido": "xcom2-dlc4",
-      "nome": "DLC O Último Presente de Shen",
-      "grupo": "XCOM 2",
-      "passo": 3,
-      "arquivo": "xcom2_dlc4.pkg",
-      "local": {
-        "tam": 1103364096,
-        "md5": "a3ce74f806d2f38728fb5c6ca657398c"
-      },
-      "tamanho": "1,1 GB",
+      "tamanho": "24,1 GB",
       "estado": "dlc",
       "capa": ""
     },
