@@ -33,6 +33,31 @@
       "descricao": "Tradução em português + atualização 1.06 inteira. Instale por último, depois do jogo, das 4 DLCs e das 2 partes de War of the Chosen. As legendas vêm do inglês, trocado pelo português. Alguns telejornais nos vídeos ainda têm letreiros em inglês. Ainda não testada no PS4."
     },
     {
+      "apelido": "highonlife",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "High on Life",
+      "passo": 1,
+      "arquivo": "HighOnLife-CUSA42391.pkg",
+      "id": "1efF-Dw-CsFO3fNunRYJ7r8mthDdHpqgr",
+      "tamanho": "29,6 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA42391",
+      "content_id": "EP2886-CUSA42391_00-OREGONGAMESIEE00",
+      "descricao": "Jogo original, ainda em inglês. A tradução vem num mod separado, que ainda está sendo terminado. Espere o mod para jogar."
+    },
+    {
+      "apelido": "highonlife-dlc1",
+      "nome": "DLC High on Knife",
+      "grupo": "High on Life",
+      "passo": 2,
+      "arquivo": "HighOnLife-CUSA42391-DLC.pkg",
+      "id": "1nLB0ByiN7wAqsxsp7qLRld7JK1OpTKS0",
+      "tamanho": "pequeno",
+      "estado": "dlc",
+      "capa": ""
+    },
+    {
       "apelido": "deadpool", "app_ver": "01.04",
       "nome": "Deadpool",
       "grupo": "Deadpool",
