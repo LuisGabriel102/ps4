@@ -19,16 +19,16 @@
       "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.07 PT-BR, que você instala depois."
     },
     {
-      "apelido": "xcom2-wotc1",
-      "nome": "DLC War of the Chosen, parte 1",
+      "apelido": "xcom2-wotc2",
+      "nome": "DLC War of the Chosen, parte 2",
       "grupo": "XCOM 2",
       "passo": 2,
-      "arquivo": "xcom2_wotc1.pkg",
+      "arquivo": "xcom2_wotc2.pkg",
       "local": {
-        "tam": 24117968896,
-        "md5": "d723b0bd2ba6ec85fe8314b94d20f71d"
+        "tam": 23028498432,
+        "md5": "b9d7d2ee5741d26b9c63ac3f48969e85"
       },
-      "tamanho": "24,1 GB",
+      "tamanho": "23,0 GB",
       "estado": "dlc",
       "capa": ""
     },
