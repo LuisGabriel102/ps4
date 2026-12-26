@@ -501,20 +501,7 @@
       "content_id": "HP3279-CUSA47999_00-GAME000TSUKIHIME",
       "descricao": "Jogo original. A tradução vem na Atualização 1.03 PT-BR, que você instala depois."
     },
-    {
-      "apelido": "tsukihime-update",
-      "nome": "Atualização 1.03 PT-BR (depois do jogo)",
-      "grupo": "Tsukihime: A piece of blue glass moon",
-      "passo": 2,
-      "arquivo": "Tsukihime-PTBR-v1-0103.pkg",
-      "id": "1x6wsDAo6ESgf-3kQwxmWG-MSsN7evoVM",
-      "tamanho": "2,2 GB",
-      "estado": "correcao",
-      "capa": "",
-      "app_ver": "01.03",
-      "cusa": "CUSA47999",
-      "descricao": "Tradução em português (base do grupo de fãs Fate Café, completada) + atualização 1.01 inteira. No jogo, escolha o idioma English. Ainda não testada no PS4."
-    },
+    {"apelido": "tsukihime-update", "nome": "Atualização 1.04 PT-BR (depois do jogo)", "grupo": "Tsukihime: A piece of blue glass moon", "passo": 2, "arquivo": "Tsukihime-PTBR-v13-0104.pkg", "id": "1I2QogsoR3XyH7qvonmQCf1HBEzQxtLm_", "tamanho": "2,3 GB", "estado": "correcao", "capa": "", "app_ver": "01.04", "cusa": "CUSA47999", "descricao": "Telas de início em português, legendas do prólogo refeitas, 221 textos de menu e 79 linhas da história corrigidos, e nomes iguais no jogo todo. Tradução com base no grupo de fãs Fate Café, completada por nós. No jogo, escolha o idioma English. Ainda não testada no PS4. Não use mais o mod v1.2: as correções dele já estão aqui. Para trocar a versão antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta atualização."},
     {
       "apelido": "elden",
       "title_id": "CUSA18723",
@@ -950,7 +937,6 @@
     {"apelido": "bioshock1-mod-v3", "nome": "Legendas maiores, vídeos e placas (depois da atualização 1.05)", "grupo": "BioShock: Legacy Edition", "passo": 3, "cusa": "CUSA13049", "arquivo": "BioShock 1 [CUSA13049][mod AFR v4.1][legendas em todos os videos com fala].tar", "id": "14i0JM_nNyQfArPbJ8gc0UQSUk7O1bAr1", "tamanho": "2,6 GB", "capa": "", "descricao": "Legendas maiores, legenda em português gravada nos vídeos e placas do cenário refeitas. Vale depois de fechar e abrir o jogo. O jogo foi aprovado no PS4 em 24/12; quatro vídeos corrigidos depois ainda não foram revistos nele."},
     {"apelido": "planetfall-mod-v1", "nome": "Mod: 60 textos e 8 imagens (depois da atualização 1.29)", "grupo": "Age of Wonders: Planetfall", "passo": 3, "cusa": "CUSA13236", "arquivo": "Planetfall [CUSA13236][mod AFR v1][60 textos e 8 imagens].tar", "id": "1sALd5t7TXVzxwGYFg_RGNh4k8PKN6mB_", "tamanho": "196 MB", "capa": "", "descricao": "Encurta textos dos menus e troca imagens que tinham inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4. Para conferir: no Tomo das Maravilhas, a aba deve dizer «Básico»."},
     {"apelido": "dragonsdogma-mod-v2", "nome": "Mod v2: textos melhores, manual e abertura", "grupo": "Dragon's Dogma", "passo": 2, "cusa": "CUSA07340", "arquivo": "Dragons Dogma [CUSA07340][mod AFR v2][textos, manual e abertura].tar", "id": "18o03QYbk5ObBGkX_VQLR2P8N_s3HRiwD", "tamanho": "5,7 GB", "capa": "", "descricao": "Melhora 2.700 textos, troca o inglês das fotos do manual e da frase da abertura. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4. Para conferir: Novo Jogo começa com «E incontáveis vidas se passam...»."},
-    {"apelido": "tsukihime-mod-v12", "nome": "Mod v1.2: 3 falas encurtadas (depois da atualização 1.03)", "grupo": "Tsukihime: A piece of blue glass moon", "passo": 3, "cusa": "CUSA47999", "arquivo": "Tsukihime [CUSA47999][mod AFR v1.2][3 falas encurtadas].tar", "id": "1_o13vg3NLNcB1KrfJ2rUPpQtABi-82Vu", "tamanho": "13 MB", "capa": "", "descricao": "Encurta 3 falas que podiam não caber na caixa de texto. Vale depois de fechar e abrir o jogo. Ainda não testada no PS4."},
     {"apelido": "masseffect-mod", "nome": "Mod 1: placas e menus em português (completo)", "grupo": "Mass Effect Legendary Edition", "passo": 3, "cusa": "CUSA19515", "arquivo": "Mass Effect [CUSA19515][mod AFR v2 sobre a 01.05][placas PT-BR completas].tar", "id": "19WNYP6N-EUJB2e8hE644YIZpymKgVcpG", "tamanho": "16,8 GB", "capa": "", "descricao": "Todas as placas, telões e menus em português, com as 190 placas novas. Instale DEPOIS do jogo e da Correção 01.05 e ANTES do Mod 2. Ainda não testado no PS4."},
     {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos e painéis em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_textos_videos_e_paineis_PTBR_v6_instalar_por_ultimo.tar", "id": "1xJOVuH7npUNtyxcf6jMM5vuhZROVqYN1", "tamanho": "2,2 GB", "capa": "", "descricao": "Versão 6: traduz 1.207 textos do Mass Effect 1 que estavam em inglês (Presidium, embaixadas e cenas do começo e do final). Traz também os vídeos, telões e painéis da versão 5. Instale por ÚLTIMO, depois do Mod 1, por cima da versão anterior. Os textos novos ainda não foram vistos no PS4."}
   ],
