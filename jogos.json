@@ -58,6 +58,33 @@
       "capa": ""
     },
     {
+      "apelido": "skyrim",
+      "nome": "Jogo original (instale primeiro)",
+      "grupo": "Skyrim",
+      "passo": 1,
+      "arquivo": "Skyrim-CUSA05486-base.pkg",
+      "id": "1cWGZkvCLycNuuF1y_pccazs-ImpKhbgL",
+      "tamanho": "31,9 GB",
+      "estado": "pronto",
+      "capa": "",
+      "title_id": "CUSA05486",
+      "descricao": "Jogo original, ainda em inglês. A tradução e a dublagem em português estão sendo preparadas. Espere por elas para jogar."
+    },
+    {
+      "apelido": "skyrim-update",
+      "nome": "Atualização oficial 1.30 (depois do jogo)",
+      "grupo": "Skyrim",
+      "passo": 2,
+      "arquivo": "Skyrim-CUSA05486-0130.pkg",
+      "id": "1Ad_0rLVhDZe6BnojhoTsutmhwdPfc3Yv",
+      "tamanho": "14,5 GB",
+      "estado": "correcao",
+      "capa": "",
+      "cusa": "CUSA05486",
+      "app_ver": "01.30",
+      "descricao": "Atualização oficial do jogo, ainda em inglês. A nossa tradução precisa dela."
+    },
+    {
       "apelido": "deadpool", "app_ver": "01.04",
       "nome": "Deadpool",
       "grupo": "Deadpool",
