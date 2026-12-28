@@ -68,7 +68,7 @@
       "estado": "pronto",
       "capa": "",
       "title_id": "CUSA05486",
-      "descricao": "Jogo original, ainda em inglês. A tradução e a dublagem em português estão sendo preparadas. Espere por elas para jogar."
+      "descricao": "Jogo original em inglês. O português vem nas 5 partes do mod: instale depois do jogo e da atualização 1.30."
     },
     {
       "apelido": "skyrim-update",
@@ -82,7 +82,7 @@
       "capa": "",
       "cusa": "CUSA05486",
       "app_ver": "01.30",
-      "descricao": "Atualização oficial do jogo, ainda em inglês. A nossa tradução precisa dela."
+      "descricao": "Atualização oficial do jogo, em inglês. A nossa tradução precisa dela."
     },
     {
       "apelido": "deadpool", "descricao": "Ligue as LEGENDAS nas opções do jogo: elas vêm desligadas.", "app_ver": "01.04",
@@ -1034,6 +1034,66 @@
       "tamanho": "1,0 GB",
       "capa": "",
       "descricao": "Versão 3: textos, menus, placas e legendas em português, inclusive nos comerciais e nos filmes inteiros que passam na TV. Instale por último, depois do jogo e da DLC. Ainda não testada no PS4."
+    },
+    {
+      "apelido": "skyrim-mod-1",
+      "nome": "Parte 1: textos e menus",
+      "grupo": "Skyrim",
+      "passo": 3,
+      "cusa": "CUSA05486",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v1][mod AFR sobre a 1.30] - parte 1 textos e menu.tar",
+      "id": "1bpNwWWC8lxqEogjwJihvxBM-Nu3ldvF-",
+      "tamanho": "126 MB",
+      "capa": "",
+      "descricao": "Textos do jogo e das expansões, menus, créditos e diário em português. Precisa do jogo e da atualização 1.30."
+    },
+    {
+      "apelido": "skyrim-mod-2",
+      "nome": "Parte 2: Creation Club",
+      "grupo": "Skyrim",
+      "passo": 4,
+      "cusa": "CUSA05486",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v1][mod AFR sobre a 1.30] - parte 2 Creation Club.tar",
+      "id": "1cwX4f6zOttBVJqewr1fRT0etStfmAECj",
+      "tamanho": "1,6 GB",
+      "capa": "",
+      "descricao": "Pesca, Santos e Sedutores e Curiosidades em português."
+    },
+    {
+      "apelido": "skyrim-mod-3",
+      "nome": "Parte 3: placas",
+      "grupo": "Skyrim",
+      "passo": 5,
+      "cusa": "CUSA05486",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v1][mod AFR sobre a 1.30] - parte 3 placas.tar",
+      "id": "1U6iHCk7hpKykd5HLnJEkBEDLND_h1xw8",
+      "tamanho": "2,1 GB",
+      "capa": "",
+      "descricao": "Placas de lojas, tavernas e cidades redesenhadas em português."
+    },
+    {
+      "apelido": "skyrim-mod-4",
+      "nome": "Parte 4: placas de Solitude, Markarth e Riften",
+      "grupo": "Skyrim",
+      "passo": 6,
+      "cusa": "CUSA05486",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v1][mod AFR sobre a 1.30] - parte 4 placas de Solitude, Markarth e Riften.tar",
+      "id": "1DVfpiubbacddUu4Sy9pR0kvrR1wM58t8",
+      "tamanho": "5,1 GB",
+      "capa": "",
+      "descricao": "Mais placas em português e os nomes do pacote de recursos do jogo."
+    },
+    {
+      "apelido": "skyrim-mod-5",
+      "nome": "Parte 5: vozes em português (instale por ÚLTIMO)",
+      "grupo": "Skyrim",
+      "passo": 7,
+      "cusa": "CUSA05486",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v1][mod AFR sobre a 1.30] - parte 5 vozes v2.tar",
+      "id": "1dq4jTH_rBb1nBttK4qkicnBZj9KGFKTe",
+      "tamanho": "3,0 GB",
+      "capa": "",
+      "descricao": "Dublagem de fãs (DovahBR e «Áudios Limpos», Nexus 174001) convertida para o PS4. Tem de ser a última das 5 partes. Cerca de 1 em cada 10 falas continua em inglês. Ligue as legendas nas Configurações do jogo. Ainda não testada no PS4."
     }
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
