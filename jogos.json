@@ -30,7 +30,7 @@
       "capa": "",
       "cusa": "CUSA04552",
       "app_ver": "01.07",
-      "descricao": "Tradução em português + atualização 1.06 inteira. Instale por último, depois do jogo, das 4 DLCs e das 2 partes de War of the Chosen. As legendas vêm do inglês, trocado pelo português. Alguns telejornais nos vídeos ainda têm letreiros em inglês. Ainda não testada no PS4. Ligue as LEGENDAS em OPÇÕES, INTERFACE, Mostrar legendas: elas vêm desligadas."
+      "descricao": "Ligue as LEGENDAS em OPÇÕES, INTERFACE, Mostrar legendas: elas vêm desligadas. Tradução + atualização 1.06 inteira. Instale por último, depois do jogo, das 4 DLCs e das 2 partes de War of the Chosen. Há letreiros em inglês em alguns vídeos."
     },
     {
       "apelido": "highonlife",
@@ -169,7 +169,7 @@
       "capa": "",
       "title_id": "SLUS21351",
       "content_id": "UP9000-SLUS21351_00-SLUS213510000001",
-      "descricao": "O rádio da polícia que saía em espanhol foi trocado por falas em português, e vídeos e textos que faltavam foram corrigidos. Mantém os ajustes contra quedas de FPS da versão 6. Algumas falas curtas do rádio ainda precisam ser ouvidas no jogo. R2 acelera, L2 freia, X é nitro e quadrado é freio de mão (Tipo de Controle 1). É o jogo completo: exclua o antigo antes de instalar, sem mexer nos dados salvos."
+      "descricao": "Jogo completo: exclua o antigo antes, sem mexer nos dados salvos. Rádio da polícia, vídeos e textos corrigidos em português. R2 acelera, L2 freia, X é nitro e quadrado é freio de mão (Tipo de Controle 1)."
     },
     {
       "apelido": "metro2033",
@@ -197,7 +197,7 @@
       "capa": "",
       "cusa": "CUSA00591",
       "app_ver": "01.05",
-      "descricao": "Versão 4: placas, cartazes e os mapas de carregamento que ainda estavam em inglês agora em português, e legendas rápidas encurtadas. No menu de idiomas, deixe os textos em PORTUGUÊS (fica no lugar do espanhol) e as vozes em inglês. Ligue as LEGENDAS nas opções do jogo: elas vêm desligadas. Já traz a última atualização oficial. A versão 1 foi aprovada no PS4 em 23/12; a versão 4 ainda não foi testada. Para trocar a versão antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta atualização."
+      "descricao": "Ligue as LEGENDAS nas opções: elas vêm desligadas. Idioma dos textos: PORTUGUÊS; vozes: inglês. Versão 4, ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."
     },
     {
       "apelido": "metrolastlight",
@@ -225,7 +225,7 @@
       "capa": "",
       "cusa": "CUSA00592",
       "app_ver": "01.04",
-      "descricao": "Versão 4: placas, cartazes e os mapas de carregamento que ainda estavam em inglês agora em português, e legendas rápidas encurtadas. O vídeo de abertura também teve a placa traduzida. No menu de idiomas, deixe os textos em PORTUGUÊS (fica no lugar do espanhol) e as vozes em inglês. Ligue as LEGENDAS nas opções do jogo: elas vêm desligadas. Já traz a última atualização oficial. Ainda não testada no PS4. Para trocar a versão antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta atualização."
+      "descricao": "Ligue as LEGENDAS nas opções: elas vêm desligadas. Idioma dos textos: PORTUGUÊS; vozes: inglês. Versão 4, ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."
     },
     {
       "apelido": "bioshock1",
@@ -267,7 +267,7 @@
       "capa": "capas/catherine.png",
       "title_id": "CUSA15036",
       "content_id": "EP0177-CUSA15036_00-CATHERINEFBEU009",
-      "descricao": "Jogo completo em um pacote só. Textos, legendas, imagens e vídeos em português, no lugar do inglês, com vozes em inglês ou japonês. Deixe o PS4 em português ou inglês. Ainda não testado no PS4. Antes de começar, confira nas opções se LEGENDAS está ligado."
+      "descricao": "Confira nas opções se LEGENDAS está ligado. Jogo completo em um pacote só, com textos, legendas, imagens e vídeos em português. Deixe o PS4 em português ou inglês. Ainda não testado no PS4."
     },
     {
       "apelido": "persona5",
@@ -408,7 +408,7 @@
       "capa": ""
     },
     {"apelido": "wolfamongus", "nome": "Jogo original (instale primeiro)", "grupo": "The Wolf Among Us", "passo": 1, "arquivo": "The Wolf Among Us [CUSA01009][jogo original 1.00].pkg", "id": "1NJVroOu2stUPhaOR7_i1Zc7P9pxqhYzM", "tamanho": "4,7 GB", "estado": "pronto", "capa": "", "title_id": "CUSA01009", "content_id": "EP2026-CUSA01009_00-TWAU00000000GAME", "descricao": "Jogo original, com os 5 episódios. A tradução vem na Atualização 01.01 PT-BR, que você instala depois."},
-    {"apelido": "wolfamongus-update", "nome": "Atualização 01.02 PT-BR (depois do jogo)", "grupo": "The Wolf Among Us", "passo": 2, "arquivo": "The Wolf Among Us [CUSA01009][PT-BR v4][atualizacao 01.02].pkg", "id": "1wNRKgCC0lCu2ddrI3V4nd6iFDgnIpmcC", "tamanho": "248 MB", "estado": "correcao", "capa": "", "cusa": "CUSA01009", "app_ver": "01.02", "descricao": "Versão 4: o resumo das suas escolhas, no fim de cada episódio, agora está em português; 161 falas corrigidas e mais placas e etiquetas traduzidas. O português entra no lugar do inglês. Ainda não testada no PS4. Para trocar a versão antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta atualização. Antes de começar, confira nas opções se MOSTRAR LEGENDAS está ligado."},
+    {"apelido": "wolfamongus-update", "nome": "Atualização 01.02 PT-BR (depois do jogo)", "grupo": "The Wolf Among Us", "passo": 2, "arquivo": "The Wolf Among Us [CUSA01009][PT-BR v4][atualizacao 01.02].pkg", "id": "1wNRKgCC0lCu2ddrI3V4nd6iFDgnIpmcC", "tamanho": "248 MB", "estado": "correcao", "capa": "", "cusa": "CUSA01009", "app_ver": "01.02", "descricao": "Confira nas opções se MOSTRAR LEGENDAS está ligado. Versão 4: o português entra no lugar do inglês. Ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."},
     {
       "apelido": "bioshock2",
       "nome": "Jogo original (instale primeiro)",
@@ -450,7 +450,7 @@
       "capa": "",
       "title_id": "SLUS21456",
       "content_id": "UP9000-SLUS21456_00-SLUS214560000001",
-      "descricao": "Jogo de PS2 em português, limitado a 60 FPS. A versão 4 traz a abertura, os créditos e mais 3 vídeos em português, a tela de controles e 76 textos que faltavam. Vozes originais. Falta testar no PS4. É o jogo completo: exclua o antigo antes de instalar, sem mexer nos dados salvos.",
+      "descricao": "Jogo de PS2 em português, limitado a 60 FPS, com vozes originais. Jogo completo: exclua o antigo antes de instalar, sem mexer nos dados salvos. Versão 4, falta testar no PS4.",
       "_anterior": "v3 = 1HzshCMgzx5GTHOyDxhPyvU42_Je3LI3g"
     },
     {
@@ -585,7 +585,7 @@
       "content_id": "HP3279-CUSA47999_00-GAME000TSUKIHIME",
       "descricao": "Jogo original. A tradução vem na Atualização 1.03 PT-BR, que você instala depois."
     },
-    {"apelido": "tsukihime-update", "nome": "Atualização 1.04 PT-BR (depois do jogo)", "grupo": "Tsukihime: A piece of blue glass moon", "passo": 2, "arquivo": "Tsukihime-PTBR-v13-0104.pkg", "id": "1I2QogsoR3XyH7qvonmQCf1HBEzQxtLm_", "tamanho": "2,3 GB", "estado": "correcao", "capa": "", "app_ver": "01.04", "cusa": "CUSA47999", "descricao": "Telas de início em português, legendas do prólogo refeitas, 221 textos de menu e 79 linhas da história corrigidos, e nomes iguais no jogo todo. Tradução com base no grupo de fãs Fate Café, completada por nós. No jogo, escolha o idioma English. Ainda não testada no PS4. Não use mais o mod v1.2: as correções dele já estão aqui. Para trocar a versão antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta atualização."},
+    {"apelido": "tsukihime-update", "nome": "Atualização 1.04 PT-BR (depois do jogo)", "grupo": "Tsukihime: A piece of blue glass moon", "passo": 2, "arquivo": "Tsukihime-PTBR-v13-0104.pkg", "id": "1I2QogsoR3XyH7qvonmQCf1HBEzQxtLm_", "tamanho": "2,3 GB", "estado": "correcao", "capa": "", "app_ver": "01.04", "cusa": "CUSA47999", "descricao": "No jogo, escolha o idioma English. Base do grupo de fãs Fate Café, completada por nós. Não use mais o mod v1.2. Ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."},
     {
       "apelido": "elden",
       "title_id": "CUSA18723",
@@ -1019,10 +1019,10 @@
     },
     {"apelido": "bioshock2-mod-v1", "nome": "Legendas maiores, vídeos e placas (depois da atualização 1.03)", "grupo": "BioShock 2: Legacy Edition", "passo": 3, "cusa": "CUSA13050", "arquivo": "BioShock 2 [CUSA13050][mod AFR v1.2][abertura e finais legendados].tar", "id": "1ewDmEYoba24MkCwr54ogWenpeQlUh_U5", "tamanho": "3,5 GB", "capa": "", "descricao": "Legendas maiores, legenda em português gravada nos vídeos, inclusive a abertura e os finais, e placas do cenário refeitas. Vale depois de fechar e abrir o jogo. Abertura aprovada no PS4 em 24/12."},
     {"apelido": "bioshock1-mod-v3", "nome": "Legendas maiores, vídeos e placas (depois da atualização 1.05)", "grupo": "BioShock: Legacy Edition", "passo": 3, "cusa": "CUSA13049", "arquivo": "BioShock 1 [CUSA13049][mod AFR v4.1][legendas em todos os videos com fala].tar", "id": "14i0JM_nNyQfArPbJ8gc0UQSUk7O1bAr1", "tamanho": "2,6 GB", "capa": "", "descricao": "Legendas maiores, legenda em português gravada nos vídeos e placas do cenário refeitas. Vale depois de fechar e abrir o jogo. O jogo foi aprovado no PS4 em 24/12; quatro vídeos corrigidos depois ainda não foram revistos nele."},
-    {"apelido": "planetfall-mod-v1", "nome": "Mod v2: textos, mapa e cartazes (depois da atualização 1.29)", "grupo": "Age of Wonders: Planetfall", "passo": 3, "cusa": "CUSA13236", "arquivo": "Planetfall [CUSA13236][mod AFR v2][textos, mapa e cartazes].tar", "id": "1Kilc04S6SaHpaOHIoLf0lovOQDwzixRy", "tamanho": "502 MB", "capa": "", "descricao": "Corrige textos que podiam aparecer em espanhol e põe em português o mapa da campanha, os cartazes e os botões que faltavam. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4. Para conferir: no Tomo das Maravilhas, a aba deve dizer «Básico».", "_anterior": "v1 = 1sALd5t7TXVzxwGYFg_RGNh4k8PKN6mB_"},
+    {"apelido": "planetfall-mod-v1", "nome": "Mod v2: textos, mapa e cartazes (depois da atualização 1.29)", "grupo": "Age of Wonders: Planetfall", "passo": 3, "cusa": "CUSA13236", "arquivo": "Planetfall [CUSA13236][mod AFR v2][textos, mapa e cartazes].tar", "id": "1Kilc04S6SaHpaOHIoLf0lovOQDwzixRy", "tamanho": "502 MB", "capa": "", "descricao": "Corrige textos que podiam aparecer em espanhol e traduz o mapa da campanha, os cartazes e os botões que faltavam. Vale depois de fechar e abrir o jogo. Para conferir: no Tomo das Maravilhas, a aba deve dizer «Básico».", "_anterior": "v1 = 1sALd5t7TXVzxwGYFg_RGNh4k8PKN6mB_"},
     {"apelido": "dragonsdogma-mod-v2", "nome": "Mod v3: falas, créditos e textos (instale depois do jogo)", "grupo": "Dragon's Dogma", "passo": 2, "cusa": "CUSA07340", "arquivo": "Dragons Dogma [CUSA07340][mod AFR v3][falas, textos e creditos].tar", "id": "1-6CkrVek3DSFCG28BqovnzcvQyjvgwbB", "tamanho": "6,3 GB", "capa": "", "descricao": "Necessário para as falas em português: corrige o arquivo principal de textos do jogo. Traz também créditos finais, manual e abertura. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4.", "_anterior": "v2 = 18o03QYbk5ObBGkX_VQLR2P8N_s3HRiwD"},
     {"apelido": "masseffect-mod", "nome": "Mod 1: placas e menus em português (completo)", "grupo": "Mass Effect Legendary Edition", "passo": 3, "cusa": "CUSA19515", "arquivo": "Mass Effect [CUSA19515][mod AFR v2 sobre a 01.05][placas PT-BR completas].tar", "id": "19WNYP6N-EUJB2e8hE644YIZpymKgVcpG", "tamanho": "16,8 GB", "capa": "", "descricao": "Todas as placas, telões e menus em português, com as 190 placas novas. Instale DEPOIS do jogo e da Correção 01.05 e ANTES do Mod 2. Ainda não testado no PS4."},
-    {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos e painéis em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_textos_videos_e_paineis_PTBR_v6_instalar_por_ultimo.tar", "id": "1xJOVuH7npUNtyxcf6jMM5vuhZROVqYN1", "tamanho": "2,2 GB", "capa": "", "descricao": "Versão 6: traduz 1.207 textos do Mass Effect 1 que estavam em inglês (Presidium, embaixadas e cenas do começo e do final). Traz também os vídeos, telões e painéis da versão 5. Instale por ÚLTIMO, depois do Mod 1, por cima da versão anterior. Os textos novos ainda não foram vistos no PS4."},
+    {"apelido": "masseffect-videos", "nome": "Mod 2: vídeos e painéis em português (instale por último)", "grupo": "Mass Effect Legendary Edition", "passo": 4, "cusa": "CUSA19515", "arquivo": "ME_textos_videos_e_paineis_PTBR_v6_instalar_por_ultimo.tar", "id": "1xJOVuH7npUNtyxcf6jMM5vuhZROVqYN1", "tamanho": "2,2 GB", "capa": "", "descricao": "Instale por ÚLTIMO, depois do Mod 1. Versão 6: traduz 1.207 textos do Mass Effect 1 que estavam em inglês e traz os vídeos, telões e painéis em português. Os textos novos ainda não foram vistos no PS4."},
     {
       "apelido": "highonlife-mod",
       "nome": "Tradução PT-BR (depois do jogo e da DLC)",
@@ -1033,7 +1033,7 @@
       "id": "1Vl3T9j2voa_a-sdYCP5GaqVjOOzNmYcA",
       "tamanho": "1,0 GB",
       "capa": "",
-      "descricao": "Versão 3: textos, menus, placas e legendas em português, inclusive nos comerciais e nos filmes inteiros que passam na TV. Instale por último, depois do jogo e da DLC. Ainda não testada no PS4. Antes de começar, confira nas opções se LEGENDAS está ligado."
+      "descricao": "Confira nas opções se LEGENDAS está ligado. Versão 3: textos, menus, placas e legendas em português, inclusive nos filmes que passam na TV. Instale por último, depois do jogo e da DLC. Ainda não testada no PS4."
     },
     {
       "apelido": "skyrim-mod-1",
