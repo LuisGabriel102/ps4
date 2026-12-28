@@ -183,22 +183,9 @@
       "capa": "",
       "title_id": "CUSA00591",
       "content_id": "EP4062-CUSA00591_00-M33REDUXDIGITAL1",
-      "descricao": "Jogo original. A tradução vem na Atualização 01.05 PT-BR, que você instala depois."
+      "descricao": "Jogo original. A tradução vem na atualização PT-BR, que você instala depois."
     },
-    {
-      "apelido": "metro2033-update",
-      "nome": "Atualização 01.05 PT-BR (depois do jogo)",
-      "grupo": "Metro 2033 Redux",
-      "passo": 2,
-      "arquivo": "Metro2033-PTBR-v4-0105.pkg",
-      "id": "1_IoLPl-vgVi3DjG56AKgiSIjX-ZYaCCN",
-      "tamanho": "2,5 GB",
-      "estado": "correcao",
-      "capa": "",
-      "cusa": "CUSA00591",
-      "app_ver": "01.05",
-      "descricao": "Ligue as LEGENDAS nas opções: elas vêm desligadas. Idioma dos textos: PORTUGUÊS; vozes: inglês. Versão 4, ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."
-    },
+    {"apelido": "metro2033-update", "nome": "Atualização 01.06 PT-BR (depois do jogo)", "grupo": "Metro 2033 Redux", "passo": 2, "arquivo": "Metro 2033 Redux [CUSA00591][PT-BR v5][atualizacao 01.06].pkg", "id": "1gNVde4gYFU5CSJbZ4R_P5oKhIfCSEVPa", "tamanho": "2,5 GB", "estado": "correcao", "capa": "", "cusa": "CUSA00591", "app_ver": "01.06", "descricao": "Ligue as LEGENDAS nas opções: elas vêm desligadas. Textos: PORTUGUÊS; vozes: inglês. Versão 5: todas as falas relidas, ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale de novo."},
     {
       "apelido": "metrolastlight",
       "nome": "Jogo original (instale primeiro)",
