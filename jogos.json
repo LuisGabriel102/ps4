@@ -997,15 +997,15 @@
   "mods": [
     {
       "apelido": "deadpool-mod",
-      "nome": "Mod de tradução v4.5 (placas e falas)",
+      "nome": "Mod de tradução v4.6 (textos relidos)",
       "grupo": "Deadpool",
       "passo": 9,
       "cusa": "CUSA03528",
-      "arquivo": "Deadpool [CUSA03528][PT-BR v4.5 placas e falas][mod AFR].tar",
-      "id": "1LLLKk3bYwC7QL340YicXGzrjOzEX-I77",
+      "arquivo": "Deadpool [CUSA03528][PT-BR v4.6 textos relidos][mod AFR].tar",
+      "id": "1tGDHO8-IpcH8brAIyL9YbnefynN1Oli1",
       "tamanho": "2,5 GB",
       "capa": "",
-      "_anterior": "v4.3 = 1JjIRvt1QfJynv4CpfUER_uPMDtWNcSRe e v4.4 = 1cmo6CeTHsjpBU_TjGFeUWM5u4-if46ZM: voltar para um deles se a v4.5 der problema"
+      "_anterior": "v4.5 = 1LLLKk3bYwC7QL340YicXGzrjOzEX-I77 (voltar para ela se a v4.6 der problema); v4.3 = 1JjIRvt1QfJynv4CpfUER_uPMDtWNcSRe e v4.4 = 1cmo6CeTHsjpBU_TjGFeUWM5u4-if46ZM: voltar para um deles se a v4.5 der problema"
     },
     {
       "apelido": "elden-legado",
