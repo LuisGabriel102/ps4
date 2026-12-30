@@ -703,6 +703,7 @@
       "capa": "",
       "cusa": "CUSA58757"
     },
+    {"apelido": "coveiro2-mod", "nome": "Mod v1: português corrigido (instale depois da 1.03)", "grupo": "Graveyard Keeper 2", "passo": 3, "cusa": "CUSA58757", "arquivo": "Graveyard Keeper 2 [CUSA58757][mod AFR v1][textos corrigidos].tar", "id": "1HdNSDRSM3ReLLGGFjVfF-vee1uW2Lj6K", "tamanho": "59 MB", "capa": "", "descricao": "Opcional: conserta cerca de 883 textos do português oficial; 45 dicas de tela estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "coveiro",
       "nome": "Graveyard Keeper",
@@ -761,6 +762,7 @@
       "estado": "dlc",
       "capa": ""
     },
+    {"apelido": "coveiro-mod", "nome": "Mod v1: português corrigido (instale depois da 1.05)", "grupo": "Graveyard Keeper", "passo": 6, "cusa": "CUSA10811", "arquivo": "Graveyard Keeper [CUSA10811][mod AFR v1][textos corrigidos].tar", "id": "1HPlIthdh88r0PLy2x7r_Tm_5l7NaLbRL", "tamanho": "84 MB", "capa": "", "descricao": "Opcional: conserta 747 textos do português oficial; a abertura e a conversa da taverna estavam em inglês. Precisa da Atualização 1.05 instalada. Ainda não testado no PS4."},
     {
       "apelido": "darkest",
       "nome": "Darkest Dungeon (Collector's Edition)",
@@ -774,6 +776,7 @@
       "title_id": "CUSA14729",
       "content_id": "EP1121-CUSA14729_00-DDCE000000000001"
     },
+    {"apelido": "darkest-mod", "nome": "Mod v1: português corrigido (instale depois do jogo)", "grupo": "Darkest Dungeon", "passo": 2, "cusa": "CUSA14729", "arquivo": "Darkest Dungeon [CUSA14729][mod AFR v1][textos corrigidos].tar", "id": "1bgz-gMUIvvOMKvMSYh4Z-070y7Nnropz", "tamanho": "11 MB", "capa": "", "descricao": "Opcional: conserta o português oficial. 2.986 frases corrigidas e os quadros de tutorial que ainda estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "darkest2",
       "nome": "Darkest Dungeon II",
