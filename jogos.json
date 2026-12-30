@@ -288,17 +288,17 @@
     },
     {
       "apelido": "persona5-update",
-      "nome": "Atualização 1.02 PT-BR (depois do jogo)",
+      "nome": "Atualização 1.02 PT-BR v1.3 (depois do jogo)",
       "grupo": "Persona 5 Royal",
       "passo": 2,
-      "arquivo": "Persona5Royal-PTBR-v11-0102.pkg",
-      "id": "1gRwtkyu2Kz2wcDXYtZiw5WPQBfaI_tp4",
-      "tamanho": "2,8 GB",
+      "arquivo": "Persona5Royal-PTBR-v13-0102.pkg",
+      "id": "1enmHCiz6PvjVntNQzmFbpzkm7ZZzBNHO",
+      "tamanho": "2,7 GB",
       "estado": "correcao",
       "capa": "capas/persona5.png",
       "app_ver": "01.02",
       "cusa": "CUSA17419",
-      "descricao": "Textos, menus, imagens e telas de ajuda em português + atualização 1.01 inteira. No jogo, deixe o idioma em English, com voz em inglês ou japonês. Ainda não testada no PS4."
+      "descricao": "Versão 1.3: avisos de luta, tabelas e legendas dos vídeos de anime em português, e todas as falas relidas. No jogo, deixe o idioma em English, com voz em inglês ou japonês. Ainda não testada no PS4."
     },
     {
       "apelido": "persona5-dlc1",
