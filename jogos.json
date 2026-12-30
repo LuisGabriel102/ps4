@@ -44,22 +44,9 @@
       "capa": "",
       "title_id": "CUSA04552",
       "content_id": "UP1001-CUSA04552_00-XCOM200000000000",
-      "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.08 PT-BR, que você instala depois."
+      "descricao": "Jogo original. O pacote vem do computador, não da nuvem. A tradução vem na Atualização 01.09 PT-BR, que você instala depois."
     },
-    {
-      "apelido": "xcom2-update",
-      "nome": "Atualização 01.08 PT-BR v2 (depois do jogo e das DLCs)",
-      "grupo": "XCOM 2",
-      "passo": 2,
-      "arquivo": "XCOM2-PTBR-v2-0108.pkg",
-      "id": "1VFYjNjXArMNBga0YnmRmMbZUBKMo4QPF",
-      "tamanho": "7,0 GB",
-      "estado": "correcao",
-      "capa": "",
-      "cusa": "CUSA04552",
-      "app_ver": "01.08",
-      "descricao": "Ligue as LEGENDAS em OPÇÕES, INTERFACE, Mostrar legendas: elas vêm desligadas. Legendas e falas maiores e 29 correções. Tradução + atualização 1.06 inteira. Instale por último, depois do jogo, das 4 DLCs e das 2 partes de War of the Chosen. Há letreiros em inglês em alguns vídeos."
-    },
+    {"apelido": "xcom2-update", "nome": "Atualização 01.09 PT-BR v3 (depois do jogo e das DLCs)", "grupo": "XCOM 2", "passo": 2, "arquivo": "XCOM2-PTBR-v3-0109.pkg", "id": "1Goygwoc-cK9sX6762-gmLFPEhMs5nlu2", "tamanho": "8,7 GB", "estado": "correcao", "capa": "", "cusa": "CUSA04552", "app_ver": "01.09", "descricao": "Ligue as LEGENDAS em OPÇÕES, INTERFACE, Mostrar legendas: elas vêm desligadas. Novo: 7 vídeos, a tela de saque e o grafite ZUMBI em português. Inclui a atualização 1.06 inteira. Instale por último, depois do jogo, das 4 DLCs e das 2 partes de War of the Chosen."},
     {
       "apelido": "highonlife",
       "nome": "Jogo original (instale primeiro)",
