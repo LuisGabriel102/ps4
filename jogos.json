@@ -588,7 +588,20 @@
       "content_id": "HP3279-CUSA47999_00-GAME000TSUKIHIME",
       "descricao": "Jogo original. A tradução vem na Atualização 1.03 PT-BR, que você instala depois."
     },
-    {"apelido": "tsukihime-update", "nome": "Atualização 1.04 PT-BR (depois do jogo)", "grupo": "Tsukihime: A piece of blue glass moon", "passo": 2, "arquivo": "Tsukihime-PTBR-v13-0104.pkg", "id": "1I2QogsoR3XyH7qvonmQCf1HBEzQxtLm_", "tamanho": "2,3 GB", "estado": "correcao", "capa": "", "app_ver": "01.04", "cusa": "CUSA47999", "descricao": "No jogo, escolha o idioma English. Base do grupo de fãs Fate Café, completada por nós. Não use mais o mod v1.2. Ainda não testada no PS4. Para trocar a antiga, exclua o jogo, sem mexer nos dados salvos, e instale o jogo e esta."},
+    {
+      "apelido": "tsukihime-update",
+      "nome": "Atualização 1.06 PT-BR (depois do jogo)",
+      "grupo": "Tsukihime: A piece of blue glass moon",
+      "passo": 2,
+      "arquivo": "Tsukihime-PTBR-v16-0106.pkg",
+      "id": "1Dr50j3V_4crcu9PGXp_iGG6qHCjnagg-",
+      "tamanho": "2,9 GB",
+      "estado": "correcao",
+      "capa": "",
+      "app_ver": "01.06",
+      "cusa": "CUSA47999",
+      "descricao": "No jogo, escolha o idioma English. História relida ao lado do japonês, com 2.268 falas melhoradas. Base do grupo de fãs Fate Café, completada por nós. Não use mais o mod v1.2. Ainda não testada no PS4."
+    },
     {
       "apelido": "elden",
       "title_id": "CUSA18723",
