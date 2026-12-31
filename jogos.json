@@ -15,20 +15,7 @@
       "content_id": "EP2081-CUSA37164_00-2771175196947836",
       "descricao": "Jogo original. A tradução vem na Atualização 01.05 PT-BR, que você instala depois."
     },
-    {
-      "apelido": "worldofhorror-update",
-      "nome": "Atualização 01.05 PT-BR (depois do jogo)",
-      "grupo": "World of Horror",
-      "passo": 2,
-      "arquivo": "World of Horror [CUSA37164][PT-BR v1][atualizacao 1.05].pkg",
-      "id": "1DlJavbgU0S6odx-f5ONQKqVWt_BKinWc",
-      "tamanho": "376 MB",
-      "estado": "correcao",
-      "capa": "",
-      "cusa": "CUSA37164",
-      "app_ver": "01.05",
-      "descricao": "Nas opções do jogo, escolha o idioma PORTUGUÊS. Textos e imagens em português. Versão 1, ainda não testada no PS4."
-    },
+    {"apelido": "worldofhorror-update", "nome": "Atualização 01.05 PT-BR (depois do jogo)", "grupo": "World of Horror", "passo": 2, "arquivo": "World of Horror [CUSA37164][PT-BR v2][atualizacao 1.05].pkg", "id": "1cNJgE0FKC2Q6ER-FNZ2C-HNVfZYJQtTC", "tamanho": "376 MB", "estado": "correcao", "capa": "", "cusa": "CUSA37164", "app_ver": "01.05", "descricao": "Versão 2: todos os textos relidos, 13 corrigidos. Jogo inteiro em português. Para trocar a versão 1, exclua só a atualização; os dados salvos ficam. Ainda não testada no PS4.", "_anterior": "v1 = 1DlJavbgU0S6odx-f5ONQKqVWt_BKinWc"},
     {
       "apelido": "xcom2",
       "nome": "Jogo original (instale primeiro)",
