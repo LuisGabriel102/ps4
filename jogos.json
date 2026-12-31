@@ -1025,7 +1025,9 @@
       "descricao": "O nosso modo roguelike do Elden Ring, primeiro teste. Precisa da atualização 1.24 e da DLC. Use um personagem NOVO. Faça backup do save com o Apollo antes."
     },
     {"apelido": "bioshock2-mod-v1", "nome": "Legendas maiores, vídeos e placas (depois da atualização 1.03)", "grupo": "BioShock 2: Legacy Edition", "passo": 3, "cusa": "CUSA13050", "arquivo": "BioShock 2 [CUSA13050][mod AFR v1.2][abertura e finais legendados].tar", "id": "1ewDmEYoba24MkCwr54ogWenpeQlUh_U5", "tamanho": "3,5 GB", "capa": "", "descricao": "Legendas maiores, legenda em português gravada nos vídeos, inclusive a abertura e os finais, e placas do cenário refeitas. Vale depois de fechar e abrir o jogo. Abertura aprovada no PS4 em 24/12."},
+    {"apelido": "bioshock2-mod-textos", "nome": "Textos relidos (depois do mod de legendas e placas)", "grupo": "BioShock 2: Legacy Edition", "passo": 4, "cusa": "CUSA13050", "arquivo": "BioShock 2 [CUSA13050][mod AFR v1.3][textos relidos].tar", "id": "1naR7TX-9BDnOXxO7BnVO9ShpeSZlmS2q", "tamanho": "3,5 MB", "capa": "", "descricao": "94 textos corrigidos, com o manual acertado. Instale por último, depois do mod de legendas, vídeos e placas. Se reinstalar aquele, instale este de novo. Ainda não testado no PS4."},
     {"apelido": "bioshock1-mod-v3", "nome": "Legendas maiores, vídeos e placas (depois da atualização 1.05)", "grupo": "BioShock: Legacy Edition", "passo": 3, "cusa": "CUSA13049", "arquivo": "BioShock 1 [CUSA13049][mod AFR v4.1][legendas em todos os videos com fala].tar", "id": "14i0JM_nNyQfArPbJ8gc0UQSUk7O1bAr1", "tamanho": "2,6 GB", "capa": "", "descricao": "Legendas maiores, legenda em português gravada nos vídeos e placas do cenário refeitas. Vale depois de fechar e abrir o jogo. O jogo foi aprovado no PS4 em 24/12; quatro vídeos corrigidos depois ainda não foram revistos nele."},
+    {"apelido": "bioshock1-mod-textos", "nome": "Textos relidos (depois do mod de legendas e placas)", "grupo": "BioShock: Legacy Edition", "passo": 4, "cusa": "CUSA13049", "arquivo": "BioShock 1 [CUSA13049][mod AFR v4.2][textos relidos].tar", "id": "1QkN9jiYi9B6r7K21POpYHJZnLJ0HqTmJ", "tamanho": "1,7 MB", "capa": "", "descricao": "17 textos corrigidos. Instale por último, depois do mod de legendas, vídeos e placas. Se reinstalar aquele, instale este de novo. Ainda não testado no PS4."},
     {"apelido": "planetfall-mod-v1", "nome": "Mod v3: textos relidos, mapa e cartazes (depois da atualização 1.29)", "grupo": "Age of Wonders: Planetfall", "passo": 3, "cusa": "CUSA13236", "arquivo": "Planetfall [CUSA13236][mod AFR v3][textos relidos, mapa e cartazes].tar", "id": "1RFigStYABYUfhnnTu6i1YhhYnvas63xl", "tamanho": "508 MB", "capa": "", "descricao": "Todos os textos relidos (231 correções), mapa da campanha, cartazes e botões em português. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4. Para conferir: no Tomo das Maravilhas, a aba deve dizer «Básico».", "_anterior": "v2 = 1Kilc04S6SaHpaOHIoLf0lovOQDwzixRy"},
     {"apelido": "dragonsdogma-mod-v2", "nome": "Mod v4: falas, créditos e textos (instale depois do jogo)", "grupo": "Dragon's Dogma", "passo": 2, "cusa": "CUSA07340", "arquivo": "Dragons Dogma [CUSA07340][mod AFR v4][falas, textos e creditos].tar", "id": "1VU04fvJXCA19TUxHQFl6ytXXaxP1D3LG", "tamanho": "6,3 GB", "capa": "", "descricao": "Necessário para as falas em português: corrige o arquivo principal de textos do jogo, agora todo relido. Traz também créditos finais, manual e abertura. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4.", "_anterior": "v3 = 1-6CkrVek3DSFCG28BqovnzcvQyjvgwbB"},
     {"apelido": "masseffect-mod", "nome": "Mod 1: placas e menus em português (completo)", "grupo": "Mass Effect Legendary Edition", "passo": 3, "cusa": "CUSA19515", "arquivo": "Mass Effect [CUSA19515][mod AFR v2 sobre a 01.05][placas PT-BR completas].tar", "id": "19WNYP6N-EUJB2e8hE644YIZpymKgVcpG", "tamanho": "16,8 GB", "capa": "", "descricao": "Todas as placas, telões e menus em português, com as 190 placas novas. Instale DEPOIS do jogo e da Correção 01.05 e ANTES do Mod 2. Ainda não testado no PS4."},
@@ -1050,11 +1052,11 @@
       "grupo": "Skyrim",
       "passo": 3,
       "cusa": "CUSA05486",
-      "arquivo": "Skyrim SE [CUSA05486][PT-BR v2][mod AFR sobre a 1.30] - parte 1 textos e menu.tar",
-      "id": "1wDvXR_CaffUtEvIU915JSA2lehhEWsnA",
+      "arquivo": "Skyrim SE [CUSA05486][PT-BR v3][mod AFR sobre a 1.30] - parte 1 textos e menu.tar",
+      "id": "1i_7kTkUPjSOJIukD-crH6iLT4oSXLjzh",
       "tamanho": "126 MB",
       "capa": "",
-      "descricao": "Textos do jogo e das expansões, menus, créditos e diário em português. Precisa do jogo e da atualização 1.30."
+      "descricao": "Textos do jogo e das expansões, menus, créditos e diário em português. Versão 3: legendas mais curtas nas falas rápidas. Precisa do jogo e da atualização 1.30. Ainda não testada no PS4."
     },
     {
       "apelido": "skyrim-mod-2",
