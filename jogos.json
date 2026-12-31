@@ -258,7 +258,6 @@
       "content_id": "EP0177-CUSA15036_00-CATHERINEFBEU009",
       "descricao": "Confira nas opções se LEGENDAS está ligado. Jogo completo em um pacote só, com textos, legendas, imagens e vídeos em português. Deixe o PS4 em português ou inglês. Ainda não testado no PS4."
     },
-    {"apelido": "catherine-mod", "nome": "Mod v3: textos relidos (instale depois do jogo)", "grupo": "Catherine: Full Body", "passo": 2, "cusa": "CUSA15036", "arquivo": "Catherine [CUSA15036][mod AFR v3][textos relidos].tar", "id": "1erPx0CZd44YUwZLCVLsfJpm4hZzKPVdV", "tamanho": "930 MB", "capa": "", "descricao": "Opcional: o jogo inteiro foi relido e 169 textos ficaram melhores. Não precisa baixar o jogo de novo. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "persona5",
       "nome": "Jogo original (instale primeiro)",
@@ -703,7 +702,6 @@
       "capa": "",
       "cusa": "CUSA58757"
     },
-    {"apelido": "coveiro2-mod", "nome": "Mod v1: português corrigido (instale depois da 1.03)", "grupo": "Graveyard Keeper 2", "passo": 3, "cusa": "CUSA58757", "arquivo": "Graveyard Keeper 2 [CUSA58757][mod AFR v1][textos corrigidos].tar", "id": "1HdNSDRSM3ReLLGGFjVfF-vee1uW2Lj6K", "tamanho": "59 MB", "capa": "", "descricao": "Opcional: conserta cerca de 883 textos do português oficial; 45 dicas de tela estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "coveiro",
       "nome": "Graveyard Keeper",
@@ -762,7 +760,6 @@
       "estado": "dlc",
       "capa": ""
     },
-    {"apelido": "coveiro-mod", "nome": "Mod v1: português corrigido (instale depois da 1.05)", "grupo": "Graveyard Keeper", "passo": 6, "cusa": "CUSA10811", "arquivo": "Graveyard Keeper [CUSA10811][mod AFR v1][textos corrigidos].tar", "id": "1HPlIthdh88r0PLy2x7r_Tm_5l7NaLbRL", "tamanho": "84 MB", "capa": "", "descricao": "Opcional: conserta 747 textos do português oficial; a abertura e a conversa da taverna estavam em inglês. Precisa da Atualização 1.05 instalada. Ainda não testado no PS4."},
     {
       "apelido": "darkest",
       "nome": "Darkest Dungeon (Collector's Edition)",
@@ -776,7 +773,6 @@
       "title_id": "CUSA14729",
       "content_id": "EP1121-CUSA14729_00-DDCE000000000001"
     },
-    {"apelido": "darkest-mod", "nome": "Mod v1: português corrigido (instale depois do jogo)", "grupo": "Darkest Dungeon", "passo": 2, "cusa": "CUSA14729", "arquivo": "Darkest Dungeon [CUSA14729][mod AFR v1][textos corrigidos].tar", "id": "1bgz-gMUIvvOMKvMSYh4Z-070y7Nnropz", "tamanho": "11 MB", "capa": "", "descricao": "Opcional: conserta o português oficial. 2.986 frases corrigidas e os quadros de tutorial que ainda estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "darkest2",
       "nome": "Darkest Dungeon II",
@@ -846,7 +842,6 @@
       "estado": "dlc",
       "capa": ""
     },
-    {"apelido": "darkest2-mod", "nome": "Mod v1: português corrigido (instale depois da 1.17)", "grupo": "Darkest Dungeon II", "passo": 7, "cusa": "CUSA46034", "arquivo": "Darkest Dungeon II [CUSA46034][mod AFR v1][textos corrigidos].tar", "id": "1ohxvyxjQSfcgPS4Mt6dllyiqz_zCdmLu", "tamanho": "186 MB", "capa": "", "descricao": "Opcional: conserta cerca de 2.500 textos do português oficial e refaz 136 telas de tutorial que estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
     {
       "apelido": "app-loja",
       "nome": "Codex (a Loja) v1.23",
@@ -1105,7 +1100,12 @@
       "tamanho": "3,0 GB",
       "capa": "",
       "descricao": "Dublagem de fãs (DovahBR e «Áudios Limpos», Nexus 174001) convertida para o PS4. Tem de ser a última das 5 partes. Cerca de 1 em cada 10 falas continua em inglês. Ligue as legendas nas Configurações do jogo. Ainda não testada no PS4."
-    }
+    },
+    {"apelido": "catherine-mod", "nome": "Mod v3: textos relidos (instale depois do jogo)", "grupo": "Catherine: Full Body", "passo": 2, "cusa": "CUSA15036", "arquivo": "Catherine [CUSA15036][mod AFR v3][textos relidos].tar", "id": "1erPx0CZd44YUwZLCVLsfJpm4hZzKPVdV", "tamanho": "930 MB", "capa": "", "descricao": "Opcional: o jogo inteiro foi relido e 169 textos ficaram melhores. Não precisa baixar o jogo de novo. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
+    {"apelido": "coveiro2-mod", "nome": "Mod v1: português corrigido (instale depois da 1.03)", "grupo": "Graveyard Keeper 2", "passo": 3, "cusa": "CUSA58757", "arquivo": "Graveyard Keeper 2 [CUSA58757][mod AFR v1][textos corrigidos].tar", "id": "1HdNSDRSM3ReLLGGFjVfF-vee1uW2Lj6K", "tamanho": "59 MB", "capa": "", "descricao": "Opcional: conserta cerca de 883 textos do português oficial; 45 dicas de tela estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
+    {"apelido": "coveiro-mod", "nome": "Mod v1: português corrigido (instale depois da 1.05)", "grupo": "Graveyard Keeper", "passo": 6, "cusa": "CUSA10811", "arquivo": "Graveyard Keeper [CUSA10811][mod AFR v1][textos corrigidos].tar", "id": "1HPlIthdh88r0PLy2x7r_Tm_5l7NaLbRL", "tamanho": "84 MB", "capa": "", "descricao": "Opcional: conserta 747 textos do português oficial; a abertura e a conversa da taverna estavam em inglês. Precisa da Atualização 1.05 instalada. Ainda não testado no PS4."},
+    {"apelido": "darkest-mod", "nome": "Mod v1: português corrigido (instale depois do jogo)", "grupo": "Darkest Dungeon", "passo": 2, "cusa": "CUSA14729", "arquivo": "Darkest Dungeon [CUSA14729][mod AFR v1][textos corrigidos].tar", "id": "1bgz-gMUIvvOMKvMSYh4Z-070y7Nnropz", "tamanho": "11 MB", "capa": "", "descricao": "Opcional: conserta o português oficial. 2.986 frases corrigidas e os quadros de tutorial que ainda estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."},
+    {"apelido": "darkest2-mod", "nome": "Mod v1: português corrigido (instale depois da 1.17)", "grupo": "Darkest Dungeon II", "passo": 7, "cusa": "CUSA46034", "arquivo": "Darkest Dungeon II [CUSA46034][mod AFR v1][textos corrigidos].tar", "id": "1ohxvyxjQSfcgPS4Mt6dllyiqz_zCdmLu", "tamanho": "186 MB", "capa": "", "descricao": "Opcional: conserta cerca de 2.500 textos do português oficial e refaz 136 telas de tutorial que estavam em inglês. Vale depois de fechar e abrir o jogo. Ainda não testado no PS4."}
   ],
   "_como_mods": "\"mods\": .tar (USTAR, sem compressão) com os arquivos trocados no caminho de /app0; o app Loja do Gabriel (1.05+) desembrulha em /data/GoldHEN/AFR/<cusa>/ e liga o afr.prx. \"internos\": arquivos que só a Loja usa. As páginas de jogos leem só \"jogos\".",
   "plugins": [
