@@ -951,7 +951,13 @@
       "estado": "app",
       "capa": "",
       "title_id": "MRCH00033"
-    }
+    },
+    {"apelido": "shadowrun1", "nome": "Jogo original (instale primeiro)", "grupo": "Shadowrun Returns", "passo": 1, "arquivo": "Shadowrun Returns [CUSA28614][jogo 1.00].pkg", "id": "1bgacbcjpsmmb78mPw2kDycpPQL4lehd5", "tamanho": "826 MB", "estado": "pronto", "capa": "", "title_id": "CUSA28614", "content_id": "EP4139-CUSA28614_00-SHADOWRUNRETEU01", "descricao": "Jogo original. A tradução vem na Atualização 01.04 PT-BR, que você instala depois."},
+    {"apelido": "shadowrun1-update", "nome": "Atualização 01.04 PT-BR (depois do jogo)", "grupo": "Shadowrun Returns", "passo": 2, "arquivo": "Shadowrun Returns [CUSA28614][PT-BR v1][atualizacao 01.04].pkg", "id": "1DXi0otXyvzeLbzWZE8K3YmsW60yVld6Y", "tamanho": "1,7 GB", "estado": "correcao", "capa": "", "cusa": "CUSA28614", "app_ver": "01.04", "descricao": "Jogo em português, com menus, placas e telas de ajuda. Já traz a atualização 01.03 dentro. Ainda não testada no PS4."},
+    {"apelido": "shadowrun2", "nome": "Jogo original (instale primeiro)", "grupo": "Shadowrun Dragonfall", "passo": 1, "arquivo": "Shadowrun Dragonfall [CUSA28607][jogo 1.00].pkg", "id": "16Y-Y-zN_A-RGq50SsK0M_MnrUOvxs8ZI", "tamanho": "957 MB", "estado": "pronto", "capa": "", "title_id": "CUSA28607", "content_id": "EP4139-CUSA28607_00-SHADOWDRAGONEU01", "descricao": "Jogo original. A tradução vem na Atualização 01.04 PT-BR, que você instala depois."},
+    {"apelido": "shadowrun2-update", "nome": "Atualização 01.04 PT-BR (depois do jogo)", "grupo": "Shadowrun Dragonfall", "passo": 2, "arquivo": "Shadowrun Dragonfall [CUSA28607][PT-BR v1][atualizacao 01.04].pkg", "id": "1WgueyTAEbkNLWYLz3x42V-n6INXvo90M", "tamanho": "1,2 GB", "estado": "correcao", "capa": "", "cusa": "CUSA28607", "app_ver": "01.04", "descricao": "Jogo em português, com menus, placas e telas de ajuda. Já traz a atualização 01.03 dentro. Ainda não testada no PS4."},
+    {"apelido": "shadowrun3", "nome": "Jogo original (instale primeiro)", "grupo": "Shadowrun Hong Kong", "passo": 1, "arquivo": "Shadowrun Hong Kong [CUSA28612][jogo 1.00].pkg", "id": "1BSHo3fJ_27yl1-oxDP1IhDLYC6Z4UvH2", "tamanho": "1,1 GB", "estado": "pronto", "capa": "", "title_id": "CUSA28612", "content_id": "EP4139-CUSA28612_00-SHADOWHKEXTENDEU", "descricao": "Jogo original. A tradução vem na Atualização 01.04 PT-BR, que você instala depois."},
+    {"apelido": "shadowrun3-update", "nome": "Atualização 01.04 PT-BR (depois do jogo)", "grupo": "Shadowrun Hong Kong", "passo": 2, "arquivo": "Shadowrun Hong Kong [CUSA28612][PT-BR v1][atualizacao 01.04].pkg", "id": "1_3UdUK3CnQ0hWdkpg4GJ4KSRoGEt4jf5", "tamanho": "1,6 GB", "estado": "correcao", "capa": "", "cusa": "CUSA28612", "app_ver": "01.04", "descricao": "Jogo em português, com menus, placas e telas de ajuda. Já traz a atualização 01.03 dentro. Ainda não testada no PS4."}
   ],
   "internos": [
     {
