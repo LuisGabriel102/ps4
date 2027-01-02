@@ -261,7 +261,7 @@
       "content_id": "EP0177-CUSA17419_00-PERSONA5R0000000",
       "descricao": "Jogo original. A tradução vem na Atualização 1.02 PT-BR, que você instala depois."
     },
-    {"apelido": "persona5-update", "nome": "Atualização 1.02 PT-BR v1.4 (depois do jogo)", "grupo": "Persona 5 Royal", "passo": 2, "arquivo": "Persona5Royal-PTBR-v14-0102.pkg", "id": "1OL2JF8ydox9mReDQwxq1BtA7Z0xvYez0", "tamanho": "2,7 GB", "estado": "correcao", "capa": "capas/persona5.png", "app_ver": "01.02", "cusa": "CUSA17419", "descricao": "Versão 1.4: botões «Sim» e «Não» corrigidos e mais textos curtos em português (dias, horas do dia, avisos de luta). Para trocar a v1.3, exclua só a atualização; os dados salvos ficam. Ainda não testada no PS4.", "_anterior": "v1.3 = 1enmHCiz6PvjVntNQzmFbpzkm7ZZzBNHO"},
+    {"apelido": "persona5-v14", "nome": "Atualização 1.02 PT-BR v1.4 (depois do jogo)", "grupo": "Persona 5 Royal", "passo": 2, "arquivo": "Persona5Royal-PTBR-v14-0102.pkg", "id": "1OL2JF8ydox9mReDQwxq1BtA7Z0xvYez0", "tamanho": "2,7 GB", "estado": "correcao", "capa": "capas/persona5.png", "app_ver": "01.02", "cusa": "CUSA17419", "descricao": "Versão 1.4: botões «Sim» e «Não» corrigidos e mais textos curtos em português (dias, horas do dia, avisos de luta). Para trocar a v1.3, exclua só a atualização; os dados salvos ficam. Ainda não testada no PS4.", "_anterior": "v1.3 = 1enmHCiz6PvjVntNQzmFbpzkm7ZZzBNHO"},
     {
       "apelido": "persona5-dlc1",
       "nome": "DLC Pacote Clássico (Legacy)",
